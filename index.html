@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete GAG Recipe Collection - Master All Grow a Garden Cooking | GagRecipe.com</title>
+    <meta name="description" content="Ultimate gag recipe collection of all 11 gag recipes for Grow a Garden. Master every gag recipe including Burger, Sushi, Cake, Pizza, Ice Cream, Waffle, Salad, Sandwich, Pie, Hot Dog, and Donut gag recipes with complete ingredient guides and cooking strategies.">
+    <meta name="keywords" content="gag recipe, gag recipes, grow a garden gag recipe, complete gag recipe guide, all 11 gag recipes, legendary gag recipe, mythical gag recipe, prismatic gag recipe, divine gag recipe, gag recipe strategies, roblox gag recipe">
+    <meta name="author" content="GagRecipe.com">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Complete GAG Recipe Collection - Master All Grow a Garden Cooking">
+    <meta property="og:description" content="Ultimate gag recipe guide to all 11 gag recipes in Grow a Garden. From legendary gag recipe burgers to prismatic gag recipe pizza - master every gag recipe cooking technique with our comprehensive gag recipe database.">
+    <meta property="og:image" content="https://gagrecipe.com/og-image.jpg">
+    <meta property="og:url" content="https://gagrecipe.com">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="GagRecipe.com">
+    
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Complete GAG Recipe Collection - Master All Grow a Garden Cooking">
+    <meta name="twitter:description" content="Ultimate gag recipe guide to all 11 gag recipes in Grow a Garden. Master every gag recipe cooking technique with our comprehensive gag recipe database.">
+    <meta name="twitter:image" content="https://gagrecipe.com/twitter-image.jpg">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://gagrecipe.com">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YRRM1F5HN7"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-YRRM1F5HN7');
+    </script>
+    
+    <!-- Plausible Analytics -->
+    <script defer data-domain="gagrecipe.com" src="https://plausible.io/js/script.js"></script>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'garden-green': {
+                            50: '#f0fdf4', 100: '#dcfce7', 200: '#bbf7d0', 300: '#86efac',
+                            400: '#4ade80', 500: '#22c55e', 600: '#16a34a', 700: '#15803d',
+                            800: '#166534', 900: '#14532d'
+                        },
+                        'garden-orange': {
+                            50: '#fff7ed', 100: '#ffedd5', 200: '#fed7aa', 300: '#fdba74',
+                            400: '#fb923c', 500: '#f97316', 600: '#ea580c', 700: '#c2410c',
+                            800: '#9a3412', 900: '#7c2d12'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS for Recipe Filter -->
+    <style>
+        .filter-btn {
+            position: relative;
+            cursor: pointer;
+            user-select: none;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .filter-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .filter-btn:active {
+            transform: translateY(0);
+        }
+        
+        .filter-btn.active {
+            box-shadow: 0 5px 15px rgba(34, 197, 94, 0.3);
+        }
+        
+        .recipe-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            cursor: pointer;
+        }
+        
+        .recipe-card:hover {
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+        }
+        
+        #empty-state {
+            animation: fadeInUp 0.5s ease;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .filter-btn::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #22c55e, #f97316);
+            transform: translateX(-50%);
+            transition: width 0.3s ease;
+        }
+        
+        .filter-btn.active::after {
+            width: 100%;
+        }
+        
+        @media (prefers-reduced-motion: reduce) {
+            .filter-btn, .recipe-card {
+                transition: none;
+            }
+            
+            #empty-state {
+                animation: none;
+            }
+        }
+    </style>
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "GagRecipe.com - Complete GAG Recipe Collection",
+        "url": "https://gagrecipe.com",
+        "description": "Ultimate gag recipe collection of all 11 gag recipes for Grow a Garden gag recipe cooking mastery",
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://gagrecipe.com/search?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+</head>
+
+<body class="bg-gradient-to-br from-garden-green-50 to-garden-orange-50 text-gray-900">
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-gradient-to-r from-garden-green-600 to-garden-orange-500 shadow-xl">
+        <nav class="max-w-7xl mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center">
+                        <span class="text-2xl">🍳</span>
+                    </div>
+                    <h1 class="text-2xl font-bold text-white">GAG Recipe Master</h1>
+                </div>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="#recipes" class="text-white hover:text-garden-orange-200 transition-colors">All Recipes</a>
+                    <a href="#cooking-guide" class="text-white hover:text-garden-orange-200 transition-colors">Cooking Guide</a>
+                    <a href="#strategies" class="text-white hover:text-garden-orange-200 transition-colors">Pro Strategies</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="py-20 bg-gradient-to-br from-garden-green-100 via-white to-garden-orange-100">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h1 class="text-6xl font-bold bg-gradient-to-r from-garden-green-600 to-garden-orange-500 bg-clip-text text-transparent mb-6">
+                Master Every GAG Recipe in Grow a Garden
+            </h1>
+            <p class="text-2xl text-gray-800 mb-8 max-w-4xl mx-auto">
+                Complete gag recipe collection of all 11 gag recipes with detailed gag recipe ingredient guides, gag recipe cooking strategies, and expert gag recipe tips for maximum rewards
+            </p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
+                <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="text-4xl font-bold text-garden-green-600 mb-2">11</div>
+                    <div class="text-gray-800">Complete Recipes</div>
+                </div>
+                <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="text-4xl font-bold text-garden-orange-500 mb-2">50+</div>
+                    <div class="text-gray-800">Recipe Variants</div>
+                </div>
+                <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="text-4xl font-bold text-garden-green-600 mb-2">6</div>
+                    <div class="text-gray-800">Rarity Levels</div>
+                </div>
+                <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="text-4xl font-bold text-garden-orange-500 mb-2">100+</div>
+                    <div class="text-gray-800">Unique Ingredients</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recipe Collection -->
+    <section id="recipes" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-5xl font-bold text-gray-900 mb-6">Complete GAG Recipe Database</h2>
+                <p class="text-xl text-gray-800 max-w-3xl mx-auto">
+                    Every gag recipe from Normal to Prismatic rarity with exact gag recipe ingredient combinations and gag recipe cooking times
+                </p>
+            </div>
+
+            <!-- Recipe Filter -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12">
+                <button id="filter-all" class="filter-btn px-6 py-3 bg-garden-green-500 text-white rounded-full font-semibold hover:bg-garden-green-600 transition-colors active" data-filter="all">
+                    All Recipes (11)
+                </button>
+                <button id="filter-quick" class="filter-btn px-6 py-3 bg-white text-gray-800 rounded-full font-semibold hover:bg-gray-100 transition-colors border border-gray-300" data-filter="quick">
+                    Quick Cook (< 6 min)
+                </button>
+                <button id="filter-medium" class="filter-btn px-6 py-3 bg-white text-gray-800 rounded-full font-semibold hover:bg-gray-100 transition-colors border border-gray-300" data-filter="medium">
+                    Medium Cook (6-8 min)
+                </button>
+                <button id="filter-long" class="filter-btn px-6 py-3 bg-white text-gray-800 rounded-full font-semibold hover:bg-gray-100 transition-colors border border-gray-300" data-filter="long">
+                    Long Cook (9+ min)
+                </button>
+            </div>
+
+            <!-- Recipe Grid -->
+            <div id="recipe-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Burger Recipe -->
+                <div class="recipe-card bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-200" data-cook-time="long" data-minutes="10">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="text-2xl font-bold text-gray-900 flex items-center gap-2">
+                                <span class="text-3xl">🍔</span>
+                                Legendary Burger
+                            </h3>
+                            <div class="flex items-center gap-2">
+                                <span class="px-3 py-1 bg-red-100 text-red-700 rounded-full text-sm font-semibold">Hard</span>
+                                <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm font-semibold">⏱️ 10 min</span>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div class="bg-gradient-to-r from-yellow-50 to-yellow-100 p-4 rounded-lg border border-yellow-200">
+                                <h4 class="font-semibold text-yellow-800 mb-2">🏆 Legendary Recipe</h4>
+                                <p class="text-sm text-yellow-700">1x Pepper + 1x Corn + 1x Tomato</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-purple-50 to-purple-100 p-4 rounded-lg border border-purple-200">
+                                <h4 class="font-semibold text-purple-800 mb-2">✨ Mythical Recipe</h4>
+                                <p class="text-sm text-purple-700">1x Pepper + 1x Corn + 1x Tomato + 1x Bone Blossom + 1x Beanstalk</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-orange-50 to-orange-100 p-4 rounded-lg border border-orange-200">
+                                <h4 class="font-semibold text-orange-800 mb-2">🔥 Divine Recipe</h4>
+                                <p class="text-sm text-orange-700">3x Bone Blossom + 1x Corn + 1x Tomato</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-indigo-50 to-indigo-100 p-4 rounded-lg border border-indigo-200">
+                                <h4 class="font-semibold text-indigo-800 mb-2">🌈 Prismatic Recipe</h4>
+                                <p class="text-sm text-indigo-700">1x Violet Corn + 1x Tomato + 3x Bone Blossom</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6 flex items-center justify-between">
+                            <div class="flex items-center gap-2">
+                                <div class="w-4 h-4 rounded-full" style="background-color: #a0522d;"></div>
+                                <span class="text-sm text-gray-600">Brown Color</span>
+                            </div>
+                            <span class="px-3 py-1 bg-garden-green-100 text-garden-green-700 rounded-full text-sm font-semibold">✅ Prismatic Available</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sushi Recipe -->
+                <div class="recipe-card bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-200" data-cook-time="medium" data-minutes="7">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="text-2xl font-bold text-gray-900 flex items-center gap-2">
+                                <span class="text-3xl">🍣</span>
+                                Exotic Sushi
+                            </h3>
+                            <div class="flex items-center gap-2">
+                                <span class="px-3 py-1 bg-orange-100 text-orange-700 rounded-full text-sm font-semibold">Medium</span>
+                                <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm font-semibold">⏱️ 7 min</span>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div class="bg-gradient-to-r from-gray-50 to-gray-100 p-4 rounded-lg border border-gray-200">
+                                <h4 class="font-semibold text-gray-800 mb-2">⚪ Normal Recipe</h4>
+                                <p class="text-sm text-gray-700">4x Bamboo + 1x Corn</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-yellow-50 to-yellow-100 p-4 rounded-lg border border-yellow-200">
+                                <h4 class="font-semibold text-yellow-800 mb-2">🏆 Legendary Recipe</h4>
+                                <p class="text-sm text-yellow-700">1x Pepper + 1x Coconut + 1x Bamboo + 1x Corn</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-purple-50 to-purple-100 p-4 rounded-lg border border-purple-200">
+                                <h4 class="font-semibold text-purple-800 mb-2">✨ Mythical Recipes</h4>
+                                <p class="text-sm text-purple-700">3x Sugar Apples + 1x Bamboo + 1x Corn</p>
+                                <p class="text-sm text-purple-700 mt-1">2x Bamboo + 2x Bone Blossom + 1x Corn</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-orange-50 to-orange-100 p-4 rounded-lg border border-orange-200">
+                                <h4 class="font-semibold text-orange-800 mb-2">🔥 Divine Recipe</h4>
+                                <p class="text-sm text-orange-700">3x Bone Blossom + 1x Bamboo + 1x Corn</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6 flex items-center justify-between">
+                            <div class="flex items-center gap-2">
+                                <div class="w-4 h-4 rounded-full" style="background-color: #00cec9;"></div>
+                                <span class="text-sm text-gray-600">Turquoise Color</span>
+                            </div>
+                            <span class="px-3 py-1 bg-yellow-100 text-yellow-700 rounded-full text-sm font-semibold">⚠️ Prismatic TBA</span>
+                        </div>
+                        
+                        <div class="mt-4 p-3 bg-blue-50 rounded-lg border border-blue-200">
+                            <p class="text-sm text-blue-700">💡 <strong>Pro Gag Recipe Tip:</strong> Stock up on Bamboo - many players miss this key gag recipe ingredient!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cake Recipe -->
+                <div class="recipe-card bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-200" data-cook-time="medium" data-minutes="8">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="text-2xl font-bold text-gray-900 flex items-center gap-2">
+                                <span class="text-3xl">🎂</span>
+                                Ultimate Cake
+                            </h3>
+                            <div class="flex items-center gap-2">
+                                <span class="px-3 py-1 bg-orange-100 text-orange-700 rounded-full text-sm font-semibold">Medium</span>
+                                <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm font-semibold">⏱️ 8 min</span>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-3">
+                            <div class="bg-gradient-to-r from-green-50 to-green-100 p-3 rounded-lg border border-green-200">
+                                <h4 class="font-semibold text-green-800 mb-1 text-sm">🟢 Uncommon Recipes</h4>
+                                <p class="text-xs text-green-700">2x Corn + 2x Strawberry</p>
+                                <p class="text-xs text-green-700">2x Blueberry + 1x Corn + 1x Tomato</p>
+                                <p class="text-xs text-green-700">2x Corn + 2x Watermelon</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-blue-50 to-blue-100 p-3 rounded-lg border border-blue-200">
+                                <h4 class="font-semibold text-blue-800 mb-1 text-sm">🔵 Rare Recipes</h4>
+                                <p class="text-xs text-blue-700">1x Blueberry + 1x Grape + 1x Apple + 1x Corn</p>
+                                <p class="text-xs text-blue-700">2x Banana + 2x Strawberry + 1x Pumpkin</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-yellow-50 to-yellow-100 p-3 rounded-lg border border-yellow-200">
+                                <h4 class="font-semibold text-yellow-800 mb-1 text-sm">🏆 Legendary Recipe</h4>
+                                <p class="text-xs text-yellow-700">2x Kiwi + 2x Banana</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-purple-50 to-purple-100 p-3 rounded-lg border border-purple-200">
+                                <h4 class="font-semibold text-purple-800 mb-1 text-sm">✨ Mythical Recipe</h4>
+                                <p class="text-xs text-purple-700">2x Sugar Apple + 2x Corn</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-orange-50 to-orange-100 p-3 rounded-lg border border-orange-200">
+                                <h4 class="font-semibold text-orange-800 mb-1 text-sm">🔥 Divine Recipes</h4>
+                                <p class="text-xs text-orange-700">1x Banana + 1x Kiwi + 3x Bone Blossom</p>
+                                <p class="text-xs text-orange-700">4x Sugar Apple + 1x Corn</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-indigo-50 to-indigo-100 p-3 rounded-lg border border-indigo-200">
+                                <h4 class="font-semibold text-indigo-800 mb-1 text-sm">🌈 Prismatic Recipe</h4>
+                                <p class="text-xs text-indigo-700">3x Bone Blossom + 1x Sugar Apple + 1x Banana</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6 flex items-center justify-between">
+                            <div class="flex items-center gap-2">
+                                <div class="w-4 h-4 rounded-full" style="background-color: #f8b500;"></div>
+                                <span class="text-sm text-gray-600">Cake Yellow</span>
+                            </div>
+                            <span class="px-3 py-1 bg-garden-green-100 text-garden-green-700 rounded-full text-sm font-semibold">✅ Prismatic Available</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pizza Recipe -->
+                <div class="recipe-card bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-200" data-cook-time="medium" data-minutes="7">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="text-2xl font-bold text-gray-900 flex items-center gap-2">
+                                <span class="text-3xl">🍕</span>
+                                Gourmet Pizza
+                            </h3>
+                            <div class="flex items-center gap-2">
+                                <span class="px-3 py-1 bg-red-100 text-red-700 rounded-full text-sm font-semibold">Popular</span>
+                                <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm font-semibold">⏱️ 7 min</span>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div class="bg-gradient-to-r from-blue-50 to-blue-100 p-4 rounded-lg border border-blue-200">
+                                <h4 class="font-semibold text-blue-800 mb-2">🔵 Rare Recipe</h4>
+                                <p class="text-sm text-blue-700">1x Banana + 1x Tomato</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-yellow-50 to-yellow-100 p-4 rounded-lg border border-yellow-200">
+                                <h4 class="font-semibold text-yellow-800 mb-2">🏆 Legendary Recipes</h4>
+                                <p class="text-sm text-yellow-700">2x Corn + 2x Apple + 1x Pepper</p>
+                                <p class="text-sm text-yellow-700 mt-1">1x Cactus + 1x Corn + 1x Coconut</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-purple-50 to-purple-100 p-4 rounded-lg border border-purple-200">
+                                <h4 class="font-semibold text-purple-800 mb-2">✨ Mythical Recipes</h4>
+                                <p class="text-sm text-purple-700">1x Tomato + 1x Corn + 1x Pepper + 2x Sugar Apple</p>
+                                <p class="text-sm text-purple-700 mt-1">1x Giant Pinecone + 1x Corn + 1x Apple + 1x Mushroom + 1x Pepper</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-orange-50 to-orange-100 p-4 rounded-lg border border-orange-200">
+                                <h4 class="font-semibold text-orange-800 mb-2">🔥 Divine Recipe</h4>
+                                <p class="text-sm text-orange-700">1x Sugar Apple + 1x Bone Blossom + 1x Corn</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-indigo-50 to-indigo-100 p-4 rounded-lg border border-indigo-200">
+                                <h4 class="font-semibold text-indigo-800 mb-2">🌈 Prismatic Recipe</h4>
+                                <p class="text-sm text-indigo-700">1x Beanstalk + 1x Banana + 3x Bone Blossom</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6 flex items-center justify-between">
+                            <div class="flex items-center gap-2">
+                                <div class="w-4 h-4 rounded-full" style="background-color: #e17055;"></div>
+                                <span class="text-sm text-gray-600">Tomato Red</span>
+                            </div>
+                            <span class="px-3 py-1 bg-garden-green-100 text-garden-green-700 rounded-full text-sm font-semibold">✅ Prismatic Available</span>
+                        </div>
+                        
+                        <div class="mt-4 p-3 bg-purple-50 rounded-lg border border-purple-200">
+                            <p class="text-sm text-purple-700">🎯 <strong>Best Gag Recipe Rewards:</strong> Prismatic Pizza gag recipe gives the highest value gag recipe rewards!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ice Cream Recipe -->
+                <div class="recipe-card bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-200" data-cook-time="quick" data-minutes="5">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="text-2xl font-bold text-gray-900 flex items-center gap-2">
+                                <span class="text-3xl">🍦</span>
+                                Creamy Ice Cream
+                            </h3>
+                            <div class="flex items-center gap-2">
+                                <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm font-semibold">Easy</span>
+                                <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm font-semibold">⏱️ 5 min</span>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div class="bg-gradient-to-r from-green-50 to-green-100 p-4 rounded-lg border border-green-200">
+                                <h4 class="font-semibold text-green-800 mb-2">🟢 Uncommon Recipes</h4>
+                                <p class="text-sm text-green-700">1x Blueberry + 1x Corn</p>
+                                <p class="text-sm text-green-700 mt-1">1x Strawberry + 1x Corn</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-yellow-50 to-yellow-100 p-4 rounded-lg border border-yellow-200">
+                                <h4 class="font-semibold text-yellow-800 mb-2">🏆 Legendary Recipes</h4>
+                                <p class="text-sm text-yellow-700">2x Banana</p>
+                                <p class="text-sm text-yellow-700 mt-1">1x Pineapple + 1x Corn</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-purple-50 to-purple-100 p-4 rounded-lg border border-purple-200">
+                                <h4 class="font-semibold text-purple-800 mb-2">✨ Mythical Recipe</h4>
+                                <p class="text-sm text-purple-700">1x Banana + 1x Sugar Apple</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-orange-50 to-orange-100 p-4 rounded-lg border border-orange-200">
+                                <h4 class="font-semibold text-orange-800 mb-2">🔥 Divine Recipes</h4>
+                                <p class="text-sm text-orange-700">3x Sugar Apple + 1x Corn</p>
+                                <p class="text-sm text-orange-700 mt-1">1x Tomato + 1x Bone Blossom + 1x Sugar Apple</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-indigo-50 to-indigo-100 p-4 rounded-lg border border-indigo-200">
+                                <h4 class="font-semibold text-indigo-800 mb-2">🌈 Prismatic Recipe</h4>
+                                <p class="text-sm text-indigo-700">1x Sugarglaze + 1x Sugar Apple + 3x Bone Blossom</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6 flex items-center justify-between">
+                            <div class="flex items-center gap-2">
+                                <div class="w-4 h-4 rounded-full" style="background-color: #74b9ff;"></div>
+                                <span class="text-sm text-gray-600">Light Blue</span>
+                            </div>
+                            <span class="px-3 py-1 bg-garden-green-100 text-garden-green-700 rounded-full text-sm font-semibold">✅ Prismatic Available</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Waffle Recipe -->
+                <div class="recipe-card bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-200" data-cook-time="medium" data-minutes="6">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="text-2xl font-bold text-gray-900 flex items-center gap-2">
+                                <span class="text-3xl">🧇</span>
+                                Golden Waffle
+                            </h3>
+                            <div class="flex items-center gap-2">
+                                <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm font-semibold">Easy</span>
+                                <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm font-semibold">⏱️ 6 min</span>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div class="bg-gradient-to-r from-gray-50 to-gray-100 p-4 rounded-lg border border-gray-200">
+                                <h4 class="font-semibold text-gray-800 mb-2">⚪ Normal Recipe</h4>
+                                <p class="text-sm text-gray-700">1x Strawberry + 1x Coconut</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-yellow-50 to-yellow-100 p-4 rounded-lg border border-yellow-200">
+                                <h4 class="font-semibold text-yellow-800 mb-2">🏆 Legendary Recipe</h4>
+                                <p class="text-sm text-yellow-700">1x Sugar Apple + 1x Watermelon + 1x Corn + 1x Sugarglaze</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-purple-50 to-purple-100 p-4 rounded-lg border border-purple-200">
+                                <h4 class="font-semibold text-purple-800 mb-2">✨ Mythical Recipes</h4>
+                                <p class="text-sm text-purple-700">1x Tranquil Bloom + 1x Starfruit + 1x Coconut</p>
+                                <p class="text-sm text-purple-700 mt-1">1x Grape + 1x Coconut + 1x Dragon Fruit + 1x Cactus + 1x Peach</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-orange-50 to-orange-100 p-4 rounded-lg border border-orange-200">
+                                <h4 class="font-semibold text-orange-800 mb-2">🔥 Divine Recipe</h4>
+                                <p class="text-sm text-orange-700">1x Sugar Apple + 1x Coconut</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-indigo-50 to-indigo-100 p-4 rounded-lg border border-indigo-200">
+                                <h4 class="font-semibold text-indigo-800 mb-2">🌈 Prismatic Recipe</h4>
+                                <p class="text-sm text-indigo-700">3x Bone Blossom + 1x Sugar Apple + 1x Coconut</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6 flex items-center justify-between">
+                            <div class="flex items-center gap-2">
+                                <div class="w-4 h-4 rounded-full" style="background-color: #ffd43b;"></div>
+                                <span class="text-sm text-gray-600">Golden</span>
+                            </div>
+                            <span class="px-3 py-1 bg-garden-green-100 text-garden-green-700 rounded-full text-sm font-semibold">✅ Prismatic Available</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Salad Recipe -->
+                <div class="recipe-card bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-200" data-cook-time="quick" data-minutes="5">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="text-2xl font-bold text-gray-900 flex items-center gap-2">
+                                <span class="text-3xl">🥗</span>
+                                Fresh Garden Salad
+                            </h3>
+                            <div class="flex items-center gap-2">
+                                <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm font-semibold">Easy</span>
+                                <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm font-semibold">⏱️ 5 min</span>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-3">
+                            <div class="bg-gradient-to-r from-green-50 to-green-100 p-3 rounded-lg border border-green-200">
+                                <h4 class="font-semibold text-green-800 mb-1 text-sm">🟢 Uncommon Recipe</h4>
+                                <p class="text-xs text-green-700">2x Tomato</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-blue-50 to-blue-100 p-3 rounded-lg border border-blue-200">
+                                <h4 class="font-semibold text-blue-800 mb-1 text-sm">🔵 Rare Recipe</h4>
+                                <p class="text-xs text-blue-700">5x Tomato</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-yellow-50 to-yellow-100 p-3 rounded-lg border border-yellow-200">
+                                <h4 class="font-semibold text-yellow-800 mb-1 text-sm">🏆 Legendary Recipes</h4>
+                                <p class="text-xs text-yellow-700">2x Blood Banana + 2x Tomato</p>
+                                <p class="text-xs text-yellow-700">1x Bamboo + 1x Mango + 1x Pineapple + 1x Tomato + 1x Beanstalk</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-purple-50 to-purple-100 p-3 rounded-lg border border-purple-200">
+                                <h4 class="font-semibold text-purple-800 mb-1 text-sm">✨ Mythical Recipes</h4>
+                                <p class="text-xs text-purple-700">1x Tomato + 1x Giant Pinecone</p>
+                                <p class="text-xs text-purple-700">2x Sugar Apple + 1x Pepper + 1x Tomato</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-orange-50 to-orange-100 p-3 rounded-lg border border-orange-200">
+                                <h4 class="font-semibold text-orange-800 mb-1 text-sm">🔥 Divine Recipes</h4>
+                                <p class="text-xs text-orange-700">4x Beanstalk + 1x Tomato</p>
+                                <p class="text-xs text-orange-700">2x Bone Blossom + 1x Pineapple + 1x Pepper + 1x Tomato</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-indigo-50 to-indigo-100 p-3 rounded-lg border border-indigo-200">
+                                <h4 class="font-semibold text-indigo-800 mb-1 text-sm">🌈 Prismatic Recipe</h4>
+                                <p class="text-xs text-indigo-700">1x Tomato + 4x Bone Blossom</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6 flex items-center justify-between">
+                            <div class="flex items-center gap-2">
+                                <div class="w-4 h-4 rounded-full" style="background-color: #ff6b6b;"></div>
+                                <span class="text-sm text-gray-600">Red</span>
+                            </div>
+                            <span class="px-3 py-1 bg-garden-green-100 text-garden-green-700 rounded-full text-sm font-semibold">✅ Prismatic Available</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sandwich Recipe -->
+                <div class="recipe-card bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-200" data-cook-time="medium" data-minutes="6">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="text-2xl font-bold text-gray-900 flex items-center gap-2">
+                                <span class="text-3xl">🥪</span>
+                                Gourmet Sandwich
+                            </h3>
+                            <div class="flex items-center gap-2">
+                                <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm font-semibold">Easy</span>
+                                <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm font-semibold">⏱️ 6 min</span>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div class="bg-gradient-to-r from-gray-50 to-gray-100 p-4 rounded-lg border border-gray-200">
+                                <h4 class="font-semibold text-gray-800 mb-2">⚪ Normal Recipe</h4>
+                                <p class="text-sm text-gray-700">2x Tomato + 1x Corn</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-yellow-50 to-yellow-100 p-4 rounded-lg border border-yellow-200">
+                                <h4 class="font-semibold text-yellow-800 mb-2">🏆 Legendary Recipes</h4>
+                                <p class="text-sm text-yellow-700">1x Cacao + 1x Tomato + 1x Corn</p>
+                                <p class="text-sm text-yellow-700 mt-1">1x Tomato + 1x Corn + 1x Elder Strawberry</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-purple-50 to-purple-100 p-4 rounded-lg border border-purple-200">
+                                <h4 class="font-semibold text-purple-800 mb-2">✨ Mythical Recipe</h4>
+                                <p class="text-sm text-purple-700">2x Giant Pinecone + 1x Tomato + 1x Corn</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-orange-50 to-orange-100 p-4 rounded-lg border border-orange-200">
+                                <h4 class="font-semibold text-orange-800 mb-2">🔥 Divine Recipe</h4>
+                                <p class="text-sm text-orange-700">3x Bone Blossom + 1x Tomato + 1x Corn</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-indigo-50 to-indigo-100 p-4 rounded-lg border border-indigo-200">
+                                <h4 class="font-semibold text-indigo-800 mb-2">🌈 Prismatic Recipe</h4>
+                                <p class="text-sm text-indigo-700">1x Tomato + 1x Banana + 3x Bone Blossom</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6 flex items-center justify-between">
+                            <div class="flex items-center gap-2">
+                                <div class="w-4 h-4 rounded-full" style="background-color: #ffa94d;"></div>
+                                <span class="text-sm text-gray-600">Orange</span>
+                            </div>
+                            <span class="px-3 py-1 bg-garden-green-100 text-garden-green-700 rounded-full text-sm font-semibold">✅ Prismatic Available</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pie Recipe -->
+                <div class="recipe-card bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-200" data-cook-time="medium" data-minutes="7">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="text-2xl font-bold text-gray-900 flex items-center gap-2">
+                                <span class="text-3xl">🥧</span>
+                                Homestyle Pie
+                            </h3>
+                            <div class="flex items-center gap-2">
+                                <span class="px-3 py-1 bg-orange-100 text-orange-700 rounded-full text-sm font-semibold">Medium</span>
+                                <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm font-semibold">⏱️ 7 min</span>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div class="bg-gradient-to-r from-gray-50 to-gray-100 p-4 rounded-lg border border-gray-200">
+                                <h4 class="font-semibold text-gray-800 mb-2">⚪ Normal Recipe</h4>
+                                <p class="text-sm text-gray-700">1x Corn + 1x Pumpkin</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-yellow-50 to-yellow-100 p-4 rounded-lg border border-yellow-200">
+                                <h4 class="font-semibold text-yellow-800 mb-2">🏆 Legendary Recipe</h4>
+                                <p class="text-sm text-yellow-700">1x Corn + 1x Coconut</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-purple-50 to-purple-100 p-4 rounded-lg border border-purple-200">
+                                <h4 class="font-semibold text-purple-800 mb-2">✨ Mythical Recipe</h4>
+                                <p class="text-sm text-purple-700">1x Apple + 1x Pumpkin</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-orange-50 to-orange-100 p-4 rounded-lg border border-orange-200">
+                                <h4 class="font-semibold text-orange-800 mb-2">🔥 Divine Recipes</h4>
+                                <p class="text-sm text-orange-700">1x Coconut + 1x Beanstalk</p>
+                                <p class="text-sm text-orange-700 mt-1">1x Coconut + 1x Pepper + 2x Elder Strawberry + 1x Celestiberry</p>
+                                <p class="text-sm text-orange-700 mt-1">3x Sugar Apple + 1x Pumpkin</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-indigo-50 to-indigo-100 p-4 rounded-lg border border-indigo-200">
+                                <h4 class="font-semibold text-indigo-800 mb-2">🌈 Prismatic Recipes</h4>
+                                <p class="text-sm text-indigo-700">1x Pumpkin + 4x Bone Blossom</p>
+                                <p class="text-sm text-indigo-700 mt-1">1x Coconut + 2x Bone Blossom</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6 flex items-center justify-between">
+                            <div class="flex items-center gap-2">
+                                <div class="w-4 h-4 rounded-full" style="background-color: #d4af37;"></div>
+                                <span class="text-sm text-gray-600">Golden</span>
+                            </div>
+                            <span class="px-3 py-1 bg-garden-green-100 text-garden-green-700 rounded-full text-sm font-semibold">✅ Prismatic Available</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hot Dog Recipe -->
+                <div class="recipe-card bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-200" data-cook-time="medium" data-minutes="6">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="text-2xl font-bold text-gray-900 flex items-center gap-2">
+                                <span class="text-3xl">🌭</span>
+                                Spicy Hot Dog
+                            </h3>
+                            <div class="flex items-center gap-2">
+                                <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm font-semibold">Easy</span>
+                                <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm font-semibold">⏱️ 6 min</span>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div class="bg-gradient-to-r from-gray-50 to-gray-100 p-4 rounded-lg border border-gray-200">
+                                <h4 class="font-semibold text-gray-800 mb-2">⚪ Normal Recipe</h4>
+                                <p class="text-sm text-gray-700">1x Banana + 1x Pepper</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-yellow-50 to-yellow-100 p-4 rounded-lg border border-yellow-200">
+                                <h4 class="font-semibold text-yellow-800 mb-2">🏆 Legendary Recipe</h4>
+                                <p class="text-sm text-yellow-700">1x Pepper + 1x Corn</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-purple-50 to-purple-100 p-4 rounded-lg border border-purple-200">
+                                <h4 class="font-semibold text-purple-800 mb-2">✨ Mythical Recipe</h4>
+                                <p class="text-sm text-purple-700">1x Ember Lily + 1x Corn</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-orange-50 to-orange-100 p-4 rounded-lg border border-orange-200">
+                                <h4 class="font-semibold text-orange-800 mb-2">🔥 Divine Recipes</h4>
+                                <p class="text-sm text-orange-700">1x Corn + 4x Ember Lily</p>
+                                <p class="text-sm text-orange-700 mt-1">2x Bone Blossom + 2x Beanstalk + 1x Corn</p>
+                                <p class="text-sm text-orange-700 mt-1">3x Bone Blossom + 1x Violet Corn + 1x Lucky Bamboo</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-indigo-50 to-indigo-100 p-4 rounded-lg border border-indigo-200">
+                                <h4 class="font-semibold text-indigo-800 mb-2">🌈 Prismatic Recipes</h4>
+                                <p class="text-sm text-indigo-700">1x Corn + 4x Bone Blossom</p>
+                                <p class="text-sm text-indigo-700 mt-1">1x Violet Corn + 4x Bone Blossom</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6 flex items-center justify-between">
+                            <div class="flex items-center gap-2">
+                                <div class="w-4 h-4 rounded-full" style="background-color: #ff4757;"></div>
+                                <span class="text-sm text-gray-600">Red-Orange</span>
+                            </div>
+                            <span class="px-3 py-1 bg-garden-green-100 text-garden-green-700 rounded-full text-sm font-semibold">✅ Prismatic Available</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Donut Recipe -->
+                <div class="recipe-card bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-200" data-cook-time="long" data-minutes="9">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="text-2xl font-bold text-gray-900 flex items-center gap-2">
+                                <span class="text-3xl">🍩</span>
+                                Sweet Donut
+                            </h3>
+                            <div class="flex items-center gap-2">
+                                <span class="px-3 py-1 bg-red-100 text-red-700 rounded-full text-sm font-semibold">Hard</span>
+                                <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm font-semibold">⏱️ 9 min</span>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div class="bg-gradient-to-r from-green-50 to-green-100 p-4 rounded-lg border border-green-200">
+                                <h4 class="font-semibold text-green-800 mb-2">🟢 Uncommon Recipes</h4>
+                                <p class="text-sm text-green-700">2x Corn + 1x Spiked Mango</p>
+                                <p class="text-sm text-green-700 mt-1">1x Corn + 1x Blueberry + 1x Strawberry</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-yellow-50 to-yellow-100 p-4 rounded-lg border border-yellow-200">
+                                <h4 class="font-semibold text-yellow-800 mb-2">🏆 Legendary Recipe</h4>
+                                <p class="text-sm text-yellow-700">1x Blood Banana + 1x Moon Melon</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-purple-50 to-purple-100 p-4 rounded-lg border border-purple-200">
+                                <h4 class="font-semibold text-purple-800 mb-2">✨ Mythical Recipe</h4>
+                                <p class="text-sm text-purple-700">1x Sugar Apple + 2x Corn</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-orange-50 to-orange-100 p-4 rounded-lg border border-orange-200">
+                                <h4 class="font-semibold text-orange-800 mb-2">🔥 Divine Recipe</h4>
+                                <p class="text-sm text-orange-700">1x Bone Blossom + 1x Sugar Apple + 1x Banana</p>
+                            </div>
+                            
+                            <div class="bg-gradient-to-r from-indigo-50 to-indigo-100 p-4 rounded-lg border border-indigo-200">
+                                <h4 class="font-semibold text-indigo-800 mb-2">🌈 Prismatic Recipe</h4>
+                                <p class="text-sm text-indigo-700">1x Sugarglaze + 4x Bone Blossom</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6 flex items-center justify-between">
+                            <div class="flex items-center gap-2">
+                                <div class="w-4 h-4 rounded-full" style="background-color: #fd79a8;"></div>
+                                <span class="text-sm text-gray-600">Pink</span>
+                            </div>
+                            <span class="px-3 py-1 bg-garden-green-100 text-garden-green-700 rounded-full text-sm font-semibold">✅ Prismatic Available</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Cooking Guide Section -->
+    <section id="cooking-guide" class="py-20 bg-gradient-to-br from-garden-green-600 to-garden-orange-500">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-bold text-white mb-6">Master the Art of GAG Cooking</h2>
+                <p class="text-xl text-white/90 max-w-3xl mx-auto">
+                    Follow our comprehensive 5-step gag recipe cooking process to create amazing gag recipe dishes and maximize your gag recipe rewards in Grow a Garden
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center">
+                            <span class="text-3xl">🥕</span>
+                        </div>
+                        <div class="w-10 h-10 bg-gradient-to-r from-yellow-400 to-orange-400 rounded-full flex items-center justify-center text-white font-bold text-lg">1</div>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Gather Your Gag Recipe Ingredients</h3>
+                    <p class="text-white/80 leading-relaxed">
+                        Collect the perfect combination of fruits and vegetables from your garden. Each gag recipe requires specific ingredients for different gag recipe rarity levels.
+                    </p>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center">
+                            <span class="text-3xl">📍</span>
+                        </div>
+                        <div class="w-10 h-10 bg-gradient-to-r from-yellow-400 to-orange-400 rounded-full flex items-center justify-center text-white font-bold text-lg">2</div>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Navigate to Gag Recipe Cooking Area</h3>
+                    <p class="text-white/80 leading-relaxed">
+                        Head to the newly added gag recipe cooking section in the lobby. Look for the gag recipe cooking station with the pot and preparation area.
+                    </p>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center">
+                            <span class="text-3xl">➕</span>
+                        </div>
+                        <div class="w-10 h-10 bg-gradient-to-r from-yellow-400 to-orange-400 rounded-full flex items-center justify-center text-white font-bold text-lg">3</div>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Add Gag Recipe Ingredients to Pot</h3>
+                    <p class="text-white/80 leading-relaxed">
+                        Hold each gag recipe ingredient and walk up to the gag recipe cooking pot. Press E to add each item. The timer board shows gag recipe cooking time based on your ingredients.
+                    </p>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center">
+                            <span class="text-3xl">▶️</span>
+                        </div>
+                        <div class="w-10 h-10 bg-gradient-to-r from-yellow-400 to-orange-400 rounded-full flex items-center justify-center text-white font-bold text-lg">4</div>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Start the Gag Recipe Cooking Process</h3>
+                    <p class="text-white/80 leading-relaxed">
+                        Once all gag recipe ingredients are in the pot, press the green COOK button. A timer will appear above the pot showing remaining gag recipe cooking time.
+                    </p>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center">
+                            <span class="text-3xl">📦</span>
+                        </div>
+                        <div class="w-10 h-10 bg-gradient-to-r from-yellow-400 to-orange-400 rounded-full flex items-center justify-center text-white font-bold text-lg">5</div>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Collect Your Gag Recipe Masterpiece</h3>
+                    <p class="text-white/80 leading-relaxed">
+                        When gag recipe cooking completes, approach the pot and press E to collect your finished gag recipe dish. Enjoy the gag recipe rewards and cooking experience!
+                    </p>
+                </div>
+
+                <div class="bg-gradient-to-r from-yellow-500/20 to-orange-500/20 backdrop-blur-lg rounded-2xl p-8 border border-yellow-400/30 lg:col-span-1 md:col-span-2">
+                    <div class="flex items-center gap-4 mb-4">
+                        <span class="text-4xl">💡</span>
+                        <h3 class="text-2xl font-bold text-white">Pro Gag Recipe Chef Tips</h3>
+                    </div>
+                    <ul class="text-white/90 space-y-2">
+                        <li>• Higher rarity gag recipe ingredients create better gag recipe dishes with increased rewards</li>
+                        <li>• Experiment with different gag recipe combinations to discover new gag recipes</li>
+                        <li>• Save rare ingredients for Prismatic gag recipes for maximum value</li>
+                        <li>• Check gag recipe cooking times carefully - longer doesn't always mean better!</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advanced Strategies Section -->
+    <section id="strategies" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-bold text-gray-900 mb-6">Advanced Gag Recipe Cooking Strategies</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Master these expert gag recipe techniques to become the ultimate gag recipe chef and maximize your gag recipe cooking efficiency
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-gradient-to-r from-garden-green-500 to-garden-green-600 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-3xl text-white">📈</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Gag Recipe Rarity Optimization</h3>
+                    <p class="text-gray-600 mb-6">
+                        Focus on Prismatic and Divine gag recipes for maximum gag recipe rewards. Plan your gag recipe ingredient collection around high-value gag recipe combinations.
+                    </p>
+                    <div class="bg-garden-green-50 p-4 rounded-lg border border-garden-green-200">
+                        <h4 class="font-semibold text-garden-green-800 mb-2">Key Strategy:</h4>
+                        <p class="text-sm text-garden-green-700">Always prioritize Bone Blossom collection - it's used in most high-tier gag recipes</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-gradient-to-r from-garden-orange-500 to-garden-orange-600 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-3xl text-white">🎯</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Gag Recipe Ingredient Management</h3>
+                    <p class="text-gray-600 mb-6">
+                        Maintain a balanced inventory of common and rare gag recipe ingredients. Don't waste rare items on low-tier gag recipes.
+                    </p>
+                    <div class="bg-garden-orange-50 p-4 rounded-lg border border-garden-orange-200">
+                        <h4 class="font-semibold text-garden-orange-800 mb-2">Key Strategy:</h4>
+                        <p class="text-sm text-garden-orange-700">Keep a 3:1 ratio of common to rare ingredients for optimal gag recipe flexibility</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-gradient-to-r from-purple-500 to-purple-600 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-3xl text-white">⏰</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Gag Recipe Time Efficiency</h3>
+                    <p class="text-gray-600 mb-6">
+                        Balance gag recipe cooking time with reward value. Sometimes multiple quick gag recipes yield better results than one slow gag recipe.
+                    </p>
+                    <div class="bg-purple-50 p-4 rounded-lg border border-purple-200">
+                        <h4 class="font-semibold text-purple-800 mb-2">Key Strategy:</h4>
+                        <p class="text-sm text-purple-700">Use 5-6 minute gag recipes for consistent income, save 9+ minute gag recipes for special occasions</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-gradient-to-r from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-3xl text-white">🔄</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Gag Recipe Rotation Strategy</h3>
+                    <p class="text-gray-600 mb-6">
+                        Rotate between different gag recipe types to maintain ingredient balance and discover new gag recipe combinations efficiently.
+                    </p>
+                    <div class="bg-blue-50 p-4 rounded-lg border border-blue-200">
+                        <h4 class="font-semibold text-blue-800 mb-2">Key Strategy:</h4>
+                        <p class="text-sm text-blue-700">Follow the 40-30-20-10 rule: 40% easy gag recipes, 30% medium, 20% hard, 10% experimental gag recipes</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-gradient-to-r from-red-500 to-red-600 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-3xl text-white">⚠️</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Common Gag Recipe Mistake Avoidance</h3>
+                    <p class="text-gray-600 mb-6">
+                        Learn from common gag recipe pitfalls that reduce cooking efficiency and waste valuable gag recipe ingredients.
+                    </p>
+                    <div class="bg-red-50 p-4 rounded-lg border border-red-200">
+                        <h4 class="font-semibold text-red-800 mb-2">Avoid These Mistakes:</h4>
+                        <p class="text-sm text-red-700">Don't use Prismatic ingredients for Normal gag recipes, always check gag recipe requirements twice</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-gradient-to-r from-indigo-500 to-indigo-600 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-3xl text-white">🏆</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Master Gag Recipe Chef Techniques</h3>
+                    <p class="text-gray-600 mb-6">
+                        Advanced gag recipe strategies used by top gag recipe chefs to achieve maximum gag recipe cooking mastery and rewards.
+                    </p>
+                    <div class="bg-indigo-50 p-4 rounded-lg border border-indigo-200">
+                        <h4 class="font-semibold text-indigo-800 mb-2">Master Technique:</h4>
+                        <p class="text-sm text-indigo-700">Create gag recipe cooking "chains" - plan 3-4 gag recipes ahead to optimize ingredient usage patterns</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-gray-900 to-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center">
+                <div class="flex items-center justify-center space-x-3 mb-6">
+                    <div class="w-12 h-12 bg-gradient-to-r from-garden-green-500 to-garden-orange-500 rounded-full flex items-center justify-center">
+                        <span class="text-2xl">🍳</span>
+                    </div>
+                    <h3 class="text-3xl font-bold">GAG Recipe Master</h3>
+                </div>
+                <p class="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
+                    Your ultimate gag recipe destination for mastering all 11 gag recipes in Grow a Garden. Cook gag recipes, create gag recipe masterpieces, and conquer every gag recipe challenge!
+                </p>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center max-w-2xl mx-auto">
+                    <div>
+                        <div class="text-2xl font-bold text-garden-green-400">11</div>
+                        <div class="text-sm text-gray-400">Complete Recipes</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold text-garden-orange-400">50+</div>
+                        <div class="text-sm text-gray-400">Recipe Variants</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold text-garden-green-400">6</div>
+                        <div class="text-sm text-gray-400">Rarity Levels</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold text-garden-orange-400">100+</div>
+                        <div class="text-sm text-gray-400">Unique Ingredients</div>
+                    </div>
+                </div>
+                <div class="mt-8 pt-8 border-t border-gray-700">
+                    <p class="text-gray-400">
+                        © 2024 GagRecipe.com - Complete GAG Recipe Collection for Grow a Garden Players
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Recipe Filter & Smooth Scrolling JavaScript -->
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Recipe Filter Functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const recipeCards = document.querySelectorAll('.recipe-card');
+            const recipeGrid = document.getElementById('recipe-grid');
+
+            // Filter counts for dynamic button text
+            const filterCounts = {
+                all: 11,
+                quick: 2,  // Ice Cream (5min), Salad (5min)
+                medium: 7, // Waffle (6min), Sandwich (6min), Hot Dog (6min), Sushi (7min), Pizza (7min), Pie (7min), Cake (8min)
+                long: 2    // Donut (9min), Burger (10min)
+            };
+
+            function updateButtonText(activeFilter) {
+                filterButtons.forEach(btn => {
+                    const filter = btn.dataset.filter;
+                    const count = filterCounts[filter];
+                    const btnText = btn.textContent.split('(')[0].trim();
+                    btn.innerHTML = `${btnText} (${count})`;
+                });
+            }
+
+            function setActiveButton(activeBtn) {
+                filterButtons.forEach(btn => {
+                    btn.classList.remove('active', 'bg-garden-green-500', 'text-white');
+                    btn.classList.add('bg-white', 'text-gray-700', 'border', 'border-gray-300');
+                });
+                
+                activeBtn.classList.add('active', 'bg-garden-green-500', 'text-white');
+                activeBtn.classList.remove('bg-white', 'text-gray-700', 'border', 'border-gray-300');
+            }
+
+            function filterRecipes(filterType) {
+                let visibleCount = 0;
+                
+                recipeCards.forEach(card => {
+                    const cookTime = card.dataset.cookTime;
+                    let shouldShow = false;
+
+                    if (filterType === 'all') {
+                        shouldShow = true;
+                    } else if (filterType === 'quick' && cookTime === 'quick') {
+                        shouldShow = true;
+                    } else if (filterType === 'medium' && cookTime === 'medium') {
+                        shouldShow = true;
+                    } else if (filterType === 'long' && cookTime === 'long') {
+                        shouldShow = true;
+                    }
+
+                    if (shouldShow) {
+                        card.style.display = 'block';
+                        card.style.opacity = '0';
+                        card.style.transform = 'translateY(20px)';
+                        
+                        // Animate in with delay based on position
+                        setTimeout(() => {
+                            card.style.transition = 'all 0.4s ease';
+                            card.style.opacity = '1';
+                            card.style.transform = 'translateY(0)';
+                        }, visibleCount * 100);
+                        
+                        visibleCount++;
+                    } else {
+                        card.style.transition = 'all 0.3s ease';
+                        card.style.opacity = '0';
+                        card.style.transform = 'translateY(-10px)';
+                        
+                        setTimeout(() => {
+                            card.style.display = 'none';
+                        }, 300);
+                    }
+                });
+
+                // Add visual feedback for empty states
+                setTimeout(() => {
+                    if (visibleCount === 0) {
+                        showEmptyState(filterType);
+                    } else {
+                        hideEmptyState();
+                    }
+                }, 400);
+            }
+
+            function showEmptyState(filterType) {
+                hideEmptyState(); // Remove any existing empty state
+                
+                const emptyState = document.createElement('div');
+                emptyState.id = 'empty-state';
+                emptyState.className = 'col-span-full text-center py-12';
+                emptyState.innerHTML = `
+                    <div class="text-6xl mb-4">🔍</div>
+                    <h3 class="text-2xl font-bold text-gray-600 mb-2">No recipes found</h3>
+                    <p class="text-gray-500">Try selecting a different cooking time filter</p>
+                `;
+                
+                recipeGrid.appendChild(emptyState);
+            }
+
+            function hideEmptyState() {
+                const existingEmptyState = document.getElementById('empty-state');
+                if (existingEmptyState) {
+                    existingEmptyState.remove();
+                }
+            }
+
+            // Add click event listeners to filter buttons
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const filterType = this.dataset.filter;
+                    
+                    // Update active button state
+                    setActiveButton(this);
+                    
+                    // Filter recipes with animation
+                    filterRecipes(filterType);
+                    
+                    // Add haptic feedback for mobile devices
+                    if (navigator.vibrate) {
+                        navigator.vibrate(50);
+                    }
+                    
+                    // Analytics tracking (if Google Analytics is loaded)
+                    if (typeof gtag !== 'undefined') {
+                        gtag('event', 'filter_recipes', {
+                            event_category: 'Recipe Interaction',
+                            event_label: filterType,
+                            value: filterCounts[filterType]
+                        });
+                    }
+                });
+            });
+
+            // Initialize with proper button text
+            updateButtonText('all');
+            
+            // Add keyboard support for accessibility
+            filterButtons.forEach(button => {
+                button.addEventListener('keydown', function(e) {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        this.click();
+                    }
+                });
+            });
+
+            // Add hover effects with cooking time tooltips
+            recipeCards.forEach(card => {
+                const minutes = card.dataset.minutes;
+                const cookTime = card.dataset.cookTime;
+                
+                card.setAttribute('title', `Cooking time: ${minutes} minutes (${cookTime} cook)`);
+                
+                // Add subtle animation on hover
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-5px) scale(1.02)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0) scale(1)';
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+    
+    <!-- Main Page -->
+    <url>
+        <loc>https://gagrecipe.com/</loc>
+        <lastmod>2024-08-05</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>1.0</priority>
+    </url>
+    
+    <!-- Recipe Collection Section -->
+    <url>
+        <loc>https://gagrecipe.com/#recipes</loc>
+        <lastmod>2024-08-05</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    
+    <!-- Cooking Guide Section -->
+    <url>
+        <loc>https://gagrecipe.com/#cooking-guide</loc>
+        <lastmod>2024-08-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <!-- Rewards Section -->
+    <url>
+        <loc>https://gagrecipe.com/#rewards</loc>
+        <lastmod>2024-08-05</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <!-- Individual Recipe Pages -->
+    
+    <!-- Legendary Burger Recipe -->
+    <url>
+        <loc>https://gagrecipe.com/#legendary-burger</loc>
+        <lastmod>2024-08-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <!-- Mythical Sushi Recipe -->
+    <url>
+        <loc>https://gagrecipe.com/#mythical-sushi</loc>
+        <lastmod>2024-08-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <!-- Legendary Cake Recipe -->
+    <url>
+        <loc>https://gagrecipe.com/#legendary-cake</loc>
+        <lastmod>2024-08-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <!-- Prismatic Pizza Recipe -->
+    <url>
+        <loc>https://gagrecipe.com/#prismatic-pizza</loc>
+        <lastmod>2024-08-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <!-- Mythical Ice Cream Recipe -->
+    <url>
+        <loc>https://gagrecipe.com/#mythical-icecream</loc>
+        <lastmod>2024-08-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <!-- Divine Waffle Recipe -->
+    <url>
+        <loc>https://gagrecipe.com/#divine-waffle</loc>
+        <lastmod>2024-08-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <!-- Rare Garden Salad Recipe -->
+    <url>
+        <loc>https://gagrecipe.com/#rare-salad</loc>
+        <lastmod>2024-08-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <!-- Uncommon Garden Sandwich Recipe -->
+    <url>
+        <loc>https://gagrecipe.com/#uncommon-sandwich</loc>
+        <lastmod>2024-08-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <!-- Common Garden Soup Recipe -->
+    <url>
+        <loc>https://gagrecipe.com/#common-soup</loc>
+        <lastmod>2024-08-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    
+    <!-- Normal Fresh Bread Recipe -->
+    <url>
+        <loc>https://gagrecipe.com/#normal-bread</loc>
+        <lastmod>2024-08-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    
+    <!-- Prismatic Pancake Stack Recipe -->
+    <url>
+        <loc>https://gagrecipe.com/#prismatic-pancakes</loc>
+        <lastmod>2024-08-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <!-- Additional Resources -->
+    <url>
+        <loc>https://gagrecipe.com/robots.txt</loc>
+        <lastmod>2024-08-05</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.1</priority>
+    </url>
+
+</urlset>
