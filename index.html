@@ -3,6 +3,12 @@
  <head>
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
+  <meta name="theme-color" content="#facc15"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+  <meta name="format-detection" content="telephone=no"/>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
   
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-PE1EH18M2G"></script>
@@ -107,10 +113,34 @@
     }
     
     /* Custom styles */
+    html, body { 
+      height: auto !important;
+      min-height: 0 !important;
+    }
+    
     body { 
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
       background: var(--bg-body);
       color: var(--text-primary);
+      margin: 0;
+      padding: 0;
+    }
+    
+    /* Force remove any min-height from all containers */
+    .relative.overflow-x-hidden {
+      min-height: 0 !important;
+      height: auto !important;
+    }
+    
+    /* Force all main containers to have minimal height */
+    main, section, div {
+      min-height: 0 !important;
+    }
+    
+    /* Specifically target the main content area */
+    #main-content {
+      min-height: 0 !important;
+      height: auto !important;
     }
     /* Sidebar Navigation Styles */
     #side-nav {
@@ -282,16 +312,24 @@
    GAG Recipe Complete Guide 2025 - All Grow a Garden Recipes & Tips
   </title>
   <meta content="Master every GAG recipe in Grow a Garden! Complete GAG recipe guide with pro tips, best GAG recipe combinations, and secret GAG recipe strategies from top players." name="description"/>
-  <link href="https://growagarden-calculator.github.io/gagrecipes/" rel="canonical"/>
-  <link href="https://growagarden-calculator.github.io/en/gagrecipes/" hreflang="en-US" rel="alternate"/>
-  <link href="https://growagarden-calculator.github.io/gagrecipes/" hreflang="x-default" rel="alternate"/>
+  <link href="https://gagrecipe.org/" rel="canonical"/>
+  <link href="https://gagrecipe.org/" hreflang="en-US" rel="alternate"/>
+  <link href="https://gagrecipe.org/" hreflang="x-default" rel="alternate"/>
   <meta content="GAG Recipe Master Guide 2025 - Ultimate Grow a Garden Recipes" property="og:title"/>
   <meta content="Master every GAG recipe combo! Complete GAG recipe guide with secret strategies, pro GAG recipe tips, and all prismatic GAG recipes revealed." property="og:description"/>
-  <meta content="https://growagarden-calculator.github.io/gagrecipes/" property="og:url"/>
+  <meta content="https://gagrecipe.org/" property="og:url"/>
   <meta content="website" property="og:type"/>
   <meta content="summary" name="twitter:card"/>
   <meta content="GAG Recipe Master Guide 2025 - Ultimate Grow a Garden Recipes" name="twitter:title"/>
   <meta content="Master every GAG recipe combo! Complete GAG recipe guide with secret strategies, pro GAG recipe tips, and all prismatic GAG recipes revealed." name="twitter:description"/>
+  <meta property="og:image" content="https://gagrecipe.org/logo/og-image.png"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta name="twitter:image" content="https://gagrecipe.org/logo/twitter-image.png"/>
+  <meta name="author" content="GAG Recipe Team"/>
+  <meta name="keywords" content="GAG recipe, Grow a Garden recipes, GAG cooking guide, prismatic recipes, legendary recipes, Chris P bacon, GAG recipe combinations, Garden cooking game"/>
+  <meta property="og:site_name" content="GAG Recipe - Complete Guide"/>
+  <meta property="og:locale" content="en_US"/>
   
   <!-- Favicon and App Icons -->
   <link href="/logo/favicon.ico" rel="icon" sizes="any" type="image/x-icon"/>
@@ -302,12 +340,74 @@
   <link href="/logo/favicon-512x512.png" rel="icon" sizes="512x512" type="image/png"/>
   <link href="/logo/favicon-2048x2048.png" rel="icon" sizes="2048x2048" type="image/png"/>
   <link href="/logo/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+  
+  <!-- Structured Data for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "GAG Recipe - Complete Guide",
+    "url": "https://gagrecipe.org/",
+    "description": "Master every GAG recipe in Grow a Garden! Complete guide with pro tips and secret strategies.",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://gagrecipe.org/?search={search_term_string}",
+      "query-input": "required name=search_term_string"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "GAG Recipe Team",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://gagrecipe.org/logo/favicon-512x512.png"
+      }
+    }
+  }
+  </script>
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "GAG Recipe Collection",
+    "description": "Complete collection of all Grow a Garden cooking recipes",
+    "itemListElement": [
+      {
+        "@type": "Recipe",
+        "position": 1,
+        "name": "Legendary Burger",
+        "description": "GAG Legendary Burger recipe - Beef Patty + Lettuce + Cheese + Sesame Bun",
+        "recipeIngredient": ["Beef Patty", "Lettuce", "Cheese", "Sesame Bun"],
+        "recipeCategory": "Legendary",
+        "url": "https://gagrecipe.org/#legendary-burger"
+      },
+      {
+        "@type": "Recipe",
+        "position": 2,
+        "name": "Mythical Sushi",
+        "description": "GAG Mythical Sushi recipe - Rice + Nori + Fish + Wasabi",
+        "recipeIngredient": ["Rice", "Nori", "Fish", "Wasabi"],
+        "recipeCategory": "Mythical",
+        "url": "https://gagrecipe.org/#mythical-sushi"
+      },
+      {
+        "@type": "Recipe",
+        "position": 3,
+        "name": "Prismatic Pizza",
+        "description": "GAG Prismatic Pizza recipe - Cheese + Bacon + Pineapple + Dough",
+        "recipeIngredient": ["Cheese", "Bacon", "Pineapple", "Dough"],
+        "recipeCategory": "Prismatic",
+        "url": "https://gagrecipe.org/#prismatic-pizza"
+      }
+    ]
+  }
+  </script>
  </head>
  <body>
   <script>
    !function(){try{var d=document.documentElement,c=d.classList;c.remove('light','dark');var e=localStorage.getItem('theme');if('system'===e||(!e&&true)){var t='(prefers-color-scheme: dark)',m=window.matchMedia(t);if(m.media!==t||m.matches){d.style.colorScheme = 'dark';c.add('dark')}else{d.style.colorScheme = 'light';c.add('light')}}else if(e){c.add(e|| '')}if(e==='light'||e==='dark')d.style.colorScheme=e}catch(e){}}()
   </script>
-  <div class="relative overflow-x-hidden">
+  <div class="relative overflow-x-hidden" style="min-height: auto;">
    <header class="sticky flex flex-wrap md:justify-start md:flex-nowrap z-[52] w-full py-7" style="display: none;">
     <nav aria-label="Global" class="relative max-w-7xl w-full flex flex-wrap justify-between basis-full items-center px-4 md:px-8 mx-auto">
      <div class="">
@@ -442,6 +542,224 @@
         </div>
        </button>
       </div>
+      
+      <!-- Quick Recipe Index moved here -->
+      <div class="mt-16 p-6 bg-white/70 rounded-lg border border-gray-200">
+        <h3 class="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-2">
+         📚 Quick Recipe Index
+        </h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#how-to-make-burger">
+          <span class="text-2xl">
+           🍽️
+          </span>
+          <div>
+           <div class="text-gray-800 font-medium">
+            How to Make
+            <!-- -->
+            Burger
+           </div>
+           <div class="text-sm text-gray-600">
+            10 min
+            <!-- -->
+            •
+            <!-- -->
+            hard
+           </div>
+          </div>
+         </a>
+         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#how-to-make-icecream">
+          <span class="text-2xl">
+           🍽️
+          </span>
+          <div>
+           <div class="text-gray-800 font-medium">
+            How to Make
+            <!-- -->
+            Ice Cream
+           </div>
+           <div class="text-sm text-gray-600">
+            5 min
+            <!-- -->
+            •
+            <!-- -->
+            easy
+           </div>
+          </div>
+         </a>
+         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#how-to-make-sushi">
+          <span class="text-2xl">
+           🍽️
+          </span>
+          <div>
+           <div class="text-gray-800 font-medium">
+            How to Make
+            <!-- -->
+            Sushi
+           </div>
+           <div class="text-sm text-gray-600">
+            7 min
+            <!-- -->
+            •
+            <!-- -->
+            medium
+           </div>
+          </div>
+         </a>
+         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#how-to-make-cake">
+          <span class="text-2xl">
+           🍽️
+          </span>
+          <div>
+           <div class="text-gray-800 font-medium">
+            How to Make
+            <!-- -->
+            Cake
+           </div>
+           <div class="text-sm text-gray-600">
+            8 min
+            <!-- -->
+            •
+            <!-- -->
+            hard
+           </div>
+          </div>
+         </a>
+         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#how-to-make-pizza">
+          <span class="text-2xl">
+           🍽️
+          </span>
+          <div>
+           <div class="text-gray-800 font-medium">
+            How to Make
+            <!-- -->
+            Pizza
+           </div>
+           <div class="text-sm text-gray-600">
+            7 min
+            <!-- -->
+            •
+            <!-- -->
+            medium
+           </div>
+          </div>
+         </a>
+         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#how-to-make-salad">
+          <span class="text-2xl">
+           🍽️
+          </span>
+          <div>
+           <div class="text-gray-800 font-medium">
+            How to Make
+            <!-- -->
+            Salad
+           </div>
+           <div class="text-sm text-gray-600">
+            5 min
+            <!-- -->
+            •
+            <!-- -->
+            easy
+           </div>
+          </div>
+         </a>
+         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#how-to-make-hotdog">
+          <span class="text-2xl">
+           🍽️
+          </span>
+          <div>
+           <div class="text-gray-800 font-medium">
+            How to Make
+            <!-- -->
+            Hot Dog
+           </div>
+           <div class="text-sm text-gray-600">
+            6 min
+            <!-- -->
+            •
+            <!-- -->
+            medium
+           </div>
+          </div>
+         </a>
+         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#how-to-make-pie">
+          <span class="text-2xl">
+           🍽️
+          </span>
+          <div>
+           <div class="text-gray-800 font-medium">
+            How to Make
+            <!-- -->
+            Pie
+           </div>
+           <div class="text-sm text-gray-600">
+            7 min
+            <!-- -->
+            •
+            <!-- -->
+            medium
+           </div>
+          </div>
+         </a>
+         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#how-to-make-sandwich">
+          <span class="text-2xl">
+           🍽️
+          </span>
+          <div>
+           <div class="text-gray-800 font-medium">
+            How to Make
+            <!-- -->
+            Sandwich
+           </div>
+           <div class="text-sm text-gray-600">
+            6 min
+            <!-- -->
+            •
+            <!-- -->
+            medium
+           </div>
+          </div>
+         </a>
+         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#how-to-make-waffle">
+          <span class="text-2xl">
+           🍽️
+          </span>
+          <div>
+           <div class="text-gray-800 font-medium">
+            How to Make
+            <!-- -->
+            Waffle
+           </div>
+           <div class="text-sm text-gray-600">
+            6 min
+            <!-- -->
+            •
+            <!-- -->
+            medium
+           </div>
+          </div>
+         </a>
+         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#how-to-make-donut">
+          <span class="text-2xl">
+           🍽️
+          </span>
+          <div>
+           <div class="text-gray-800 font-medium">
+            How to Make
+            <!-- -->
+            Donut
+           </div>
+           <div class="text-sm text-gray-600">
+            9 min
+            <!-- -->
+            •
+            <!-- -->
+            hard
+           </div>
+          </div>
+         </a>
+        </div>
+       </div>
      </div>
     </section>
     
@@ -5215,222 +5533,7 @@
          </div>
         </div>
        </div>
-       <div class="mt-16 p-6 bg-white/70 rounded-lg border border-gray-200">
-        <h3 class="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-2">
-         📚 Quick Recipe Index
-        </h3>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
-         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#how-to-make-burger">
-          <span class="text-2xl">
-           🍽️
-          </span>
-          <div>
-           <div class="text-gray-800 font-medium">
-            How to Make
-            <!-- -->
-            Burger
-           </div>
-           <div class="text-sm text-gray-600">
-            10 min
-            <!-- -->
-            •
-            <!-- -->
-            hard
-           </div>
-          </div>
-         </a>
-         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#how-to-make-icecream">
-          <span class="text-2xl">
-           🍽️
-          </span>
-          <div>
-           <div class="text-gray-800 font-medium">
-            How to Make
-            <!-- -->
-            Ice Cream
-           </div>
-           <div class="text-sm text-gray-600">
-            5 min
-            <!-- -->
-            •
-            <!-- -->
-            easy
-           </div>
-          </div>
-         </a>
-         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#how-to-make-sushi">
-          <span class="text-2xl">
-           🍽️
-          </span>
-          <div>
-           <div class="text-gray-800 font-medium">
-            How to Make
-            <!-- -->
-            Sushi
-           </div>
-           <div class="text-sm text-gray-600">
-            7 min
-            <!-- -->
-            •
-            <!-- -->
-            medium
-           </div>
-          </div>
-         </a>
-         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#how-to-make-cake">
-          <span class="text-2xl">
-           🍽️
-          </span>
-          <div>
-           <div class="text-gray-800 font-medium">
-            How to Make
-            <!-- -->
-            Cake
-           </div>
-           <div class="text-sm text-gray-600">
-            8 min
-            <!-- -->
-            •
-            <!-- -->
-            hard
-           </div>
-          </div>
-         </a>
-         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#how-to-make-pizza">
-          <span class="text-2xl">
-           🍽️
-          </span>
-          <div>
-           <div class="text-gray-800 font-medium">
-            How to Make
-            <!-- -->
-            Pizza
-           </div>
-           <div class="text-sm text-gray-600">
-            7 min
-            <!-- -->
-            •
-            <!-- -->
-            medium
-           </div>
-          </div>
-         </a>
-         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#how-to-make-salad">
-          <span class="text-2xl">
-           🍽️
-          </span>
-          <div>
-           <div class="text-gray-800 font-medium">
-            How to Make
-            <!-- -->
-            Salad
-           </div>
-           <div class="text-sm text-gray-600">
-            5 min
-            <!-- -->
-            •
-            <!-- -->
-            easy
-           </div>
-          </div>
-         </a>
-         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#how-to-make-hotdog">
-          <span class="text-2xl">
-           🍽️
-          </span>
-          <div>
-           <div class="text-gray-800 font-medium">
-            How to Make
-            <!-- -->
-            Hot Dog
-           </div>
-           <div class="text-sm text-gray-600">
-            6 min
-            <!-- -->
-            •
-            <!-- -->
-            medium
-           </div>
-          </div>
-         </a>
-         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#how-to-make-pie">
-          <span class="text-2xl">
-           🍽️
-          </span>
-          <div>
-           <div class="text-gray-800 font-medium">
-            How to Make
-            <!-- -->
-            Pie
-           </div>
-           <div class="text-sm text-gray-600">
-            7 min
-            <!-- -->
-            •
-            <!-- -->
-            medium
-           </div>
-          </div>
-         </a>
-         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#how-to-make-sandwich">
-          <span class="text-2xl">
-           🍽️
-          </span>
-          <div>
-           <div class="text-gray-800 font-medium">
-            How to Make
-            <!-- -->
-            Sandwich
-           </div>
-           <div class="text-sm text-gray-600">
-            6 min
-            <!-- -->
-            •
-            <!-- -->
-            medium
-           </div>
-          </div>
-         </a>
-         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#how-to-make-waffle">
-          <span class="text-2xl">
-           🍽️
-          </span>
-          <div>
-           <div class="text-gray-800 font-medium">
-            How to Make
-            <!-- -->
-            Waffle
-           </div>
-           <div class="text-sm text-gray-600">
-            6 min
-            <!-- -->
-            •
-            <!-- -->
-            medium
-           </div>
-          </div>
-         </a>
-         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#how-to-make-donut">
-          <span class="text-2xl">
-           🍽️
-          </span>
-          <div>
-           <div class="text-gray-800 font-medium">
-            How to Make
-            <!-- -->
-            Donut
-           </div>
-           <div class="text-sm text-gray-600">
-            9 min
-            <!-- -->
-            •
-            <!-- -->
-            hard
-           </div>
-          </div>
-         </a>
-        </div>
-       </div>
+
       </div>
      </section>
      <section class="py-16 bg-gradient-to-br from-green-50 via-white to-green-50" id="cooking-system">
@@ -7093,9 +7196,9 @@
     </div>
     
     <!-- GAG Recipe Updates Section -->
-    <section class="py-12 bg-gradient-to-b from-gray-50 to-white">
+    <section class="py-3 bg-gradient-to-b from-gray-50 to-white">
      <div class="container mx-auto px-4">
-      <h2 class="text-3xl md:text-4xl font-bold text-center mb-8 bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent">
        📅 Latest GAG Recipe Updates & News
       </h2>
       <div class="max-w-3xl mx-auto">
@@ -7129,15 +7232,13 @@
          </div>
         </div>
        </div>
-       <div class="text-center mt-6">
+       <div class="text-center mt-3">
         <p class="text-gray-900 text-sm">Check back weekly for the latest GAG recipe updates and community discoveries!</p>
        </div>
       </div>
      </div>
     </section>
-    
-    <section aria-atomic="false" aria-label="Notifications alt+T" aria-live="polite" aria-relevant="additions text" tabindex="-1">
-    </section>
+
    </main>
    <footer class="relative bg-gray-50 overflow-hidden">
     <div class="absolute inset-0 opacity-20">
@@ -7146,7 +7247,7 @@
      <div class="absolute right-10 bottom-10 w-32 h-32 rounded-full bg-blue-500 blur-2xl">
      </div>
     </div>
-    <div class="relative container px-6 py-16 mx-auto">
+    <div class="relative container px-6 py-8 mx-auto">
      <div class="grid grid-cols-1 gap-8 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3">
       <section class="transform transition-all duration-300 hover:translate-y-[-2px]">
        <p class="font-bold text-lg text-gray-900 mb-6">
