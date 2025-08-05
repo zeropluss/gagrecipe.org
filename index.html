@@ -173,8 +173,7 @@
          Quick Filter:
         </label>
         <button aria-autocomplete="none" aria-controls="radix-:Rkhkvfafcq:" aria-expanded="false" class="flex h-10 items-center justify-between rounded-md border px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 [&amp;&gt;span]:line-clamp-1 w-full sm:w-[280px] bg-gray-800 border-gray-700 text-white" data-state="closed" dir="ltr" role="combobox" type="button">
-         <span style="pointer-events:none">
-         </span>
+         <span style="pointer-events:none">All Recipes</span>
          <svg aria-hidden="true" class="lucide lucide-chevron-down h-4 w-4 opacity-50" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
           <path d="m6 9 6 6 6-6">
           </path>
@@ -5987,67 +5986,34 @@
         });
       });
       
-      // Recipe filtering functionality - Debug version
-      console.log('Starting recipe filter setup...');
-      
-      // More specific selector for filter buttons
+      // Recipe filtering functionality
       const recipesSection = document.getElementById('recipes');
-      if (!recipesSection) {
-        console.error('Recipes section not found!');
-        return;
-      }
+      if (!recipesSection) return;
       
-      // Try multiple ways to find filter buttons
-      let filterButtons = recipesSection.querySelectorAll('button.inline-flex');
-      if (filterButtons.length === 0) {
-        console.log('Trying alternative selector for filter buttons...');
-        const buttonContainer = recipesSection.querySelector('div.flex.flex-wrap.justify-center.gap-4');
-        if (buttonContainer) {
-          filterButtons = buttonContainer.querySelectorAll('button');
-        }
-      }
+      // Find filter buttons - the 4 buttons under "Quick Filter"
+      const filterButtonsContainer = recipesSection.querySelector('.flex.flex-wrap.justify-center.gap-4');
+      const filterButtons = filterButtonsContainer ? filterButtonsContainer.querySelectorAll('button') : [];
       
-      console.log('Found filter buttons:', filterButtons.length);
-      filterButtons.forEach((btn, i) => console.log(`Button ${i}:`, btn.textContent.trim()));
-      
-      // Find recipe grid - try multiple selectors
-      let recipeGrid = recipesSection.querySelector('.grid');
-      if (!recipeGrid) {
-        recipeGrid = recipesSection.querySelector('[class*="grid-cols"]');
-      }
-      
-      // Find recipe cards - try multiple selectors
-      let recipeCards = [];
-      if (recipeGrid) {
-        recipeCards = Array.from(recipeGrid.children).filter(child => {
-          return child.classList.contains('bg-gray-800') || 
-                 child.className.includes('bg-gray-800');
-        });
-      }
-      
-      console.log('Found recipe grid:', recipeGrid ? 'Yes' : 'No');
-      console.log('Found recipe cards:', recipeCards.length);
+      // Find recipe cards
+      const recipeGrid = recipesSection.querySelector('.grid');
+      const recipeCards = recipeGrid ? Array.from(recipeGrid.children) : [];
       
       // Add data attributes to recipe cards based on cooking time
-      recipeCards.forEach((card, idx) => {
-        // Try multiple selectors to find time element
-        let timeElement = card.querySelector('span.text-sm');
-        if (!timeElement) {
-          // Try to find time in any element containing "min"
-          const allSpans = card.querySelectorAll('span');
-          for (let span of allSpans) {
-            if (span.textContent.includes('min')) {
-              timeElement = span;
-              break;
-            }
+      recipeCards.forEach(card => {
+        // Find time element - look for span containing "min"
+        const timeSpans = card.querySelectorAll('span');
+        let timeElement = null;
+        
+        for (let span of timeSpans) {
+          if (span.textContent.includes('min')) {
+            timeElement = span;
+            break;
           }
         }
         
         if (timeElement) {
           const timeText = timeElement.textContent.trim();
-          console.log(`Card ${idx} time text:`, timeText);
           const minutes = parseInt(timeText.match(/\d+/)?.[0] || '0');
-          console.log(`Card ${idx} minutes:`, minutes);
           
           if (minutes < 5) {
             card.setAttribute('data-difficulty', 'easy');
@@ -6056,8 +6022,6 @@
           } else {
             card.setAttribute('data-difficulty', 'hard');
           }
-        } else {
-          console.log(`Card ${idx}: No time element found`);
         }
       });
       
@@ -6071,14 +6035,9 @@
       }
       
       // Filter button click handler
-      console.log('Setting up click handlers for', filterButtons.length, 'buttons');
-      
-      filterButtons.forEach((button, index) => {
-        console.log(`Button ${index}:`, button.textContent);
-        
+      filterButtons.forEach(button => {
         button.addEventListener('click', function(e) {
           e.preventDefault();
-          console.log('Filter button clicked:', this.textContent);
           
           // Remove active state from all buttons
           filterButtons.forEach(btn => {
@@ -6102,18 +6061,13 @@
             filterType = 'hard';
           }
           
-          console.log('Filter type:', filterType);
-          
-          // Show/hide recipe cards with animation
+          // Show/hide recipe cards
           let visibleCount = 0;
-          console.log('Filtering', recipeCards.length, 'cards');
-          
-          recipeCards.forEach((card, idx) => {
+          recipeCards.forEach(card => {
             const difficulty = card.getAttribute('data-difficulty');
-            console.log(`Card ${idx} difficulty:`, difficulty);
             
             if (filterType === 'all' || difficulty === filterType) {
-              card.style.display = 'block';
+              card.style.display = '';
               card.classList.add('animate-fadeIn');
               visibleCount++;
             } else {
@@ -6121,8 +6075,6 @@
               card.classList.remove('animate-fadeIn');
             }
           });
-          
-          console.log('Visible cards after filter:', visibleCount);
           
           // Update result counter
           if (resultCounter) {
