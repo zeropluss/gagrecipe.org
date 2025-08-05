@@ -1,0 +1,1159 @@
+<!DOCTYPE html>
+<html lang="sv">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
+  <meta name="theme-color" content="#facc15"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+  <meta name="format-detection" content="telephone=no"/>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PE1EH18M2G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-PE1EH18M2G');
+  </script>
+
+  <script defer data-domain="gagrecipe.org" src="https://click.pageview.click/js/script.js"></script>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="color-mapping.css">
+  <style>
+    /* Professional Garden Theme Color System */
+    :root {
+      /* ===== 1. Primary Colors (Green - Garden Theme) ===== */
+      --primary-50: #f0fdf4;
+      --primary-100: #dcfce7;
+      --primary-200: #bbf7d0;
+      --primary-300: #86efac;
+      --primary-400: #4ade80;
+      --primary-500: #22c55e;
+      --primary-600: #16a34a;
+      --primary-700: #15803d;
+      --primary-800: #166534;
+      --primary-900: #14532d;
+
+      /* ===== 2. Secondary Colors (Earth Brown - Warmth) ===== */
+      --secondary-50: #fef3e2;
+      --secondary-100: #fde7c7;
+      --secondary-200: #fbd38d;
+      --secondary-300: #f5b054;
+      --secondary-400: #ed8936;
+      --secondary-500: #dd6b20;
+      --secondary-600: #c05621;
+      --secondary-700: #9c4221;
+      --secondary-800: #7b341e;
+      --secondary-900: #65351b;
+      
+      /* ===== 3. Accent Colors (Tomato Red - Appetite) ===== */
+      --accent-400: #fc8181;
+      --accent-500: #f56565;
+      --accent-600: #e53e3e;
+
+      /* ===== 4. Neutral Colors (Slate Gray - Professional) ===== */
+      --neutral-50: #f8fafc;
+      --neutral-100: #f1f5f9;
+      --neutral-200: #e2e8f0;
+      --neutral-300: #cbd5e1;
+      --neutral-400: #94a3b8;
+      --neutral-500: #64748b;
+      --neutral-600: #475569;
+      --neutral-700: #334155;
+      --neutral-800: #1e293b;
+      --neutral-900: #0f172a;
+
+      /* ===== 5. Semantic Colors ===== */
+      --success: #22c55e;
+      --warning: #f59e0b;
+      --error: #ef4444;
+      --info: #3b82f6;
+
+      /* ===== 6. Applied Colors ===== */
+      --bg-body: var(--neutral-50);
+      --bg-surface: #ffffff;
+      --bg-overlay: rgba(0, 0, 0, 0.5);
+      --text-primary: var(--neutral-800);
+      --text-secondary: var(--neutral-600);
+      --text-muted: var(--neutral-500);
+      --border-default: var(--neutral-200);
+      --border-hover: var(--neutral-300);
+      
+      /* ===== 7. Shadows ===== */
+      --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+      --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+      --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+      --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+
+      /* ===== 8. Recipe Category Colors ===== */
+      /* Vegetarian/Salads - Use primary green */
+      --recipe-veg: var(--primary-500);
+      --recipe-veg-light: var(--primary-100);
+      --recipe-veg-dark: var(--primary-700);
+      
+      /* Meat dishes - Use warm brown */
+      --recipe-meat: var(--secondary-500);
+      --recipe-meat-light: var(--secondary-100);
+      --recipe-meat-dark: var(--secondary-700);
+      
+      /* Desserts - Soft pink */
+      --recipe-dessert: #ec4899;
+      --recipe-dessert-light: #fce7f3;
+      --recipe-dessert-dark: #be185d;
+      
+      /* Drinks/Seafood - Refreshing blue */
+      --recipe-drink: #3b82f6;
+      --recipe-drink-light: #dbeafe;
+      --recipe-drink-dark: #1e40af;
+    }
+    
+    /* Custom styles */
+    html, body { 
+      height: auto !important;
+      min-height: 0 !important;
+    }
+    
+    body { 
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      background: var(--bg-body);
+      color: var(--text-primary);
+      margin: 0;
+      padding: 0;
+    }
+    
+    /* Force remove any min-height from all containers */
+    .relative.overflow-x-hidden {
+      min-height: 0 !important;
+      height: auto !important;
+    }
+    
+    /* Force all main containers to have minimal height */
+    main, section, div {
+      min-height: 0 !important;
+    }
+    
+    /* Specifically target the main content area */
+    #main-content {
+      min-height: 0 !important;
+      height: auto !important;
+    }
+    /* Sidebar Navigation Styles */
+    #side-nav {
+      scrollbar-width: thin;
+      scrollbar-color: rgba(255, 255, 255, 0.3) transparent;
+      box-shadow: 4px 0 20px rgba(0, 0, 0, 0.15);
+    }
+    
+    #side-nav::-webkit-scrollbar {
+      width: 6px;
+    }
+    
+    #side-nav::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    
+    #side-nav::-webkit-scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.3);
+      border-radius: 3px;
+    }
+    
+    #side-nav::-webkit-scrollbar-thumb:hover {
+      background: rgba(255, 255, 255, 0.5);
+    }
+    
+    /* Sidebar Animation Enhancements */
+    #side-nav {
+      transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    #main-content {
+      transition: margin-left 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    /* Navigation Item Hover Effects */
+    .nav-item {
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .nav-item::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      height: 100%;
+      width: 3px;
+      background: var(--secondary-400);
+      transform: scaleY(0);
+      transition: transform 0.3s ease;
+    }
+    
+    .nav-item:hover::before,
+    .nav-item.active::before {
+      transform: scaleY(1);
+    }
+    
+    /* Pulse animation for initial guide */
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.7; }
+    }
+    
+    .animate-pulse {
+      animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    }
+    
+    /* Dark mode overrides */
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-body: #0f1419;
+        --bg-surface: #1a1f2e;
+        --text-primary: var(--neutral-100);
+        --text-secondary: var(--neutral-300);
+        --text-muted: var(--neutral-400);
+        --border-default: var(--neutral-800);
+        --border-hover: var(--neutral-700);
+        --primary-500: #34d399;
+        --primary-600: #10b981;
+        --secondary-500: #ed8936;
+        --accent-500: #f56565;
+        --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+        --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.4);
+      }
+    }
+    .bg-clip-text { -webkit-background-clip: text; background-clip: text; }
+    .text-transparent { color: transparent; }
+    
+    /* Additional styles for elements */
+    .ring-offset-background { --tw-ring-offset-color: #374151; }
+    .ring-offset-2 { --tw-ring-offset-width: 2px; }
+    .focus-visible\:ring-2:focus-visible { --tw-ring-width: 2px; }
+    .focus-visible\:ring-ring:focus-visible { --tw-ring-color: #3b82f6; }
+    .hover\:bg-accent:hover { background-color: #f3f4f6; }
+    .hover\:text-accent-foreground:hover { color: #111827; }
+    .dark .hover\:bg-accent:hover { background-color: #374151; }
+    .dark .hover\:text-accent-foreground:hover { color: #f9fafb; }
+    
+    /* Gradient backgrounds */
+    .bg-gradient-to-r { background-image: linear-gradient(to right, var(--tw-gradient-stops)); }
+    .bg-gradient-to-b { background-image: linear-gradient(to bottom, var(--tw-gradient-stops)); }
+    .bg-gradient-to-br { background-image: linear-gradient(to bottom right, var(--tw-gradient-stops)); }
+    .from-green-400 { --tw-gradient-from: #4ade80; --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to); }
+    .to-blue-500 { --tw-gradient-to: #3b82f6; }
+    .from-yellow-400 { --tw-gradient-from: #facc15; --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to); }
+    .to-orange-400 { --tw-gradient-to: #fb923c; }
+    
+    /* Responsive visibility */
+    @media (min-width: 768px) {
+      .md\:hidden { display: none !important; }
+      .md\:block { display: block !important; }
+      .md\:flex { display: flex !important; }
+    }
+    
+    /* Transitions */
+    .transition-all { transition-property: all; }
+    .duration-300 { transition-duration: 300ms; }
+    .duration-200 { transition-duration: 200ms; }
+    
+    /* Transform on hover */
+    .hover\:transform:hover { transform: translateZ(0); }
+    .hover\:scale-105:hover { transform: scale(1.05); }
+    
+    /* Recipe filter animations */
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    .animate-fadeIn {
+      animation: fadeIn 0.3s ease-out forwards;
+    }
+    
+    /* Enhanced card hover effects */
+    .group:hover .group-hover\:scale-105 {
+      transform: scale(1.05);
+    }
+    
+    /* Gradient text animation */
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    
+    .animate-gradient {
+      background-size: 200% 200%;
+      animation: gradientShift 3s ease infinite;
+    }
+    
+    /* Shadow glow animation */
+    .hover\:shadow-green-500\/20:hover {
+      box-shadow: 0 20px 25px -5px rgba(34, 197, 94, 0.2), 0 10px 10px -5px rgba(34, 197, 94, 0.1);
+    }
+    
+    .hover\:shadow-yellow-500\/20:hover {
+      box-shadow: 0 20px 25px -5px rgba(234, 179, 8, 0.2), 0 10px 10px -5px rgba(234, 179, 8, 0.1);
+    }
+  </style>
+  <link as="script" href="https://app.pageview.app/js/script.js" rel="preload"/>
+ 
+  <title>
+   GAG Recept Komplett Guide 2025 - Alla Grow a Garden Recept & Tips
+  </title>
+  <meta content="Bemästra varje GAG-recept i Grow a Garden! Komplett GAG-receptguide med proffstips, bästa GAG-receptkombinationer och hemliga GAG-receptstrategier från toppspelare." name="description"/>
+  <link href="https://gagrecipe.org/sv/" rel="canonical"/>
+  <link href="https://gagrecipe.org/sv/" hreflang="sv-SE" rel="alternate"/>
+  <link href="https://gagrecipe.org/" hreflang="x-default" rel="alternate"/>
+  <meta content="GAG Recept Masterguide 2025 - Ultimata Grow a Garden Recept" property="og:title"/>
+  <meta content="Bemästra varje GAG-receptkombo! Komplett GAG-receptguide med hemliga strategier, proffsiga GAG-recept-tips och alla prismatiska GAG-recept avslöjade." property="og:description"/>
+  <meta content="https://gagrecipe.org/sv/" property="og:url"/>
+  <meta content="website" property="og:type"/>
+  <meta content="summary" name="twitter:card"/>
+  <meta content="GAG Recept Masterguide 2025 - Ultimata Grow a Garden Recept" name="twitter:title"/>
+  <meta content="Bemästra varje GAG-receptkombo! Komplett GAG-receptguide med hemliga strategier, proffsiga GAG-recept-tips och alla prismatiska GAG-recept avslöjade." name="twitter:description"/>
+  <meta property="og:image" content="https://gagrecipe.org/logo/og-image.png"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta name="twitter:image" content="https://gagrecipe.org/logo/twitter-image.png"/>
+  <meta name="author" content="GAG Recipe Team"/>
+  <meta name="keywords" content="GAG recept, Grow a Garden recept, GAG matlagningsguide, prismatiska recept, legendariska recept, Chris P bacon, GAG receptkombinationer, Garden matlagningsspel"/>
+  <meta property="og:site_name" content="GAG Recept - Komplett Guide"/>
+  <meta property="og:locale" content="sv_SE"/>
+  
+  <!-- Favicon and App Icons -->
+  <link href="/logo/favicon.ico" rel="icon" sizes="any" type="image/x-icon"/>
+  <link href="/logo/favicon.svg" rel="icon" type="image/svg+xml"/>
+  <link href="/logo/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+  <link href="/logo/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+  <link href="/logo/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/>
+  <link href="/logo/favicon-512x512.png" rel="icon" sizes="512x512" type="image/png"/>
+  <link href="/logo/favicon-2048x2048.png" rel="icon" sizes="2048x2048" type="image/png"/>
+  <link href="/logo/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+  
+  <!-- Structured Data for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "GAG Recept - Komplett Guide",
+    "url": "https://gagrecipe.org/sv/",
+    "description": "Bemästra varje GAG-recept i Grow a Garden! Komplett guide med proffstips och hemliga strategier.",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://gagrecipe.org/sv/?search={search_term_string}",
+      "query-input": "required name=search_term_string"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "GAG Recipe Team",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://gagrecipe.org/logo/favicon-512x512.png"
+      }
+    }
+  }
+  </script>
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "GAG Receptsamling",
+    "description": "Komplett samling av alla Grow a Garden matlagningsrecept",
+    "itemListElement": [
+      {
+        "@type": "Recipe",
+        "position": 1,
+        "name": "Legendarisk Burgare",
+        "description": "GAG Legendarisk Burgare recept - Köttbiff + Sallad + Ost + Sesambulle",
+        "recipeIngredient": ["Köttbiff", "Sallad", "Ost", "Sesambulle"],
+        "recipeCategory": "Legendarisk",
+        "url": "https://gagrecipe.org/sv/#legendarisk-burgare"
+      },
+      {
+        "@type": "Recipe",
+        "position": 2,
+        "name": "Mytisk Sushi",
+        "description": "GAG Mytisk Sushi recept - Ris + Nori + Fisk + Wasabi",
+        "recipeIngredient": ["Ris", "Nori", "Fisk", "Wasabi"],
+        "recipeCategory": "Mytisk",
+        "url": "https://gagrecipe.org/sv/#mytisk-sushi"
+      },
+      {
+        "@type": "Recipe",
+        "position": 3,
+        "name": "Prismatisk Pizza",
+        "description": "GAG Prismatisk Pizza recept - Ost + Bacon + Ananas + Deg",
+        "recipeIngredient": ["Ost", "Bacon", "Ananas", "Deg"],
+        "recipeCategory": "Prismatisk",
+        "url": "https://gagrecipe.org/sv/#prismatisk-pizza"
+      }
+    ]
+  }
+  </script>
+ </head>
+ <body>
+  <script>
+   !function(){try{var d=document.documentElement,c=d.classList;c.remove('light','dark');var e=localStorage.getItem('theme');if('system'===e||(!e&&true)){var t='(prefers-color-scheme: dark)',m=window.matchMedia(t);if(m.media!==t||m.matches){d.style.colorScheme = 'dark';c.add('dark')}else{d.style.colorScheme = 'light';c.add('light')}}else if(e){c.add(e|| '')}if(e==='light'||e==='dark')d.style.colorScheme=e}catch(e){}}()
+  </script>
+  <div class="relative overflow-x-hidden" style="min-height: auto;">
+   <header class="sticky flex flex-wrap md:justify-start md:flex-nowrap z-[52] w-full py-7" style="display: none;">
+    <nav aria-label="Global" class="relative max-w-7xl w-full flex flex-wrap justify-between basis-full items-center px-4 md:px-8 mx-auto">
+     <div class="">
+
+     </div>
+
+
+
+    </nav>
+   </header>
+   <!-- Sidebar Navigation -->
+   <aside id="side-nav" class="fixed left-0 top-0 h-screen w-72 z-40 transform transition-transform duration-500 ease-out shadow-2xl" style="background: linear-gradient(180deg, var(--primary-600) 0%, var(--primary-700) 100%); backdrop-filter: blur(16px);">
+    <!-- Sidebar Header -->
+    <div class="flex items-center justify-between p-4 border-b border-white/20">
+     <div class="flex items-center space-x-2">
+      <div class="w-8 h-8 rounded-lg flex items-center justify-center text-white text-lg" style="background: var(--secondary-500);">
+       📖
+      </div>
+      <h3 class="text-lg font-bold text-white">Innehållsförteckning</h3>
+     </div>
+     <button id="sidebar-toggle" class="p-2 rounded-lg text-white hover:bg-white/10 transition-colors duration-200 lg:hidden">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+      </svg>
+     </button>
+    </div>
+    
+    <!-- Navigation Content -->
+    <div class="px-4 py-4 h-full overflow-y-auto" style="height: calc(100vh - 80px);">
+     <nav class="space-y-1 text-sm" aria-label="Section navigation">
+      <a href="#recept" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+       <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">📜</span>
+       <span class="font-medium">Alla Recept</span>
+      </a>
+      
+      <a href="#matlagningsguide" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+       <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">🍳</span>
+       <span class="font-medium">Matlagningsguide</span>
+      </a>
+      
+      <a href="#ingrediensdatabas" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+       <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">🥕</span>
+       <span class="font-medium">Ingrediensdatabas</span>
+      </a>
+      
+      <a href="#strategi-tips" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+       <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">💡</span>
+       <span class="font-medium">Strategi & Tips</span>
+      </a>
+      
+      <a href="#event-info" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+       <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">🎉</span>
+       <span class="font-medium">Eventinformation</span>
+      </a>
+      
+      <a href="#recept-rankning" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+       <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">🏆</span>
+       <span class="font-medium">Receptrankning</span>
+      </a>
+      
+      <a href="#vanliga-fragor" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+       <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">❓</span>
+       <span class="font-medium">Vanliga Frågor</span>
+      </a>
+      
+      <a href="#snabbreferens" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+       <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">📋</span>
+       <span class="font-medium">Snabbreferens</span>
+      </a>
+     </nav>
+     
+     <!-- Footer -->
+     <div class="mt-6 pt-4 border-t border-white/20">
+      <div class="text-xs text-white/70 text-center">
+       <p>Navigera enkelt!</p>
+       <p class="mt-1">Klicka på valfri sektion</p>
+      </div>
+     </div>
+    </div>
+   </aside>
+
+   <!-- Mobile Menu Button (only for mobile) -->
+   <button id="menu-btn" class="fixed left-4 top-4 z-50 p-3 rounded-xl shadow-lg transition-all duration-300 transform hover:scale-105 lg:hidden" style="background: var(--primary-600); color: white;">
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+    </svg>
+   </button>
+   
+   <!-- Desktop Sidebar Toggle -->
+   <button id="desktop-toggle" class="fixed left-4 top-4 z-50 p-2 rounded-xl shadow-lg transition-all duration-300 transform hover:scale-105 hidden lg:block" style="background: var(--primary-600); color: white;">
+    <svg id="toggle-icon" class="w-5 h-5 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+    </svg>
+   </button>
+
+   <!-- Overlay for mobile -->
+   <div id="overlay" class="fixed inset-0 bg-gray-100 bg-opacity-50 z-30 hidden lg:hidden"></div>
+
+   <main id="main-content" class="transition-all duration-500 lg:ml-72">
+    <section id="hero" class="relative pt-20 pb-10" style="background: linear-gradient(to bottom, var(--primary-50), var(--bg-body));">
+     <div class="container mx-auto px-4 text-center">
+      <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight" style="background: linear-gradient(135deg, var(--primary-600), var(--primary-400)); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; color: transparent;">
+       🎮 Ultimata GAG Recept Masterguide<br/>
+       <span class="block">Bli en GAG Recept-proffs!</span>
+      </h1>
+      <p class="text-xl text-gray-900 mb-8 max-w-3xl mx-auto">
+       Din kompletta resurs för att bemästra alla GAG-recept i Grow a Garden. Från grundläggande GAG-recept till legendariska prismatiska kombinationer!
+      </p>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-2xl mx-auto">
+       <button class="rounded-lg p-6 transition-all duration-300 hover:transform hover:scale-105 cursor-pointer" style="background: var(--bg-surface); box-shadow: var(--shadow-md); border: 1px solid var(--border-default);" onmouseover="this.style.boxShadow='var(--shadow-lg)'; this.style.borderColor='var(--primary-300)';" onmouseout="this.style.boxShadow='var(--shadow-md)'; this.style.borderColor='var(--border-default)';">
+        <div class="text-3xl font-bold mb-2" style="color: var(--primary-600);">
+         11
+        </div>
+        <div style="color: var(--text-secondary);">
+         Totala GAG-recept
+        </div>
+       </button>
+       <button class="rounded-lg p-6 transition-all duration-300 hover:transform hover:scale-105 cursor-pointer" style="background: var(--bg-surface); box-shadow: var(--shadow-md); border: 1px solid var(--border-default);" onmouseover="this.style.boxShadow='var(--shadow-lg)'; this.style.borderColor='var(--info)';" onmouseout="this.style.boxShadow='var(--shadow-md)'; this.style.borderColor='var(--border-default)';">
+        <div class="text-3xl font-bold mb-2" style="color: var(--info);">
+         30+
+        </div>
+        <div style="color: var(--text-secondary);">
+         GAG-receptingredienser
+        </div>
+       </button>
+       <button class="rounded-lg p-6 transition-all duration-300 hover:transform hover:scale-105 cursor-pointer" style="background: var(--bg-surface); box-shadow: var(--shadow-md); border: 1px solid var(--border-default);" onmouseover="this.style.boxShadow='var(--shadow-lg)'; this.style.borderColor='var(--recipe-dessert)';" onmouseout="this.style.boxShadow='var(--shadow-md)'; this.style.borderColor='var(--border-default)';">
+        <div class="text-3xl font-bold mb-2" style="color: var(--recipe-dessert);">
+         6
+        </div>
+        <div style="color: var(--text-secondary);">
+         GAG-recept sällsyntheter
+        </div>
+       </button>
+      </div>
+      
+      <!-- Quick Recipe Index moved here -->
+      <div class="mt-16 p-6 bg-white/70 rounded-lg border border-gray-200">
+        <h3 class="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-2">
+         📚 Snabb Receptindex
+        </h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#hur-man-gor-burgare">
+          <span class="text-2xl">
+           🍽️
+          </span>
+          <div>
+           <div class="text-gray-800 font-medium">
+            Hur man gör
+            <!-- -->
+            Burgare
+           </div>
+           <div class="text-sm text-gray-600">
+            10 min
+            <!-- -->
+            •
+            <!-- -->
+            svår
+           </div>
+          </div>
+         </a>
+         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#hur-man-gor-glass">
+          <span class="text-2xl">
+           🍽️
+          </span>
+          <div>
+           <div class="text-gray-800 font-medium">
+            Hur man gör
+            <!-- -->
+            Glass
+           </div>
+           <div class="text-sm text-gray-600">
+            5 min
+            <!-- -->
+            •
+            <!-- -->
+            lätt
+           </div>
+          </div>
+         </a>
+         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#hur-man-gor-sushi">
+          <span class="text-2xl">
+           🍽️
+          </span>
+          <div>
+           <div class="text-gray-800 font-medium">
+            Hur man gör
+            <!-- -->
+            Sushi
+           </div>
+           <div class="text-sm text-gray-600">
+            7 min
+            <!-- -->
+            •
+            <!-- -->
+            medel
+           </div>
+          </div>
+         </a>
+         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#hur-man-gor-tarta">
+          <span class="text-2xl">
+           🍽️
+          </span>
+          <div>
+           <div class="text-gray-800 font-medium">
+            Hur man gör
+            <!-- -->
+            Tårta
+           </div>
+           <div class="text-sm text-gray-600">
+            8 min
+            <!-- -->
+            •
+            <!-- -->
+            svår
+           </div>
+          </div>
+         </a>
+         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#hur-man-gor-pizza">
+          <span class="text-2xl">
+           🍽️
+          </span>
+          <div>
+           <div class="text-gray-800 font-medium">
+            Hur man gör
+            <!-- -->
+            Pizza
+           </div>
+           <div class="text-sm text-gray-600">
+            7 min
+            <!-- -->
+            •
+            <!-- -->
+            medel
+           </div>
+          </div>
+         </a>
+         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#hur-man-gor-sallad">
+          <span class="text-2xl">
+           🍽️
+          </span>
+          <div>
+           <div class="text-gray-800 font-medium">
+            Hur man gör
+            <!-- -->
+            Sallad
+           </div>
+           <div class="text-sm text-gray-600">
+            5 min
+            <!-- -->
+            •
+            <!-- -->
+            lätt
+           </div>
+          </div>
+         </a>
+         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#hur-man-gor-varmkorv">
+          <span class="text-2xl">
+           🍽️
+          </span>
+          <div>
+           <div class="text-gray-800 font-medium">
+            Hur man gör
+            <!-- -->
+            Varmkorv
+           </div>
+           <div class="text-sm text-gray-600">
+            6 min
+            <!-- -->
+            •
+            <!-- -->
+            medel
+           </div>
+          </div>
+         </a>
+         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#hur-man-gor-paj">
+          <span class="text-2xl">
+           🍽️
+          </span>
+          <div>
+           <div class="text-gray-800 font-medium">
+            Hur man gör
+            <!-- -->
+            Paj
+           </div>
+           <div class="text-sm text-gray-600">
+            7 min
+            <!-- -->
+            •
+            <!-- -->
+            medel
+           </div>
+          </div>
+         </a>
+         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#hur-man-gor-smorgas">
+          <span class="text-2xl">
+           🍽️
+          </span>
+          <div>
+           <div class="text-gray-800 font-medium">
+            Hur man gör
+            <!-- -->
+            Smörgås
+           </div>
+           <div class="text-sm text-gray-600">
+            6 min
+            <!-- -->
+            •
+            <!-- -->
+            medel
+           </div>
+          </div>
+         </a>
+         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#hur-man-gor-vaffla">
+          <span class="text-2xl">
+           🍽️
+          </span>
+          <div>
+           <div class="text-gray-800 font-medium">
+            Hur man gör
+            <!-- -->
+            Våffla
+           </div>
+           <div class="text-sm text-gray-600">
+            6 min
+            <!-- -->
+            •
+            <!-- -->
+            medel
+           </div>
+          </div>
+         </a>
+         <a class="flex items-center gap-3 p-3 bg-yellow-50 rounded-lg hover:bg-yellow-100 border border-yellow-200 transition-colors" href="#hur-man-gor-munk">
+          <span class="text-2xl">
+           🍽️
+          </span>
+          <div>
+           <div class="text-gray-800 font-medium">
+            Hur man gör
+            <!-- -->
+            Munk
+           </div>
+           <div class="text-sm text-gray-600">
+            9 min
+            <!-- -->
+            •
+            <!-- -->
+            svår
+           </div>
+          </div>
+         </a>
+        </div>
+       </div>
+     </div>
+    </section>
+    
+    <!-- GAG Recipes Section -->
+    <section id="recept" class="py-12 bg-gradient-to-b from-yellow-50 to-orange-50">
+     <div class="container mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800">
+       🍽️ Alla GAG-recept (Matdatabas)
+      </h2>
+      
+      <!-- Recipe Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+       <div class="bg-white rounded-lg p-6 shadow-lg border border-gray-200 hover:border-gray-400 transition-all duration-200">
+        <div class="flex items-center justify-between mb-4">
+         <h3 class="text-xl font-bold text-gray-800">
+          Burgare
+         </h3>
+         <div class="flex items-center gap-2 flex-wrap">
+          <div class="flex items-center gap-1 text-gray-800">
+           <svg class="lucide lucide-clock h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="10">
+            </circle>
+            <polyline points="12 6 12 12 16 14">
+            </polyline>
+           </svg>
+           <span class="text-sm">
+            10 min
+           </span>
+          </div>
+          <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent hover:bg-primary/80 bg-red-500 text-gray-900 text-xs">
+           <svg class="lucide lucide-hard-hat h-3 w-3 mr-1" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2 18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v2z">
+            </path>
+            <path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5">
+            </path>
+            <path d="M4 15v-3a6 6 0 0 1 6-6h0">
+            </path>
+            <path d="M14 6h0a6 6 0 0 1 6 6v3">
+            </path>
+           </svg>
+           Svår
+          </div>
+         </div>
+        </div>
+        <div class="mb-4">
+         <h4 class="text-gray-500 font-semibold mb-2">
+          Normal GAG-recept:
+         </h4>
+         <ul class="space-y-1">
+          <li class="text-gray-900 text-sm">
+           •
+           <!-- -->
+           2x Majs + 1x Banan
+          </li>
+         </ul>
+        </div>
+        <div class="mb-4">
+         <h4 class="text-rarity-common font-semibold mb-2">
+          Ovanlig GAG-recept:
+         </h4>
+         <ul class="space-y-1">
+          <li class="text-gray-900 text-sm">
+           •
+           <!-- -->
+           2x Tomat + 1x Majs
+          </li>
+         </ul>
+        </div>
+        <div class="mb-4">
+         <h4 class="text-blue-400 font-semibold mb-2">
+          Sällsynt GAG-recept:
+         </h4>
+         <ul class="space-y-1">
+          <li class="text-gray-900 text-sm">
+           •
+           <!-- -->
+           4x Korn + 1x Pumpa
+          </li>
+         </ul>
+        </div>
+        <div class="mb-4">
+         <h4 class="text-rarity-rare font-semibold mb-2">
+          Legendarisk GAG-recept:
+         </h4>
+         <ul class="space-y-1">
+          <li class="text-gray-900 text-sm">
+           •
+           <!-- -->
+           3x Majs + 1x Pumpa + 1x Banan
+          </li>
+          <li class="text-gray-900 text-sm">
+           •
+           <!-- -->
+           4x Morötter + 1x Majs
+          </li>
+         </ul>
+        </div>
+        <div class="mb-4">
+         <h4 class="text-rarity-epic font-semibold mb-2">
+          Mytisk GAG-recept:
+         </h4>
+         <ul class="space-y-1">
+          <li class="text-gray-900 text-sm">
+           •
+           <!-- -->
+           1x Kaktus + 1x Majs + 1x Banan + 1x Pumpa + 1x Morötter
+          </li>
+          <li class="text-gray-900 text-sm">
+           •
+           <!-- -->
+           2x Tomat + 2x Jättekotte
+          </li>
+          <li class="text-gray-900 text-sm">
+           •
+           <!-- -->
+           1x Jättekotte + 1x Majs + 1x Banan + 1x Pumpa + 1x Morot
+          </li>
+         </ul>
+        </div>
+        <div class="mb-4">
+         <h4 class="text-rarity-rare font-semibold mb-2">
+          Gudomlig GAG-recept:
+         </h4>
+         <ul class="space-y-1">
+          <li class="text-gray-900 text-sm">
+           •
+           <!-- -->
+           4x Majs + 1x Månmelon
+          </li>
+          <li class="text-gray-900 text-sm">
+           •
+           <!-- -->
+           3x Pumpa + 2x Sockeräpple
+          </li>
+          <li class="text-gray-900 text-sm">
+           •
+           <!-- -->
+           3x Benblomma + 1x Majs + 1x Banan eller 4x Benblomma + 1x Majs
+          </li>
+         </ul>
+        </div>
+        <div class="mb-4">
+         <h4 class="text-rarity-epic font-semibold mb-2">
+          Prismatisk GAG-recept:
+         </h4>
+         <ul class="space-y-1">
+          <li class="text-gray-900 text-sm">
+           •
+           <!-- -->
+           1x Pumpa + 1x Banan + 3x Benblomma
+          </li>
+         </ul>
+        </div>
+        <div class="flex items-center gap-3 mb-4 flex-wrap">
+         <div class="flex items-center gap-2">
+          <div class="w-4 h-4 rounded-full border border-gray-600" style="background: var(--recipe-meat)">
+          </div>
+          <span class="text-gray-900 text-sm">
+           Burgarbrun
+          </span>
+         </div>
+         <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 text-gray-800 border-gray-300 text-xs">
+          Prismatisk tillgänglig
+         </div>
+        </div>
+        <div class="bg-red-100 border border-red-400 rounded-lg p-3">
+         <p class="text-red-700 text-sm">
+          ⚠️
+          <!-- -->
+          Svåraste receptet! Kräver flera ingredienser för högre sällsyntheter.
+         </p>
+        </div>
+        <div class="mt-4 pt-4 border-t border-gray-200">
+         <a class="inline-flex items-center gap-2 px-4 py-2 btn-secondary-ghost rounded-lg transition-all duration-200 text-sm font-medium" href="#hur-man-gor-burgare">
+          <span>
+           📖
+          </span>
+          Visa detaljerad matlagningsguide
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+           <path d="M13 7l5 5-5 5M6 12h12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+           </path>
+          </svg>
+         </a>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    
+    <!-- GAG Recipe Pro Tips Section -->
+    <section class="py-12 bg-gradient-to-br from-green-50 to-white">
+     <div class="container mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-8 bg-gradient-to-r from-yellow-400 to-orange-400 bg-clip-text text-transparent">
+       🚀 GAG Recept Proffstips Som Förändrade Mitt Spel!
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+       <div class="bg-white rounded-lg p-6 shadow-lg hover:shadow-xl border border-secondary-300 hover:border-secondary-500 transition-all duration-300 hover:transform hover:scale-105">
+        <h3 class="text-xl font-bold text-secondary-600 mb-3">🎯 GAG Recept Framgångsknep</h3>
+        <p class="text-gray-900">Visste du? Att använda muterade ingredienser i ditt GAG-recept ökar framgångsgraden med 40%! Detta GAG-recept-trick sparade mig timmar!</p>
+       </div>
+       <div class="bg-white rounded-lg p-6 shadow-lg hover:shadow-xl border border-primary-300 hover:border-primary-500 transition-all duration-300 hover:transform hover:scale-105">
+        <h3 class="text-xl font-bold text-primary-600 mb-3">⏰ GAG Recept Tidssparare</h3>
+        <p class="text-gray-900">Proffstips för GAG-recept: Förbered dina ingredienser innan du börjar! Att ha alla föremål redo gör GAG-receptmatlagning 3x snabbare.</p>
+       </div>
+       <div class="bg-white rounded-lg p-6 shadow-lg hover:shadow-xl border border-dessert-300 hover:border-dessert-500 transition-all duration-300 hover:transform hover:scale-105">
+        <h3 class="text-xl font-bold text-dessert-600 mb-3">💎 GAG Recept Sällsynthetsboost</h3>
+        <p class="text-gray-900">Hemlig GAG-receptstrategi: Blanda högklassiga grödor för bättre belöningar. Denna GAG-receptmetod ger mig prismatiska föremål dagligen!</p>
+       </div>
+      </div>
+     </div>
+    </section>
+    
+    <!-- GAG Recipes Section -->
+    <section id="recept" class="py-12 bg-gradient-to-b from-yellow-50 to-orange-50">
+     <div class="container mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800">
+       🍽️ Alla GAG-recept (Matdatabas)
+      </h2>
+      
+      <!-- Recipe Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+       <div class="bg-white rounded-lg p-6 shadow-lg border border-gray-200 hover:border-gray-400 transition-all duration-200">
+        <div class="flex items-center justify-between mb-4">
+         <h3 class="text-xl font-bold text-gray-800">
+          Burgare
+         </h3>
+         <div class="flex items-center gap-2 flex-wrap">
+          <div class="flex items-center gap-1 text-gray-800">
+           <svg class="lucide lucide-clock h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="10">
+            </circle>
+            <polyline points="12 6 12 12 16 14">
+            </polyline>
+           </svg>
+           <span class="text-sm">
+            10 min
+           </span>
+          </div>
+          <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent hover:bg-primary/80 bg-red-500 text-gray-900 text-xs">
+           <svg class="lucide lucide-hard-hat h-3 w-3 mr-1" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2 18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v2z">
+            </path>
+            <path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5">
+            </path>
+            <path d="M4 15v-3a6 6 0 0 1 6-6h0">
+            </path>
+            <path d="M14 6h0a6 6 0 0 1 6 6v3">
+            </path>
+           </svg>
+           Svår
+          </div>
+         </div>
+        </div>
+        <div class="mb-4">
+         <h4 class="text-gray-500 font-semibold mb-2">
+          Normal GAG-recept:
+         </h4>
+         <ul class="space-y-1">
+          <li class="text-gray-900 text-sm">
+           •
+           <!-- -->
+           2x Majs + 1x Banan
+          </li>
+         </ul>
+        </div>
+        <div class="mb-4">
+         <h4 class="text-rarity-common font-semibold mb-2">
+          Ovanlig GAG-recept:
+         </h4>
+         <ul class="space-y-1">
+          <li class="text-gray-900 text-sm">
+           •
+           <!-- -->
+           2x Tomat + 1x Majs
+          </li>
+         </ul>
+        </div>
+        <div class="mb-4">
+         <h4 class="text-blue-400 font-semibold mb-2">
+          Sällsynt GAG-recept:
+         </h4>
+         <ul class="space-y-1">
+          <li class="text-gray-900 text-sm">
+           •
+           <!-- -->
+           4x Korn + 1x Pumpa
+          </li>
+         </ul>
+        </div>
+        <div class="mb-4">
+         <h4 class="text-rarity-rare font-semibold mb-2">
+          Legendarisk GAG-recept:
+         </h4>
+         <ul class="space-y-1">
+          <li class="text-gray-900 text-sm">
+           •
+           <!-- -->
+           3x Majs + 1x Pumpa + 1x Banan
+          </li>
+          <li class="text-gray-900 text-sm">
+           •
+           <!-- -->
+           4x Morötter + 1x Majs
+          </li>
+         </ul>
+        </div>
+        <div class="mb-4">
+         <h4 class="text-rarity-epic font-semibold mb-2">
+          Mytisk GAG-recept:
+         </h4>
+         <ul class="space-y-1">
+          <li class="text-gray-900 text-sm">
+           •
+           <!-- -->
+           1x Kaktus + 1x Majs + 1x Banan + 1x Pumpa + 1x Morötter
+          </li>
+          <li class="text-gray-900 text-sm">
+           •
+           <!-- -->
+           2x Tomat + 2x Jättekotte
+          </li>
+          <li class="text-gray-900 text-sm">
+           •
+           <!-- -->
+           1x Jättekotte + 1x Majs + 1x Banan + 1x Pumpa + 1x Morot
+          </li>
+         </ul>
+        </div>
+        <div class="mb-4">
+         <h4 class="text-rarity-rare font-semibold mb-2">
+          Gudomlig GAG-recept:
+         </h4>
+         <ul class="space-y-1">
+          <li class="text-gray-900 text-sm">
+           •
+           <!-- -->
+           4x Majs + 1x Månmelon
+          </li>
+          <li class="text-gray-900 text-sm">
+           •
+           <!-- -->
+           3x Pumpa + 2x Sockeräpple
+          </li>
+          <li class="text-gray-900 text-sm">
+           •
+           <!-- -->
+           3x Benblomma + 1x Majs + 1x Banan eller 4x Benblomma + 1x Majs
+          </li>
+         </ul>
+        </div>
+        <div class="mb-4">
+         <h4 class="text-rarity-epic font-semibold mb-2">
+          Prismatisk GAG-recept:
+         </h4>
+         <ul class="space-y-1">
+          <li class="text-gray-900 text-sm">
+           •
+           <!-- -->
+           1x Pumpa + 1x Banan + 3x Benblomma
+          </li>
+         </ul>
+        </div>
+        <div class="flex items-center gap-3 mb-4 flex-wrap">
+         <div class="flex items-center gap-2">
+          <div class="w-4 h-4 rounded-full border border-gray-600" style="background: var(--recipe-meat)">
+          </div>
+          <span class="text-gray-900 text-sm">
+           Burgarbrun
+          </span>
+         </div>
+         <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 text-gray-800 border-gray-300 text-xs">
+          Prismatisk tillgänglig
+         </div>
+        </div>
+        <div class="bg-red-100 border border-red-400 rounded-lg p-3">
+         <p class="text-red-700 text-sm">
+          ⚠️
+          <!-- -->
+          Svåraste receptet! Kräver flera ingredienser för högre sällsyntheter.
+         </p>
+        </div>
+        <div class="mt-4 pt-4 border-t border-gray-200">
+         <a class="inline-flex items-center gap-2 px-4 py-2 btn-secondary-ghost rounded-lg transition-all duration-200 text-sm font-medium" href="#hur-man-gor-burgare">
+          <span>
+           📖
+          </span>
+          Visa detaljerad matlagningsguide
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+           <path d="M13 7l5 5-5 5M6 12h12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+           </path>
+          </svg>
+         </a>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
