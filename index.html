@@ -5,27 +5,177 @@
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
-    /* Garden Theme Color Variables */
+    /* Professional Garden Theme Color System */
     :root {
-      --primary-green: #22c55e;
-      --secondary-orange: #f97316;
-      --light-green: #dcfce7;
-      --bg-main: #f0fdf4;
-      --bg-white: #ffffff;
-      --text-primary: #15803d;
-      --text-secondary: #4b5563;
-      --border-green: #bbf7d0;
-      --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-      --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      /* ===== 1. Primary Colors (Green - Garden Theme) ===== */
+      --primary-50: #f0fdf4;
+      --primary-100: #dcfce7;
+      --primary-200: #bbf7d0;
+      --primary-300: #86efac;
+      --primary-400: #4ade80;
+      --primary-500: #22c55e;
+      --primary-600: #16a34a;
+      --primary-700: #15803d;
+      --primary-800: #166534;
+      --primary-900: #14532d;
+
+      /* ===== 2. Secondary Colors (Earth Brown - Warmth) ===== */
+      --secondary-50: #fef3e2;
+      --secondary-100: #fde7c7;
+      --secondary-200: #fbd38d;
+      --secondary-300: #f5b054;
+      --secondary-400: #ed8936;
+      --secondary-500: #dd6b20;
+      --secondary-600: #c05621;
+      --secondary-700: #9c4221;
+      --secondary-800: #7b341e;
+      --secondary-900: #65351b;
+      
+      /* ===== 3. Accent Colors (Tomato Red - Appetite) ===== */
+      --accent-400: #fc8181;
+      --accent-500: #f56565;
+      --accent-600: #e53e3e;
+
+      /* ===== 4. Neutral Colors (Slate Gray - Professional) ===== */
+      --neutral-50: #f8fafc;
+      --neutral-100: #f1f5f9;
+      --neutral-200: #e2e8f0;
+      --neutral-300: #cbd5e1;
+      --neutral-400: #94a3b8;
+      --neutral-500: #64748b;
+      --neutral-600: #475569;
+      --neutral-700: #334155;
+      --neutral-800: #1e293b;
+      --neutral-900: #0f172a;
+
+      /* ===== 5. Semantic Colors ===== */
+      --success: #22c55e;
+      --warning: #f59e0b;
+      --error: #ef4444;
+      --info: #3b82f6;
+
+      /* ===== 6. Applied Colors ===== */
+      --bg-body: var(--neutral-50);
+      --bg-surface: #ffffff;
+      --bg-overlay: rgba(0, 0, 0, 0.5);
+      --text-primary: var(--neutral-800);
+      --text-secondary: var(--neutral-600);
+      --text-muted: var(--neutral-500);
+      --border-default: var(--neutral-200);
+      --border-hover: var(--neutral-300);
+      
+      /* ===== 7. Shadows ===== */
+      --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+      --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+      --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+      --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+
+      /* ===== 8. Recipe Category Colors ===== */
+      --recipe-veg: var(--primary-500);
+      --recipe-veg-light: var(--primary-100);
+      --recipe-veg-border: var(--primary-200);
+      
+      --recipe-meat: #dc2626;
+      --recipe-meat-light: #fee2e2;
+      --recipe-meat-border: #fecaca;
+      
+      --recipe-dessert: #a855f7;
+      --recipe-dessert-light: #f3e8ff;
+      --recipe-dessert-border: #e9d5ff;
+      
+      --recipe-seafood: #0ea5e9;
+      --recipe-seafood-light: #e0f2fe;
+      --recipe-seafood-border: #bae6fd;
     }
     
     /* Custom styles */
     body { 
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-      background: linear-gradient(to bottom, var(--bg-main), var(--bg-white));
+      background: var(--bg-body);
       color: var(--text-primary);
     }
-    .dark body { background-color: #262626; color: white; }
+    /* Sidebar Navigation Styles */
+    #side-nav {
+      scrollbar-width: thin;
+      scrollbar-color: rgba(255, 255, 255, 0.3) transparent;
+      box-shadow: 4px 0 20px rgba(0, 0, 0, 0.15);
+    }
+    
+    #side-nav::-webkit-scrollbar {
+      width: 6px;
+    }
+    
+    #side-nav::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    
+    #side-nav::-webkit-scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.3);
+      border-radius: 3px;
+    }
+    
+    #side-nav::-webkit-scrollbar-thumb:hover {
+      background: rgba(255, 255, 255, 0.5);
+    }
+    
+    /* Sidebar Animation Enhancements */
+    #side-nav {
+      transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    #main-content {
+      transition: margin-left 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    /* Navigation Item Hover Effects */
+    .nav-item {
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .nav-item::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      height: 100%;
+      width: 3px;
+      background: var(--accent-400);
+      transform: scaleY(0);
+      transition: transform 0.3s ease;
+    }
+    
+    .nav-item:hover::before,
+    .nav-item.active::before {
+      transform: scaleY(1);
+    }
+    
+    /* Pulse animation for initial guide */
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.7; }
+    }
+    
+    .animate-pulse {
+      animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    }
+    
+    /* Dark mode overrides */
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-body: #0a0a0a;
+        --bg-surface: #18181b;
+        --text-primary: var(--neutral-100);
+        --text-secondary: var(--neutral-300);
+        --text-muted: var(--neutral-400);
+        --border-default: var(--neutral-800);
+        --border-hover: var(--neutral-700);
+        --primary-500: #34d399;
+        --accent-500: #fb923c;
+        --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+        --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.4);
+      }
+    }
     .bg-clip-text { -webkit-background-clip: text; background-clip: text; }
     .text-transparent { color: transparent; }
     
@@ -112,7 +262,6 @@
    GAG Recipe Complete Guide 2025 - All Grow a Garden Recipes & Tips
   </title>
   <meta content="Master every GAG recipe in Grow a Garden! Complete GAG recipe guide with pro tips, best GAG recipe combinations, and secret GAG recipe strategies from top players." name="description"/>
-  <link crossorigin="use-credentials" href="/favicon/site.webmanifest" rel="manifest"/>
   <link href="https://growagarden-calculator.github.io/gagrecipes/" rel="canonical"/>
   <link href="https://growagarden-calculator.github.io/en/gagrecipes/" hreflang="en-US" rel="alternate"/>
   <link href="https://growagarden-calculator.github.io/gagrecipes/" hreflang="x-default" rel="alternate"/>
@@ -123,17 +272,23 @@
   <meta content="summary" name="twitter:card"/>
   <meta content="GAG Recipe Master Guide 2025 - Ultimate Grow a Garden Recipes" name="twitter:title"/>
   <meta content="Master every GAG recipe combo! Complete GAG recipe guide with secret strategies, pro GAG recipe tips, and all prismatic GAG recipes revealed." name="twitter:description"/>
-  <link href="/favicon/favicon.ico" rel="icon" sizes="any" type="image/x-icon"/>
-  <link href="/favicon/android-chrome-192x192.png" rel="icon" sizes="192x192" type="image/png"/>
-  <link href="/favicon/android-chrome-512x512.png" rel="icon" sizes="512x512" type="image/png"/>
-  <link href="/favicon/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+  
+  <!-- Favicon and App Icons -->
+  <link href="/logo/favicon.ico" rel="icon" sizes="any" type="image/x-icon"/>
+  <link href="/logo/favicon.svg" rel="icon" type="image/svg+xml"/>
+  <link href="/logo/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+  <link href="/logo/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+  <link href="/logo/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/>
+  <link href="/logo/favicon-512x512.png" rel="icon" sizes="512x512" type="image/png"/>
+  <link href="/logo/favicon-2048x2048.png" rel="icon" sizes="2048x2048" type="image/png"/>
+  <link href="/logo/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
  </head>
- <body class="bg-gradient-to-b from-green-50 to-white text-gray-800">
+ <body>
   <script>
    !function(){try{var d=document.documentElement,c=d.classList;c.remove('light','dark');var e=localStorage.getItem('theme');if('system'===e||(!e&&true)){var t='(prefers-color-scheme: dark)',m=window.matchMedia(t);if(m.media!==t||m.matches){d.style.colorScheme = 'dark';c.add('dark')}else{d.style.colorScheme = 'light';c.add('light')}}else if(e){c.add(e|| '')}if(e==='light'||e==='dark')d.style.colorScheme=e}catch(e){}}()
   </script>
   <div class="relative overflow-x-hidden">
-   <header class="sticky flex flex-wrap md:justify-start md:flex-nowrap z-[52] w-full py-7 bg-white shadow-lg border-b border-green-100">
+   <header class="sticky flex flex-wrap md:justify-start md:flex-nowrap z-[52] w-full py-7" style="background: var(--bg-surface); box-shadow: var(--shadow-md); border-bottom: 1px solid var(--border-default);">
     <nav aria-label="Global" class="relative max-w-7xl w-full flex flex-wrap justify-between basis-full items-center px-4 md:px-8 mx-auto">
      <div class="">
 
@@ -143,37 +298,193 @@
 
     </nav>
    </header>
-   <main class="min-h-screen">
-    <section class="relative bg-gradient-to-br from-green-50 via-green-100 to-white pt-20 pb-10">
+   <!-- Sidebar Navigation -->
+   <aside id="side-nav" class="fixed left-0 top-0 h-screen w-72 z-40 transform transition-transform duration-500 ease-out shadow-2xl" style="background: linear-gradient(180deg, var(--primary-600) 0%, var(--primary-700) 100%); backdrop-filter: blur(16px);">
+    <!-- Sidebar Header -->
+    <div class="flex items-center justify-between p-4 border-b border-white/20">
+     <div class="flex items-center space-x-2">
+      <div class="w-8 h-8 rounded-lg flex items-center justify-center text-white text-lg" style="background: var(--accent-500);">
+       📖
+      </div>
+      <h3 class="text-lg font-bold text-white">Table of Contents</h3>
+     </div>
+     <button id="sidebar-toggle" class="p-2 rounded-lg text-white hover:bg-white/10 transition-colors duration-200 lg:hidden">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+      </svg>
+     </button>
+    </div>
+    
+    <!-- Navigation Content -->
+    <div class="px-4 py-4 h-full overflow-y-auto" style="height: calc(100vh - 80px);">
+     <nav class="space-y-1 text-sm" aria-label="Section navigation">
+      <a href="#hero" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white/90 hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+       <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">👋</span>
+       <span class="font-medium">Welcome & Introduction</span>
+      </a>
+      
+      <div class="pt-2">
+       <a href="#recipes" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white/90 hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+        <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">📜</span>
+        <span class="font-medium">Complete Recipe Collection</span>
+       </a>
+       
+       <!-- Recipe Submenu -->
+       <div class="ml-6 mt-2 space-y-1 border-l border-white/20 pl-4">
+        <a href="#how-to-make-burger" class="nav-item group flex items-center px-3 py-2 rounded-lg text-white/70 hover:text-white hover:bg-white/10 transition-all duration-200 text-xs">
+         <span class="mr-2 group-hover:scale-110 transition-transform duration-200">🍔</span>
+         <span>Burger Recipe</span>
+        </a>
+        <a href="#how-to-make-icecream" class="nav-item group flex items-center px-3 py-2 rounded-lg text-white/70 hover:text-white hover:bg-white/10 transition-all duration-200 text-xs">
+         <span class="mr-2 group-hover:scale-110 transition-transform duration-200">🍦</span>
+         <span>Ice Cream Recipe</span>
+        </a>
+        <a href="#how-to-make-sushi" class="nav-item group flex items-center px-3 py-2 rounded-lg text-white/70 hover:text-white hover:bg-white/10 transition-all duration-200 text-xs">
+         <span class="mr-2 group-hover:scale-110 transition-transform duration-200">🍣</span>
+         <span>Sushi Recipe</span>
+        </a>
+        <a href="#how-to-make-cake" class="nav-item group flex items-center px-3 py-2 rounded-lg text-white/70 hover:text-white hover:bg-white/10 transition-all duration-200 text-xs">
+         <span class="mr-2 group-hover:scale-110 transition-transform duration-200">🎂</span>
+         <span>Cake Recipe</span>
+        </a>
+        <a href="#how-to-make-pizza" class="nav-item group flex items-center px-3 py-2 rounded-lg text-white/70 hover:text-white hover:bg-white/10 transition-all duration-200 text-xs">
+         <span class="mr-2 group-hover:scale-110 transition-transform duration-200">🍕</span>
+         <span>Pizza Recipe</span>
+        </a>
+        <a href="#how-to-make-salad" class="nav-item group flex items-center px-3 py-2 rounded-lg text-white/70 hover:text-white hover:bg-white/10 transition-all duration-200 text-xs">
+         <span class="mr-2 group-hover:scale-110 transition-transform duration-200">🥗</span>
+         <span>Salad Recipe</span>
+        </a>
+        <a href="#how-to-make-hotdog" class="nav-item group flex items-center px-3 py-2 rounded-lg text-white/70 hover:text-white hover:bg-white/10 transition-all duration-200 text-xs">
+         <span class="mr-2 group-hover:scale-110 transition-transform duration-200">🌭</span>
+         <span>Hot Dog Recipe</span>
+        </a>
+        <a href="#how-to-make-pie" class="nav-item group flex items-center px-3 py-2 rounded-lg text-white/70 hover:text-white hover:bg-white/10 transition-all duration-200 text-xs">
+         <span class="mr-2 group-hover:scale-110 transition-transform duration-200">🥧</span>
+         <span>Pie Recipe</span>
+        </a>
+        <a href="#how-to-make-sandwich" class="nav-item group flex items-center px-3 py-2 rounded-lg text-white/70 hover:text-white hover:bg-white/10 transition-all duration-200 text-xs">
+         <span class="mr-2 group-hover:scale-110 transition-transform duration-200">🥪</span>
+         <span>Sandwich Recipe</span>
+        </a>
+        <a href="#how-to-make-waffle" class="nav-item group flex items-center px-3 py-2 rounded-lg text-white/70 hover:text-white hover:bg-white/10 transition-all duration-200 text-xs">
+         <span class="mr-2 group-hover:scale-110 transition-transform duration-200">🧇</span>
+         <span>Waffle Recipe</span>
+        </a>
+        <a href="#how-to-make-donut" class="nav-item group flex items-center px-3 py-2 rounded-lg text-white/70 hover:text-white hover:bg-white/10 transition-all duration-200 text-xs">
+         <span class="mr-2 group-hover:scale-110 transition-transform duration-200">🍩</span>
+         <span>Donut Recipe</span>
+        </a>
+       </div>
+      </div>
+      
+      <div class="pt-2 space-y-1">
+       <a href="#cooking-system" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white/90 hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+        <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">⚙️</span>
+        <span class="font-medium">Cooking System</span>
+       </a>
+       <a href="#cooking-guide" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white/90 hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+        <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">🍳</span>
+        <span class="font-medium">Cooking Guide</span>
+       </a>
+       <a href="#ingredients-database" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white/90 hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+        <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">🥕</span>
+        <span class="font-medium">Ingredients Database</span>
+       </a>
+       <a href="#rarity-system" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white/90 hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+        <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">💎</span>
+        <span class="font-medium">Rarity System</span>
+       </a>
+       <a href="#strategy-tips" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white/90 hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+        <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">💡</span>
+        <span class="font-medium">Strategy & Tips</span>
+       </a>
+       <a href="#cooking-event-info" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white/90 hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+        <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">🎉</span>
+        <span class="font-medium">Cooking Events</span>
+       </a>
+       <a href="#recipe-tier-list" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white/90 hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+        <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">🏆</span>
+        <span class="font-medium">Recipe Tier List</span>
+       </a>
+       <a href="#community-discoveries" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white/90 hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+        <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">🌟</span>
+        <span class="font-medium">Community Discoveries</span>
+       </a>
+       <a href="#faq" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white/90 hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+        <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">❓</span>
+        <span class="font-medium">FAQ</span>
+       </a>
+       <a href="#quick-reference" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white/90 hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+        <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">📋</span>
+        <span class="font-medium">Quick Reference</span>
+       </a>
+       <a href="#rewards" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white/90 hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+        <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">🎁</span>
+        <span class="font-medium">Rewards System</span>
+       </a>
+      </div>
+     </nav>
+     
+     <!-- Footer -->
+     <div class="mt-6 pt-4 border-t border-white/20">
+      <div class="text-xs text-white/60 text-center">
+       <p>Navigate with ease!</p>
+       <p class="mt-1">Click any section to jump</p>
+      </div>
+     </div>
+    </div>
+   </aside>
+
+   <!-- Mobile Menu Button (only for mobile) -->
+   <button id="menu-btn" class="fixed left-4 top-4 z-50 p-3 rounded-xl shadow-lg transition-all duration-300 transform hover:scale-105 lg:hidden" style="background: var(--primary-600); color: white;">
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+    </svg>
+   </button>
+   
+   <!-- Desktop Sidebar Toggle -->
+   <button id="desktop-toggle" class="fixed left-4 top-4 z-50 p-2 rounded-xl shadow-lg transition-all duration-300 transform hover:scale-105 hidden lg:block" style="background: var(--primary-600); color: white;">
+    <svg id="toggle-icon" class="w-5 h-5 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+    </svg>
+   </button>
+
+   <!-- Overlay for mobile -->
+   <div id="overlay" class="fixed inset-0 bg-black bg-opacity-50 z-30 hidden lg:hidden"></div>
+
+   <main id="main-content" class="min-h-screen transition-all duration-500 lg:ml-72">
+    <section id="hero" class="relative pt-20 pb-10" style="background: linear-gradient(to bottom, var(--primary-50), var(--bg-body));">
      <div class="container mx-auto px-4 text-center">
-      <h1 class="text-4xl md:text-6xl font-bold bg-gradient-to-r from-green-600 to-blue-600 bg-clip-text text-transparent mb-6">
-       🎮 Ultimate GAG Recipe Master Guide - Become a GAG Recipe Pro!
+      <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight" style="background: linear-gradient(135deg, var(--primary-600), var(--primary-400)); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; color: transparent;">
+       🎮 Ultimate GAG Recipe Master Guide<br/>
+       <span class="block">Become a GAG Recipe Pro!</span>
       </h1>
       <p class="text-xl text-gray-700 mb-8 max-w-3xl mx-auto">
        Your one-stop hub for mastering every GAG recipe in Grow a Garden. From basic GAG recipes to legendary prismatic combos!
       </p>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-2xl mx-auto">
-       <button class="bg-white rounded-lg p-6 shadow-lg hover:shadow-xl border border-green-200 hover:border-green-400 transition-all duration-300 hover:transform hover:scale-105 cursor-pointer group">
-        <div class="text-3xl font-bold text-green-600 mb-2 group-hover:text-green-300 transition-colors">
+       <button class="rounded-lg p-6 transition-all duration-300 hover:transform hover:scale-105 cursor-pointer" style="background: var(--bg-surface); box-shadow: var(--shadow-md); border: 1px solid var(--border-default);" onmouseover="this.style.boxShadow='var(--shadow-lg)'; this.style.borderColor='var(--primary-300)';" onmouseout="this.style.boxShadow='var(--shadow-md)'; this.style.borderColor='var(--border-default)';">
+        <div class="text-3xl font-bold mb-2" style="color: var(--primary-600);">
          11
         </div>
-        <div class="text-gray-600 group-hover:text-gray-800 transition-colors">
+        <div style="color: var(--text-secondary);">
          Total GAG Recipes
         </div>
        </button>
-       <button class="bg-white rounded-lg p-6 shadow-lg hover:shadow-xl border border-blue-200 hover:border-blue-400 transition-all duration-300 hover:transform hover:scale-105 cursor-pointer group">
-        <div class="text-3xl font-bold text-blue-600 mb-2 group-hover:text-blue-300 transition-colors">
+       <button class="rounded-lg p-6 transition-all duration-300 hover:transform hover:scale-105 cursor-pointer" style="background: var(--bg-surface); box-shadow: var(--shadow-md); border: 1px solid var(--border-default);" onmouseover="this.style.boxShadow='var(--shadow-lg)'; this.style.borderColor='var(--info)';" onmouseout="this.style.boxShadow='var(--shadow-md)'; this.style.borderColor='var(--border-default)';">
+        <div class="text-3xl font-bold mb-2" style="color: var(--info);">
          30+
         </div>
-        <div class="text-gray-600 group-hover:text-gray-800 transition-colors">
+        <div style="color: var(--text-secondary);">
          GAG Recipe Ingredients
         </div>
        </button>
-       <button class="bg-white rounded-lg p-6 shadow-lg hover:shadow-xl border border-purple-200 hover:border-purple-400 transition-all duration-300 hover:transform hover:scale-105 cursor-pointer group">
-        <div class="text-3xl font-bold text-purple-600 mb-2 group-hover:text-purple-300 transition-colors">
+       <button class="rounded-lg p-6 transition-all duration-300 hover:transform hover:scale-105 cursor-pointer" style="background: var(--bg-surface); box-shadow: var(--shadow-md); border: 1px solid var(--border-default);" onmouseover="this.style.boxShadow='var(--shadow-lg)'; this.style.borderColor='var(--recipe-dessert)';" onmouseout="this.style.boxShadow='var(--shadow-md)'; this.style.borderColor='var(--border-default)';">
+        <div class="text-3xl font-bold mb-2" style="color: var(--recipe-dessert);">
          6
         </div>
-        <div class="text-gray-600 group-hover:text-gray-800 transition-colors">
+        <div style="color: var(--text-secondary);">
          GAG Recipe Rarities
         </div>
        </button>
@@ -248,7 +559,7 @@
         </select>
        </div>
        <div class="flex flex-wrap justify-center gap-4">
-        <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 h-10 px-4 py-2 transition-all duration-200 bg-green-500 hover:bg-green-500 text-white">
+        <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 h-10 px-4 py-2 transition-all duration-200" style="background: var(--primary-500); color: var(--text-on-primary)">
          All GAG Recipes
         </button>
         <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 border h-10 px-4 py-2 transition-all duration-200 bg-white border-gray-300 text-gray-600 hover:bg-gray-50 hover:text-gray-800 shadow-md hover:shadow-lg">
@@ -274,10 +585,10 @@
         </p>
        </div>
        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <div class="bg-white rounded-lg p-6 shadow-lg border border-gray-200 hover:border-green-400 transition-all duration-200 relative overflow-hidden group hover:shadow-xl hover:shadow-green-500/20">
+        <div class="rounded-lg p-6 transition-all duration-200 relative overflow-hidden" style="background: var(--bg-surface); box-shadow: var(--shadow-md); border: 1px solid var(--recipe-meat-border);">
          <div class="absolute top-3 right-3 flex gap-2">
-          <span class="bg-red-500 text-white text-xs px-2 py-1 rounded-full font-medium">Hard</span>
-          <span class="bg-gradient-to-r from-purple-500 to-pink-500 text-white text-xs px-2 py-1 rounded-full font-medium">Popular</span>
+          <span class="text-xs px-2 py-1 rounded-full font-medium" style="background: var(--error); color: white;">Hard</span>
+          <span class="text-xs px-2 py-1 rounded-full font-medium" style="background: var(--recipe-dessert); color: white;">Popular</span>
          </div>
          <div class="flex items-center justify-between mb-4">
           <h3 class="text-xl font-bold text-gray-800">
@@ -358,7 +669,7 @@
           </div>
          </div>
          <div class="mt-4 pt-4 border-t border-gray-200">
-          <a class="inline-flex items-center gap-2 px-4 py-2 bg-orange-500/20 hover:bg-orange-500/30 border border-orange-500/30 hover:border-orange-500/50 rounded-lg text-orange-300 hover:text-orange-200 transition-all duration-200 text-sm font-medium" href="#how-to-make-burger">
+          <a class="inline-flex items-center gap-2 px-4 py-2 rounded-lg transition-all duration-200 text-sm font-medium" style="background: var(--accent-100); color: var(--accent-700); border: 1px solid var(--accent-200);" onmouseover="this.style.background='var(--accent-200)'; this.style.borderColor='var(--accent-300)';" onmouseout="this.style.background='var(--accent-100)'; this.style.borderColor='var(--accent-200)';" href="#how-to-make-burger">
            <span>
             📖
            </span>
@@ -370,10 +681,10 @@
           </a>
          </div>
         </div>
-        <div class="bg-white rounded-lg p-6 shadow-lg border border-yellow-300 hover:border-yellow-500 transition-all duration-200 ring-2 ring-yellow-400 relative overflow-hidden group hover:shadow-xl hover:shadow-yellow-400/20">
+        <div class="rounded-lg p-6 transition-all duration-200 relative overflow-hidden" style="background: var(--bg-surface); box-shadow: var(--shadow-lg); border: 2px solid var(--recipe-seafood-border);">
          <div class="absolute top-3 right-3 flex gap-2">
-          <span class="bg-yellow-500 text-white text-xs px-2 py-1 rounded-full font-medium">Medium</span>
-          <span class="bg-gradient-to-r from-yellow-600 to-orange-600 text-white text-xs px-2 py-1 rounded-full font-medium">Most Searched</span>
+          <span class="text-xs px-2 py-1 rounded-full font-medium" style="background: var(--warning); color: white;">Medium</span>
+          <span class="text-xs px-2 py-1 rounded-full font-medium" style="background: var(--accent-500); color: white;">Most Searched</span>
          </div>
          <div class="flex items-center justify-between mb-4">
           <h3 class="text-xl font-bold text-gray-800">
@@ -1608,23 +1919,23 @@
        <div class="max-w-3xl mx-auto space-y-4">
         <details class="bg-white rounded-lg shadow-md border border-purple-200 hover:border-purple-400 transition-all duration-300">
          <summary class="p-4 cursor-pointer hover:bg-purple-50 font-semibold text-gray-800">What's the easiest GAG recipe for beginners?</summary>
-         <p class="p-4 pt-0 text-gray-300">The Ice Cream GAG recipe is perfect for starters! This GAG recipe only takes 5 minutes and needs basic ingredients. Most new players master this GAG recipe on their first try!</p>
+         <p class="p-4 pt-0 text-gray-600">The Ice Cream GAG recipe is perfect for starters! This GAG recipe only takes 5 minutes and needs basic ingredients. Most new players master this GAG recipe on their first try!</p>
         </details>
         <details class="bg-white rounded-lg shadow-md border border-purple-200 hover:border-purple-400 transition-all duration-300">
          <summary class="p-4 cursor-pointer hover:bg-purple-50 font-semibold text-gray-800">Which GAG recipe gives the best rewards?</summary>
-         <p class="p-4 pt-0 text-gray-300">Prismatic Pizza GAG recipe is the reward king! This GAG recipe combination nets you the rarest items. Pro tip: Save your Bone Blossoms for this GAG recipe!</p>
+         <p class="p-4 pt-0 text-gray-600">Prismatic Pizza GAG recipe is the reward king! This GAG recipe combination nets you the rarest items. Pro tip: Save your Bone Blossoms for this GAG recipe!</p>
         </details>
         <details class="bg-white rounded-lg shadow-md border border-purple-200 hover:border-purple-400 transition-all duration-300">
          <summary class="p-4 cursor-pointer hover:bg-purple-50 font-semibold text-gray-800">How often do GAG recipes update?</summary>
-         <p class="p-4 pt-0 text-gray-300">GAG recipes get tweaked monthly! Always check back for the latest GAG recipe changes and new combinations. The dev team loves surprising us with new GAG recipe variants!</p>
+         <p class="p-4 pt-0 text-gray-600">GAG recipes get tweaked monthly! Always check back for the latest GAG recipe changes and new combinations. The dev team loves surprising us with new GAG recipe variants!</p>
         </details>
         <details class="bg-white rounded-lg shadow-md border border-purple-200 hover:border-purple-400 transition-all duration-300">
          <summary class="p-4 cursor-pointer hover:bg-purple-50 font-semibold text-gray-800">Can I fail a GAG recipe?</summary>
-         <p class="p-4 pt-0 text-gray-300">No GAG recipe can truly fail! Even with wrong ingredients, you'll get something. However, following the exact GAG recipe guarantees the best results!</p>
+         <p class="p-4 pt-0 text-gray-600">No GAG recipe can truly fail! Even with wrong ingredients, you'll get something. However, following the exact GAG recipe guarantees the best results!</p>
         </details>
         <details class="bg-white rounded-lg shadow-md border border-purple-200 hover:border-purple-400 transition-all duration-300">
          <summary class="p-4 cursor-pointer hover:bg-purple-50 font-semibold text-gray-800">What's the secret to prismatic GAG recipes?</summary>
-         <p class="p-4 pt-0 text-gray-300">Bone Blossom is the key! Almost every prismatic GAG recipe needs 3-4 Bone Blossoms. Start farming them early for the best GAG recipe rewards!</p>
+         <p class="p-4 pt-0 text-gray-600">Bone Blossom is the key! Almost every prismatic GAG recipe needs 3-4 Bone Blossoms. Start farming them early for the best GAG recipe rewards!</p>
         </details>
        </div>
       </div>
@@ -1966,7 +2277,7 @@
              1x Tomato
             </div>
            </div>
-           <p class="text-sm text-gray-400 mt-2">
+           <p class="text-sm text-gray-600 mt-2">
             Rarity:
             <!-- -->
             Legendary to Prismatic
@@ -1979,7 +2290,7 @@
             📋 Step-by-Step Instructions
            </h4>
            <ol class="space-y-3">
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               1
              </span>
@@ -1987,7 +2298,7 @@
               Gather the required crops from your garden: pepper, corn, and tomato
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               2
              </span>
@@ -1995,7 +2306,7 @@
               Head to the cooking area in the lobby
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               3
              </span>
@@ -2003,7 +2314,7 @@
               Hold each ingredient and walk up to the cooking pot
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               4
              </span>
@@ -2011,7 +2322,7 @@
               Press E to add each ingredient to the pot one by one
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               5
              </span>
@@ -2019,7 +2330,7 @@
               Click the green COOK button to start cooking
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               6
              </span>
@@ -2027,7 +2338,7 @@
               Wait for 10 minutes for the cooking process to complete
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               7
              </span>
@@ -2204,7 +2515,7 @@
              1x Watermelon
             </div>
            </div>
-           <p class="text-sm text-gray-400 mt-2">
+           <p class="text-sm text-gray-600 mt-2">
             Rarity:
             <!-- -->
             Uncommon to Prismatic
@@ -2217,7 +2528,7 @@
             📋 Step-by-Step Instructions
            </h4>
            <ol class="space-y-3">
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               1
              </span>
@@ -2225,7 +2536,7 @@
               Gather corn and any sweet plant from your garden (basic recipe: 1x Corn + 1x Watermelon)
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               2
              </span>
@@ -2233,7 +2544,7 @@
               Head to the cooking area in the lobby
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               3
              </span>
@@ -2241,7 +2552,7 @@
               Add corn to the cooking pot by holding it and pressing E
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               4
              </span>
@@ -2249,7 +2560,7 @@
               Add your chosen sweet plant (watermelon, sugar apple, etc.) using the same method
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               5
              </span>
@@ -2257,7 +2568,7 @@
               The key is corn + any sweet item - try different combinations!
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               6
              </span>
@@ -2265,7 +2576,7 @@
               Press the green COOK button to start the quick 5-minute cooking process
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               7
              </span>
@@ -2474,7 +2785,7 @@
              1x Corn
             </div>
            </div>
-           <p class="text-sm text-gray-400 mt-2">
+           <p class="text-sm text-gray-600 mt-2">
             Rarity:
             <!-- -->
             Normal to Divine
@@ -2487,7 +2798,7 @@
             📋 Step-by-Step Instructions
            </h4>
            <ol class="space-y-3">
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               1
              </span>
@@ -2495,7 +2806,7 @@
               Start by heading to the Cooking Pot in the lobby, a new addition to the game's central area
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               2
              </span>
@@ -2503,7 +2814,7 @@
               Gather 4 Bamboo crops and 1 Corn crop from your garden - aim for higher-tier harvests for better rewards
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               3
              </span>
@@ -2511,7 +2822,7 @@
               Approach the cooking pot with these items in your inventory
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               4
              </span>
@@ -2519,7 +2830,7 @@
               Press the E key to add each bamboo piece to the pot one by one
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               5
              </span>
@@ -2527,7 +2838,7 @@
               Add the corn to the pot using the same method
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               6
              </span>
@@ -2535,7 +2846,7 @@
               Click the green 'Cook' button to start the cooking process
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               7
              </span>
@@ -2543,7 +2854,7 @@
               The pot turns turquoise and a timer of approximately 7 minutes and 21 seconds begins (timing varies with crop size)
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               8
              </span>
@@ -2551,7 +2862,7 @@
               Once the timer hits zero, press E again to collect your sushi
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               9
              </span>
@@ -2776,7 +3087,7 @@
              2x Banana
             </div>
            </div>
-           <p class="text-sm text-gray-400 mt-2">
+           <p class="text-sm text-gray-600 mt-2">
             Rarity:
             <!-- -->
             Uncommon to Prismatic
@@ -2789,7 +3100,7 @@
             📋 Step-by-Step Instructions
            </h4>
            <ol class="space-y-3">
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               1
              </span>
@@ -2797,7 +3108,7 @@
               Check the official website for the most up-to-date cake recipe as it gets updated frequently
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               2
              </span>
@@ -2805,7 +3116,7 @@
               For the current recommended recipe, gather 3x Kiwi and 2x Banana from your garden
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               3
              </span>
@@ -2813,7 +3124,7 @@
               Head to the cooking area in the game lobby
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               4
              </span>
@@ -2821,7 +3132,7 @@
               Add the first kiwi to the cooking pot by holding it and pressing E
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               5
              </span>
@@ -2829,7 +3140,7 @@
               Continue adding the remaining two kiwis using the same method
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               6
              </span>
@@ -2837,7 +3148,7 @@
               Add the first banana to the pot by holding it and pressing E
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               7
              </span>
@@ -2845,7 +3156,7 @@
               Add the second banana to complete the legendary cake recipe
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               8
              </span>
@@ -2853,7 +3164,7 @@
               Click the green COOK button to start the 8-minute cooking process
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               9
              </span>
@@ -2861,7 +3172,7 @@
               Wait for the cooking to complete - this gives you the best results
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               10
              </span>
@@ -3092,7 +3403,7 @@
              1x Filler Item
             </div>
            </div>
-           <p class="text-sm text-gray-400 mt-2">
+           <p class="text-sm text-gray-600 mt-2">
             Rarity:
             <!-- -->
             Rare to Prismatic
@@ -3105,7 +3416,7 @@
             📋 Step-by-Step Instructions
            </h4>
            <ol class="space-y-3">
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               1
              </span>
@@ -3113,7 +3424,7 @@
               Collect the core ingredients: tomato, corn, and pepper from your garden
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               2
              </span>
@@ -3121,7 +3432,7 @@
               Find a filler item (event items like Lucky Bamboo work well)
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               3
              </span>
@@ -3129,7 +3440,7 @@
               Travel to the cooking section in the lobby
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               4
              </span>
@@ -3137,7 +3448,7 @@
               Add tomato to the cooking pot by holding it and pressing E
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               5
              </span>
@@ -3145,7 +3456,7 @@
               Add corn to the pot using the same method
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               6
              </span>
@@ -3153,7 +3464,7 @@
               Add pepper as the third ingredient
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               7
              </span>
@@ -3161,7 +3472,7 @@
               Add your filler item (Lucky Bamboo, Giant Pinecone, etc.) to complete the recipe
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               8
              </span>
@@ -3169,7 +3480,7 @@
               Press the green COOK button to initiate cooking
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               9
              </span>
@@ -3177,7 +3488,7 @@
               Allow 7 minutes for the pizza to cook completely
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               10
              </span>
@@ -3383,7 +3694,7 @@
              2x Tomato
             </div>
            </div>
-           <p class="text-sm text-gray-400 mt-2">
+           <p class="text-sm text-gray-600 mt-2">
             Rarity:
             <!-- -->
             Uncommon to Prismatic
@@ -3396,7 +3707,7 @@
             📋 Step-by-Step Instructions
            </h4>
            <ol class="space-y-3">
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               1
              </span>
@@ -3404,7 +3715,7 @@
               Harvest 2 tomatoes from your garden
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               2
              </span>
@@ -3412,7 +3723,7 @@
               Head to the cooking area in the lobby
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               3
              </span>
@@ -3420,7 +3731,7 @@
               Place the first tomato in the cooking pot by holding it and pressing E
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               4
              </span>
@@ -3428,7 +3739,7 @@
               Add the second tomato to complete the basic recipe
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               5
              </span>
@@ -3436,7 +3747,7 @@
               Click the green COOK button to start cooking
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               6
              </span>
@@ -3444,7 +3755,7 @@
               Wait 5 minutes for the fastest cooking recipe
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               7
              </span>
@@ -3600,7 +3911,7 @@
              1x Pepper
             </div>
            </div>
-           <p class="text-sm text-gray-400 mt-2">
+           <p class="text-sm text-gray-600 mt-2">
             Rarity:
             <!-- -->
             Normal to Prismatic
@@ -3613,7 +3924,7 @@
             📋 Step-by-Step Instructions
            </h4>
            <ol class="space-y-3">
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               1
              </span>
@@ -3621,7 +3932,7 @@
               Collect the required ingredients (basic: 1x Banana + 1x Pepper)
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               2
              </span>
@@ -3629,7 +3940,7 @@
               Navigate to the cooking section in the lobby
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               3
              </span>
@@ -3637,7 +3948,7 @@
               Add banana to the cooking pot by holding it and pressing E
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               4
              </span>
@@ -3645,7 +3956,7 @@
               Add pepper using the same method
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               5
              </span>
@@ -3653,7 +3964,7 @@
               For legendary version, use pepper + corn instead
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               6
              </span>
@@ -3661,7 +3972,7 @@
               Press the green COOK button for 6-minute cooking
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               7
              </span>
@@ -3833,7 +4144,7 @@
              1x Pumpkin
             </div>
            </div>
-           <p class="text-sm text-gray-400 mt-2">
+           <p class="text-sm text-gray-600 mt-2">
             Rarity:
             <!-- -->
             Normal to Prismatic
@@ -3846,7 +4157,7 @@
             📋 Step-by-Step Instructions
            </h4>
            <ol class="space-y-3">
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               1
              </span>
@@ -3854,7 +4165,7 @@
               Gather the required ingredients from your garden: 1x Apple and 1x Pumpkin for the mythical recipe
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               2
              </span>
@@ -3862,7 +4173,7 @@
               Head to the cooking area in the lobby
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               3
              </span>
@@ -3870,7 +4181,7 @@
               Hold the pumpkin and walk up to the cooking pot
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               4
              </span>
@@ -3878,7 +4189,7 @@
               Press E to deposit the pumpkin into the pot
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               5
              </span>
@@ -3886,7 +4197,7 @@
               Hold the apple and approach the cooking pot again
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               6
              </span>
@@ -3894,7 +4205,7 @@
               Press E to add the apple to the pot
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               7
              </span>
@@ -3902,7 +4213,7 @@
               Click the green COOK button to start cooking
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               8
              </span>
@@ -3910,7 +4221,7 @@
               Wait for 7 minutes for the cooking process to complete
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               9
              </span>
@@ -4111,7 +4422,7 @@
              1x Corn
             </div>
            </div>
-           <p class="text-sm text-gray-400 mt-2">
+           <p class="text-sm text-gray-600 mt-2">
             Rarity:
             <!-- -->
             Normal to Prismatic
@@ -4124,7 +4435,7 @@
             📋 Step-by-Step Instructions
            </h4>
            <ol class="space-y-3">
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               1
              </span>
@@ -4132,7 +4443,7 @@
               Gather 2 tomatoes and 1 corn from your garden for the basic sandwich recipe
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               2
              </span>
@@ -4140,7 +4451,7 @@
               Head to the cooking area in the lobby
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               3
              </span>
@@ -4148,7 +4459,7 @@
               First, deposit the tomatoes into the cooking pot - put in two tomatoes one by one
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               4
              </span>
@@ -4156,7 +4467,7 @@
               Hold each tomato and press E to add them to the pot
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               5
              </span>
@@ -4164,7 +4475,7 @@
               Next, add the corn to the pot using the same method
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               6
              </span>
@@ -4172,7 +4483,7 @@
               Press E to deposit the corn into the pot
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               7
              </span>
@@ -4180,7 +4491,7 @@
               Click the green COOK button to start cooking
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               8
              </span>
@@ -4188,7 +4499,7 @@
               Wait for 6 minutes for the cooking process to complete
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               9
              </span>
@@ -4397,7 +4708,7 @@
              1x Coconut
             </div>
            </div>
-           <p class="text-sm text-gray-400 mt-2">
+           <p class="text-sm text-gray-600 mt-2">
             Rarity:
             <!-- -->
             Normal to Prismatic
@@ -4410,7 +4721,7 @@
             📋 Step-by-Step Instructions
            </h4>
            <ol class="space-y-3">
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               1
              </span>
@@ -4418,7 +4729,7 @@
               Gather the required ingredients from your garden: 1x Strawberry and 1x Coconut for the basic waffle recipe
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               2
              </span>
@@ -4426,7 +4737,7 @@
               Head to the cooking area in the lobby where the cooking pot is located
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               3
              </span>
@@ -4434,7 +4745,7 @@
               Hold the strawberry and approach the cooking pot
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               4
              </span>
@@ -4442,7 +4753,7 @@
               Press E to deposit the strawberry into the pot
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               5
              </span>
@@ -4450,7 +4761,7 @@
               Next, hold the coconut and approach the cooking pot again
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               6
              </span>
@@ -4458,7 +4769,7 @@
               Press E to deposit the coconut into the pot
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               7
              </span>
@@ -4466,7 +4777,7 @@
               Click the green 'Start Cooking' button to begin the cooking process
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               8
              </span>
@@ -4474,7 +4785,7 @@
               Wait for 6 minutes for the waffle to cook completely
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               9
              </span>
@@ -4694,7 +5005,7 @@
              1x Strawberry
             </div>
            </div>
-           <p class="text-sm text-gray-400 mt-2">
+           <p class="text-sm text-gray-600 mt-2">
             Rarity:
             <!-- -->
             Uncommon to Prismatic
@@ -4707,7 +5018,7 @@
             📋 Step-by-Step Instructions
            </h4>
            <ol class="space-y-3">
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               1
              </span>
@@ -4715,7 +5026,7 @@
               Gather the required ingredients: 1x Corn, 1x Blueberry, and 1x Strawberry for the basic uncommon donut recipe
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               2
              </span>
@@ -4723,7 +5034,7 @@
               Head to the cooking area in the lobby
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               3
              </span>
@@ -4731,7 +5042,7 @@
               Hold the blueberry and approach the cooking pot
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               4
              </span>
@@ -4739,7 +5050,7 @@
               Press E to deposit the blueberry into the pot
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               5
              </span>
@@ -4747,7 +5058,7 @@
               Next, hold the corn and add it to the pot using the same method
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               6
              </span>
@@ -4755,7 +5066,7 @@
               Finally, add the strawberry to complete the basic recipe
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               7
              </span>
@@ -4763,7 +5074,7 @@
               Press E to deposit the strawberry into the pot
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               8
              </span>
@@ -4771,7 +5082,7 @@
               Click the green COOK button to start the cooking process
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               9
              </span>
@@ -4779,7 +5090,7 @@
               Wait for 9 minutes for the longest cooking time in the game
              </span>
             </li>
-            <li class="flex items-start gap-3 text-gray-300">
+            <li class="flex items-start gap-3 text-gray-600">
              <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">
               10
              </span>
@@ -5764,7 +6075,7 @@
            What happens if my recipe fails?
            <span class="text-gray-400 group-open:rotate-180 transition-transform">▼</span>
           </summary>
-          <div class="p-4 pt-0 text-gray-300">
+          <div class="p-4 pt-0 text-gray-600">
            Don't worry! Any invalid combination automatically becomes Soup. You still get basic rewards, so no ingredients are wasted.
           </div>
          </details>
@@ -5775,7 +6086,7 @@
            How do I get Bamboo for Sushi?
            <span class="text-gray-400 group-open:rotate-180 transition-transform">▼</span>
           </summary>
-          <div class="p-4 pt-0 text-gray-300">
+          <div class="p-4 pt-0 text-gray-600">
            Bamboo is a rare crop that must be grown in your garden. It's exclusive to Sushi recipes, making this dish particularly valuable.
           </div>
          </details>
@@ -5786,7 +6097,7 @@
            What's the best recipe for beginners?
            <span class="text-gray-400 group-open:rotate-180 transition-transform">▼</span>
           </summary>
-          <div class="p-4 pt-0 text-gray-300">
+          <div class="p-4 pt-0 text-gray-600">
            Start with Salad (2x Tomato) - it's the fastest recipe at 5 minutes and requires only common ingredients. Perfect for building up resources!
           </div>
          </details>
@@ -5797,7 +6108,7 @@
            How often does Chris P. change his cravings?
            <span class="text-gray-400 group-open:rotate-180 transition-transform">▼</span>
           </summary>
-          <div class="p-4 pt-0 text-gray-300">
+          <div class="p-4 pt-0 text-gray-600">
            Chris P. Bacon changes his desired dish every hour. Check the board near him to see what he wants for bonus rewards!
           </div>
          </details>
@@ -5808,7 +6119,7 @@
            Can I cook multiple dishes at once?
            <span class="text-gray-400 group-open:rotate-180 transition-transform">▼</span>
           </summary>
-          <div class="p-4 pt-0 text-gray-300">
+          <div class="p-4 pt-0 text-gray-600">
            No, you can only use one cooking pot at a time. Plan your cooking sessions during Chris P.'s cravings for maximum efficiency!
           </div>
          </details>
@@ -5819,7 +6130,7 @@
            What are Prismatic recipes?
            <span class="text-gray-400 group-open:rotate-180 transition-transform">▼</span>
           </summary>
-          <div class="p-4 pt-0 text-gray-300">
+          <div class="p-4 pt-0 text-gray-600">
            Prismatic recipes are the highest tier, requiring 3-4 Bone Blossoms usually. They offer exclusive rewards like the Mochi Mouse pet and Taco Fern seeds.
           </div>
          </details>
@@ -7172,6 +7483,181 @@
         });
       }
     });
+
+    // ===== Sidebar Navigation Functionality =====
+    
+    const menuBtn = document.getElementById('menu-btn');
+    const desktopToggle = document.getElementById('desktop-toggle');
+    const sideNav = document.getElementById('side-nav');
+    const overlay = document.getElementById('overlay');
+    const mainContent = document.getElementById('main-content');
+    const toggleIcon = document.getElementById('toggle-icon');
+    
+    let sidebarCollapsed = false;
+    
+    // Initialize sidebar state
+    function initializeSidebar() {
+      // Show initial animation guide
+      setTimeout(() => {
+        if (window.innerWidth >= 1024) {
+          showInitialGuide();
+        }
+      }, 1000);
+      
+      // Set initial state for desktop
+      if (window.innerWidth >= 1024) {
+        sideNav.classList.remove('-translate-x-full');
+        sideNav.classList.add('translate-x-0');
+      } else {
+        sideNav.classList.add('-translate-x-full');
+      }
+    }
+    
+    // Show initial animation guide
+    function showInitialGuide() {
+      const guide = document.createElement('div');
+      guide.innerHTML = `
+        <div class="fixed top-20 left-80 z-60 bg-white rounded-lg shadow-xl p-4 border-l-4 border-orange-500 animate-pulse">
+          <div class="flex items-center space-x-2">
+            <span class="text-2xl">👈</span>
+            <div>
+              <p class="font-bold text-gray-800">Navigation Guide</p>
+              <p class="text-sm text-gray-600">Click any section to jump there!</p>
+            </div>
+          </div>
+        </div>
+      `;
+      document.body.appendChild(guide);
+      
+      setTimeout(() => {
+        guide.style.transition = 'opacity 0.5s ease-out';
+        guide.style.opacity = '0';
+        setTimeout(() => guide.remove(), 500);
+      }, 3000);
+    }
+    
+    // Mobile menu toggle
+    if (menuBtn && sideNav && overlay) {
+      menuBtn.addEventListener('click', () => {
+        if (window.innerWidth < 1024) {
+          sideNav.classList.toggle('-translate-x-full');
+          overlay.classList.toggle('hidden');
+        }
+      });
+      
+      overlay.addEventListener('click', () => {
+        sideNav.classList.add('-translate-x-full');
+        overlay.classList.add('hidden');
+      });
+    }
+    
+    // Desktop sidebar toggle
+    if (desktopToggle && sideNav && mainContent && toggleIcon) {
+      desktopToggle.addEventListener('click', () => {
+        sidebarCollapsed = !sidebarCollapsed;
+        
+        if (sidebarCollapsed) {
+          // Collapse sidebar
+          sideNav.classList.add('-translate-x-full');
+          mainContent.classList.remove('lg:ml-72');
+          mainContent.classList.add('lg:ml-0');
+          toggleIcon.style.transform = 'rotate(180deg)';
+          desktopToggle.style.left = '1rem';
+        } else {
+          // Expand sidebar
+          sideNav.classList.remove('-translate-x-full');
+          mainContent.classList.remove('lg:ml-0');
+          mainContent.classList.add('lg:ml-72');
+          toggleIcon.style.transform = 'rotate(0deg)';
+          desktopToggle.style.left = '1rem';
+        }
+      });
+    }
+    
+    // Auto-highlight current section
+    const navLinks = document.querySelectorAll('#side-nav .nav-item');
+    const sections = Array.from(navLinks).map(link => {
+      const href = link.getAttribute('href');
+      return href ? document.querySelector(href) : null;
+    }).filter(Boolean);
+    
+    if (sections.length > 0) {
+      const observer = new IntersectionObserver(
+        entries => {
+          entries.forEach(entry => {
+            const link = document.querySelector(`#side-nav a[href="#${entry.target.id}"]`);
+            if (link) {
+              if (entry.isIntersecting) {
+                // Remove active class from all links
+                navLinks.forEach(navLink => {
+                  navLink.classList.remove('bg-white/25', 'text-white', 'shadow-lg');
+                  navLink.classList.add('text-white/90');
+                });
+                
+                // Add active class to current link
+                link.classList.remove('text-white/90', 'text-white/70');
+                link.classList.add('bg-white/25', 'text-white', 'shadow-lg');
+              }
+            }
+          });
+        },
+        { 
+          threshold: 0.3,
+          rootMargin: '-20% 0px -70% 0px'
+        }
+      );
+      
+      sections.forEach(section => observer.observe(section));
+    }
+    
+    // Smooth scroll for anchor links with enhanced animation
+    navLinks.forEach(link => {
+      link.addEventListener('click', (e) => {
+        const href = link.getAttribute('href');
+        if (href && href.startsWith('#')) {
+          e.preventDefault();
+          const target = document.querySelector(href);
+          if (target) {
+            // Add click animation
+            link.style.transform = 'scale(0.95)';
+            setTimeout(() => {
+              link.style.transform = '';
+            }, 150);
+            
+            // Close mobile menu if open
+            if (window.innerWidth < 1024) {
+              sideNav.classList.add('-translate-x-full');
+              overlay.classList.add('hidden');
+            }
+            
+            // Smooth scroll to target
+            target.scrollIntoView({
+              behavior: 'smooth',
+              block: 'start'
+            });
+          }
+        }
+      });
+    });
+    
+    // Handle window resize
+    window.addEventListener('resize', () => {
+      if (window.innerWidth >= 1024) {
+        overlay.classList.add('hidden');
+        if (!sidebarCollapsed) {
+          sideNav.classList.remove('-translate-x-full');
+        }
+      } else {
+        sideNav.classList.add('-translate-x-full');
+      }
+    });
+    
+    // Initialize
+    initializeSidebar();
+    
+    // Add scroll padding to prevent content from being hidden behind fixed header
+    document.documentElement.style.scrollPaddingTop = '80px';
+    
   </script>
  </body>
 </html>
