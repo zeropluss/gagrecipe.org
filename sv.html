@@ -503,9 +503,34 @@
        <span class="font-medium">Matlagningsguide</span>
       </a>
       
-      <a href="#ingrediensdatabas" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+      <a href="#ingredients-database" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
        <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">🥕</span>
        <span class="font-medium">Ingrediensdatabas</span>
+      </a>
+      
+      <a href="#rarity-system" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+       <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">⭐</span>
+       <span class="font-medium">Sällsynthetssystem</span>
+      </a>
+      
+      <a href="#recipe-tier-list" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+       <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">🏆</span>
+       <span class="font-medium">Recept Ranglista</span>
+      </a>
+      
+      <a href="#community-discoveries" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+       <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">🔬</span>
+       <span class="font-medium">Community Upptäckter</span>
+      </a>
+      
+      <a href="#chris-p" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+       <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">🐷</span>
+       <span class="font-medium">Chris P. Beställningar</span>
+      </a>
+      
+      <a href="#rewards" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+       <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">🎁</span>
+       <span class="font-medium">Belöningar</span>
       </a>
       
       <a href="#detailed-guides" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
@@ -518,14 +543,9 @@
        <span class="font-medium">Strategi & Tips</span>
       </a>
       
-      <a href="#event-info" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
+      <a href="#cooking-event-info" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
        <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">🎉</span>
        <span class="font-medium">Eventinformation</span>
-      </a>
-      
-      <a href="#recept-rankning" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
-       <span class="mr-3 text-base group-hover:scale-110 transition-transform duration-200">🏆</span>
-       <span class="font-medium">Receptrankning</span>
       </a>
       
       <a href="#vanliga-fragor" class="nav-item group flex items-center px-3 py-2.5 rounded-xl text-white hover:text-white hover:bg-white/15 transition-all duration-300 transform hover:translate-x-1">
@@ -846,189 +866,148 @@
      </div>
     </section>
     
-    <!-- GAG Recipes Section -->
-    <section id="recept" class="py-12 bg-gradient-to-b from-yellow-50 to-orange-50">
-     <div class="container mx-auto px-4">
-      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800">
-       🍽️ Alla GAG-recept (Matdatabas)
-      </h2>
-      
-      <!-- Recipe Grid - I'll add all 11 recipes here -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-       <!-- Burger Recipe -->
-       <div class="bg-white rounded-lg p-6 shadow-lg border border-gray-200 hover:border-gray-400 transition-all duration-200">
-        <div class="flex items-center justify-between mb-4">
-         <h3 class="text-xl font-bold text-gray-800">
-          Burgare
-         </h3>
-         <div class="flex items-center gap-2 flex-wrap">
-          <div class="flex items-center gap-1 text-gray-800">
-           <svg class="lucide lucide-clock h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="12" cy="12" r="10">
-            </circle>
-            <polyline points="12 6 12 12 16 14">
-            </polyline>
-           </svg>
-           <span class="text-sm">
-            10 min
+    <!-- Complete Recipe Cards Section -->
+    <section class="py-8" id="recipes">
+     <h2 class="text-3xl font-bold text-center mb-8 text-gray-800">
+      Komplett lista över alla GAG-recept - Bemästra varje GAG-recept!
+     </h2>
+     <div class="mb-6 flex flex-col sm:flex-row items-center justify-center gap-4">
+      <label class="text-gray-900 font-medium text-sm">
+       Snabbfilter:
+      </label>
+      <button aria-autocomplete="none" aria-controls="radix-:Rkhkvfafcq:" aria-expanded="false" class="flex h-10 items-center justify-between rounded-md border px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 [&>span]:line-clamp-1 w-full sm:w-[280px] bg-white border-green-200 text-gray-900 shadow-md hover:shadow-lg" data-state="closed" dir="ltr" role="combobox" type="button">
+       <span style="pointer-events:none">Alla recept</span>
+       <svg aria-hidden="true" class="lucide lucide-chevron-down h-4 w-4 opacity-50" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+        <path d="m6 9 6 6 6-6">
+        </path>
+       </svg>
+      </button>
+      <select aria-hidden="true" style="position:absolute;border:0;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0, 0, 0, 0);white-space:nowrap;word-wrap:normal" tabindex="-1">
+      </select>
+     </div>
+     <div class="flex flex-wrap justify-center gap-4">
+      <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 h-10 px-4 py-2 transition-all duration-200" style="background: var(--primary-500); color: var(--text-on-primary)">
+       Alla GAG-recept
+      </button>
+      <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 border h-10 px-4 py-2 transition-all duration-200 bg-white border-gray-300 text-gray-800 hover:bg-gray-50 hover:text-gray-800 shadow-md hover:shadow-lg">
+       Enkla GAG-recept (≤ 5 min)
+      </button>
+      <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 border h-10 px-4 py-2 transition-all duration-200 bg-white border-gray-300 text-gray-800 hover:bg-gray-50 hover:text-gray-800 shadow-md hover:shadow-lg">
+       Medelsvåra GAG-recept (6-7 min)
+      </button>
+      <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 border h-10 px-4 py-2 transition-all duration-200 bg-white border-gray-300 text-gray-800 hover:bg-gray-50 hover:text-gray-800 shadow-md hover:shadow-lg">
+       Svåra GAG-recept (> 7 min)
+      </button>
+     </div>
+    </section>
+    <section class="py-8">
+     <div class="text-center mb-6">
+      <p class="text-gray-800">
+       Visar
+       <!-- -->
+       11
+       <!-- -->
+       fantastiska GAG-recept för din GAG-receptsamling!
+       <!-- -->
+      </p>
+     </div>
+     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="rounded-lg p-6 transition-all duration-200 relative overflow-hidden" style="background: var(--bg-surface); box-shadow: var(--shadow-md); border: 1px solid var(--recipe-meat-border);">
+         <div class="absolute top-3 right-3 flex gap-2">
+          <span class="text-xs px-2 py-1 rounded-full font-medium" style="background: var(--error); color: white;">Svår</span>
+          <span class="text-xs px-2 py-1 rounded-full font-medium" style="background: var(--recipe-dessert); color: white;">Populär</span>
+         </div>
+         <div class="flex items-center justify-between mb-4">
+          <h3 class="text-xl font-bold text-gray-800">
+           Burgare
+          </h3>
+          <div class="flex items-center gap-2 flex-wrap mt-8">
+           <div class="flex items-center gap-1 text-gray-800">
+            <svg class="lucide lucide-clock h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+             <circle cx="12" cy="12" r="10">
+             </circle>
+             <polyline points="12 6 12 12 16 14">
+             </polyline>
+            </svg>
+            <span class="text-sm">
+             10 min
+            </span>
+           </div>
+          </div>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-rare font-semibold mb-2">
+           Legendärt GAG-recept:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Peppar + 1x Korn + 1x Tomat
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-epic font-semibold mb-2">
+           Mytiskt GAG-recept:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Peppar + 1x Korn + 1x Tomat + 1x Benblomma + 1x Bönstängel
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-rare font-semibold mb-2">
+           Gudomligt GAG-recept:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            3x Benblomma + 1x Korn + 1x Tomat
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-epic font-semibold mb-2">
+           Prismatiskt GAG-recept:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Violett Korn + 1x Tomat + 3x Benblomma
+           </li>
+          </ul>
+         </div>
+         <div class="flex items-center gap-3 mb-4 flex-wrap">
+          <div class="flex items-center gap-2">
+           <div class="w-4 h-4 rounded-full border border-gray-600" style="background: var(--recipe-meat)">
+           </div>
+           <span class="text-gray-900 text-sm">
+            Brun
            </span>
           </div>
-          <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent hover:bg-primary/80 bg-red-500 text-gray-900 text-xs">
-           <svg class="lucide lucide-hard-hat h-3 w-3 mr-1" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
-            <path d="M2 18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v2z">
-            </path>
-            <path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5">
-            </path>
-            <path d="M4 15v-3a6 6 0 0 1 6-6h0">
-            </path>
-            <path d="M14 6h0a6 6 0 0 1 6 6v3">
+          <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 text-gray-800 border-gray-300 text-xs">
+           Prismatisk tillgänglig
+          </div>
+         </div>
+         <div class="mt-4 pt-4 border-t border-gray-200">
+          <a class="inline-flex items-center gap-2 px-4 py-2 rounded-lg transition-all duration-200 text-sm font-medium" style="background: var(--accent-100); color: var(--accent-700); border: 1px solid var(--accent-200);" onmouseover="this.style.background='var(--accent-200)'; this.style.borderColor='var(--accent-300)';" onmouseout="this.style.background='var(--accent-100)'; this.style.borderColor='var(--accent-200)';" href="#how-to-make-burger">
+           <span>
+            📖
+           </span>
+           Visa detaljerad matlagningsguide
+           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path d="M13 7l5 5-5 5M6 12h12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
             </path>
            </svg>
-           Svår
-          </div>
+          </a>
          </div>
         </div>
-        <div class="mb-4">
-         <h4 class="text-gray-500 font-semibold mb-2">
-          Normalt GAG-recept:
-         </h4>
-         <ul class="space-y-1">
-          <li class="text-gray-900 text-sm">
-           •
-           <!-- -->
-           2x Majs + 1x Banan
-          </li>
-         </ul>
-        </div>
-        <div class="mb-4">
-         <h4 class="text-rarity-common font-semibold mb-2">
-          Ovanligt GAG-recept:
-         </h4>
-         <ul class="space-y-1">
-          <li class="text-gray-900 text-sm">
-           •
-           <!-- -->
-           2x Tomat + 1x Majs
-          </li>
-         </ul>
-        </div>
-        <div class="mb-4">
-         <h4 class="text-blue-400 font-semibold mb-2">
-          Sällsynt GAG-recept:
-         </h4>
-         <ul class="space-y-1">
-          <li class="text-gray-900 text-sm">
-           •
-           <!-- -->
-           4x Korn + 1x Pumpa
-          </li>
-         </ul>
-        </div>
-        <div class="mb-4">
-         <h4 class="text-rarity-rare font-semibold mb-2">
-          Legendariskt GAG-recept:
-         </h4>
-         <ul class="space-y-1">
-          <li class="text-gray-900 text-sm">
-           •
-           <!-- -->
-           3x Majs + 1x Pumpa + 1x Banan
-          </li>
-          <li class="text-gray-900 text-sm">
-           •
-           <!-- -->
-           4x Morötter + 1x Majs
-          </li>
-         </ul>
-        </div>
-        <div class="mb-4">
-         <h4 class="text-rarity-epic font-semibold mb-2">
-          Mytiskt GAG-recept:
-         </h4>
-         <ul class="space-y-1">
-          <li class="text-gray-900 text-sm">
-           •
-           <!-- -->
-           1x Kaktus + 1x Majs + 1x Banan + 1x Pumpa + 1x Morötter
-          </li>
-          <li class="text-gray-900 text-sm">
-           •
-           <!-- -->
-           2x Tomat + 2x Jättekotte
-          </li>
-          <li class="text-gray-900 text-sm">
-           •
-           <!-- -->
-           1x Jättekotte + 1x Majs + 1x Banan + 1x Pumpa + 1x Morot
-          </li>
-         </ul>
-        </div>
-        <div class="mb-4">
-         <h4 class="text-rarity-rare font-semibold mb-2">
-          Gudomligt GAG-recept:
-         </h4>
-         <ul class="space-y-1">
-          <li class="text-gray-900 text-sm">
-           •
-           <!-- -->
-           4x Majs + 1x Månmelon
-          </li>
-          <li class="text-gray-900 text-sm">
-           •
-           <!-- -->
-           3x Pumpa + 2x Sockeräpple
-          </li>
-          <li class="text-gray-900 text-sm">
-           •
-           <!-- -->
-           3x Benblomma + 1x Majs + 1x Banan eller 4x Benblomma + 1x Majs
-          </li>
-         </ul>
-        </div>
-        <div class="mb-4">
-         <h4 class="text-rarity-epic font-semibold mb-2">
-          Prismatiskt GAG-recept:
-         </h4>
-         <ul class="space-y-1">
-          <li class="text-gray-900 text-sm">
-           •
-           <!-- -->
-           1x Pumpa + 1x Banan + 3x Benblomma
-          </li>
-         </ul>
-        </div>
-        <div class="flex items-center gap-3 mb-4 flex-wrap">
-         <div class="flex items-center gap-2">
-          <div class="w-4 h-4 rounded-full border border-gray-600" style="background: var(--recipe-meat)">
-          </div>
-          <span class="text-gray-900 text-sm">
-           Burgarbrun
-          </span>
-         </div>
-         <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 text-gray-800 border-gray-300 text-xs">
-          Prismatisk tillgänglig
-         </div>
-        </div>
-        <div class="bg-red-100 border border-red-400 rounded-lg p-3">
-         <p class="text-red-700 text-sm">
-          ⚠️
-          <!-- -->
-          Svåraste receptet! Kräver flera ingredienser för högre sällsyntheter.
-         </p>
-        </div>
-        <div class="mt-4 pt-4 border-t border-gray-200">
-         <a class="inline-flex items-center gap-2 px-4 py-2 btn-secondary-ghost rounded-lg transition-all duration-200 text-sm font-medium" href="#hur-man-gor-burgare">
-          <span>
-           📖
-          </span>
-          Visa detaljerad matlagningsguide
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-           <path d="M13 7l5 5-5 5M6 12h12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
-           </path>
-          </svg>
-         </a>
-        </div>
-       </div>
 
        <!-- Ice Cream Recipe -->
        <div class="bg-white rounded-lg p-6 shadow-lg border border-gray-200 hover:border-gray-400 transition-all duration-200">
@@ -2637,6 +2616,19 @@
          </div>
          <div>
           <h4 class="text-xl font-semibold text-gray-800 mb-4 flex items-center gap-2">
+           🎥 Visuell Guide
+          </h4>
+          <div class="grid grid-cols-1 gap-4">
+           <div>
+            <div class="relative w-full h-0 pb-[56.25%] rounded-lg overflow-hidden bg-white">
+             <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="absolute top-0 left-0 w-full h-full" src="https://www.youtube.com/embed/1FoN9qLHIpU" title="Hur man gör Hamburgare i Grow a Garden">
+             </iframe>
+            </div>
+           </div>
+          </div>
+         </div>
+         <div>
+          <h4 class="text-xl font-semibold text-gray-800 mb-4 flex items-center gap-2">
            ✨ Receptvarianter & Sällsynthet
           </h4>
           <div class="grid gap-3">
@@ -2766,6 +2758,19 @@
             <span class="leading-relaxed">Tryck E igen för att samla din färdiga pizza</span>
            </li>
           </ol>
+         </div>
+         <div>
+          <h4 class="text-xl font-semibold text-gray-800 mb-4 flex items-center gap-2">
+           🎥 Visuell Guide
+          </h4>
+          <div class="grid grid-cols-1 gap-4">
+           <div>
+            <div class="relative w-full h-0 pb-[56.25%] rounded-lg overflow-hidden bg-white">
+             <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="absolute top-0 left-0 w-full h-full" src="https://www.youtube.com/embed/EtYr63PkCOI" title="Hur man gör Pizza i Grow a Garden">
+             </iframe>
+            </div>
+           </div>
+          </div>
          </div>
          <div>
           <h4 class="text-xl font-semibold text-gray-800 mb-4 flex items-center gap-2">
@@ -3009,6 +3014,19 @@
           </ol>
          </div>
          <div>
+          <h4 class="text-xl font-semibold text-gray-800 mb-4 flex items-center gap-2">
+           🎥 Visuell Guide
+          </h4>
+          <div class="grid grid-cols-1 gap-4">
+           <div>
+            <div class="relative w-full h-0 pb-[56.25%] rounded-lg overflow-hidden bg-white">
+             <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="absolute top-0 left-0 w-full h-full" src="https://www.youtube.com/embed/6dqbLBd_jdc" title="Hur man gör Sushi i Grow a Garden">
+             </iframe>
+            </div>
+           </div>
+          </div>
+         </div>
+         <div>
           <h4 class="text-xl font-semibold text-gray-800 mb-4 flex items-center gap-2">💡 Proffs Tips</h4>
           <ul class="space-y-2">
            <li class="flex items-start gap-2 text-gray-900">
@@ -3205,6 +3223,144 @@
      </div>
     </section>
 
+    <!-- Cooking System Section -->
+    <section class="py-16 bg-gradient-to-br from-green-50 via-white to-green-50" id="cooking-system">
+     <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-8 bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
+       Introduktion till matlagningssystemet
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+       <div class="bg-white rounded-lg p-6 shadow-lg border border-gray-200">
+        <h3 class="text-xl font-bold text-gray-800 mb-4 flex items-center gap-2">
+         <span class="text-2xl">🎮</span> Hur matlagningssystemet fungerar
+        </h3>
+        <ul class="space-y-3 text-gray-900">
+         <li class="flex items-start gap-2">
+          <span class="text-primary-600 mt-1">•</span>
+          <span>Samla ingredienser från din trädgård - frukter och grönsaker har olika matlagningsvärden</span>
+         </li>
+         <li class="flex items-start gap-2">
+          <span class="text-primary-600 mt-1">•</span>
+          <span>Gå till matlagningsområdet i spellobban nära Chris P. Bacon</span>
+         </li>
+         <li class="flex items-start gap-2">
+          <span class="text-primary-600 mt-1">•</span>
+          <span>Håll ingredienser och tryck E för att lägga till dem i matlagningsgrytan</span>
+         </li>
+         <li class="flex items-start gap-2">
+          <span class="text-primary-600 mt-1">•</span>
+          <span>Klicka på den gröna LAG MAT-knappen för att starta - varje recept har olika matlagningstider</span>
+         </li>
+         <li class="flex items-start gap-2">
+          <span class="text-primary-600 mt-1">•</span>
+          <span>Vänta tills timern är klar, tryck sedan E för att samla din rätt</span>
+         </li>
+        </ul>
+       </div>
+       <div class="bg-white rounded-lg p-6 shadow-lg border border-gray-200">
+        <h3 class="text-xl font-bold text-gray-800 mb-4 flex items-center gap-2">
+         <span class="text-2xl">🐷</span> Chris P. Bacons roll
+        </h3>
+        <ul class="space-y-3 text-gray-900">
+         <li class="flex items-start gap-2">
+          <span class="text-secondary-600 mt-1">•</span>
+          <span>Chris P. ändrar sina beghr varje timme - kolla vad han vill ha!</span>
+         </li>
+         <li class="flex items-start gap-2">
+          <span class="text-secondary-600 mt-1">•</span>
+          <span>Mata honom med hans önskade rätt för 2-3x bättre belöningar</span>
+         </li>
+         <li class="flex items-start gap-2">
+          <span class="text-secondary-600 mt-1">•</span>
+          <span>Högre sällsynthetsretter = bättre belöningschanser</span>
+         </li>
+         <li class="flex items-start gap-2">
+          <span class="text-secondary-600 mt-1">•</span>
+          <span>Prismatiska recept kan ge exklusiva husdjur och föremål</span>
+         </li>
+         <li class="flex items-start gap-2">
+          <span class="text-secondary-600 mt-1">•</span>
+          <span>Ogiltiga kombinationer blir till soppa - inget recept är verkligen bortkastat!</span>
+         </li>
+        </ul>
+       </div>
+      </div>
+     </div>
+    </section>
+
+    <!-- Cooking Event Info Section -->
+    <section class="py-16 bg-gradient-to-br from-white to-green-50" id="cooking-event-info">
+     <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-8 bg-gradient-to-r from-red-400 to-pink-500 bg-clip-text text-transparent">
+       Information om matlagningsevent
+      </h2>
+      <div class="bg-white rounded-lg p-8 shadow-lg border border-gray-200 mb-8">
+       <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div>
+         <h3 class="text-xl font-bold text-gray-800 mb-4 flex items-center gap-2">
+          <span class="text-2xl">📅</span> Eventtidslinje
+         </h3>
+         <ul class="space-y-2 text-gray-800">
+          <li class="flex items-start gap-2">
+           <span class="text-rarity-epic">•</span>
+           <span><strong>Startdatum:</strong> 2 augusti 2025</span>
+          </li>
+          <li class="flex items-start gap-2">
+           <span class="text-rarity-epic">•</span>
+           <span><strong>Toppperiod:</strong> 3-15 augusti 2025</span>
+          </li>
+          <li class="flex items-start gap-2">
+           <span class="text-rarity-epic">•</span>
+           <span><strong>Dubbla belöningar:</strong> Endast helger</span>
+          </li>
+          <li class="flex items-start gap-2">
+           <span class="text-rarity-epic">•</span>
+           <span><strong>Chris P. rotation:</strong> Varje timme</span>
+          </li>
+         </ul>
+        </div>
+        <div>
+         <h3 class="text-xl font-bold text-gray-800 mb-4 flex items-center gap-2">
+          <span class="text-2xl">🎯</span> Eventmekanik
+         </h3>
+         <ul class="space-y-2 text-gray-800">
+          <li class="flex items-start gap-2">
+           <span class="text-rarity-rare">•</span>
+           <span>Nytt matlagningssystem i lobbyn</span>
+          </li>
+          <li class="flex items-start gap-2">
+           <span class="text-rarity-rare">•</span>
+           <span>11 unika recept att upptäcka</span>
+          </li>
+          <li class="flex items-start gap-2">
+           <span class="text-rarity-rare">•</span>
+           <span>Chris P. Bacon bedömer dina retter</span>
+          </li>
+          <li class="flex items-start gap-2">
+           <span class="text-rarity-rare">•</span>
+           <span>Exklusiva husdjur och föremål tillgängliga</span>
+          </li>
+         </ul>
+        </div>
+       </div>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+       <div class="bg-gradient-to-br from-orange-100 to-red-100 rounded-lg p-6 border border-orange-400">
+        <h4 class="text-lg font-bold text-rarity-rare mb-3">🐷 Om Chris P. Bacon</h4>
+        <p class="text-gray-900 text-sm">Denna kulinariska gris-NPC ändrar sina beghr varje timme. Mata honom vad han vill ha för 2-3x bättre belöningar!</p>
+       </div>
+       <div class="bg-gradient-to-br from-green-100 to-emerald-100 rounded-lg p-6 border border-green-400">
+        <h4 class="text-lg font-bold text-rarity-common mb-3">🎁 Eventbelöningar</h4>
+        <p class="text-gray-900 text-sm">Från vanliga Sheckles till exklusiva Mochi Mouse-husdjur - belöningar skalas med receptsällsynthet och Chris P:s humr.</p>
+       </div>
+       <div class="bg-gradient-to-br from-purple-900/30 to-pink-900/30 rounded-lg p-6 border border-purple-700/50">
+        <h4 class="text-lg font-bold text-rarity-epic mb-3">⚡ Snabbtips</h4>
+        <p class="text-gray-900 text-sm">Spara dina bästa retter för dubbla belöningshelger. Stapla Prismatiska recept under Chris P:s beghr!</p>
+       </div>
+      </div>
+     </div>
+    </section>
+
     <!-- Quick Reference Section -->
     <section class="py-16 bg-gradient-to-br from-white to-green-50" id="snabbreferens">
      <div class="container mx-auto px-4">
@@ -3343,6 +3499,680 @@
           Prismatiska recept är den högsta nivån, kräver vanligtvis 3-4 Benblommor. De erbjuder exklusiva belöningar som Mochi Mouse-maskoten och Taco Fern-frön.
          </div>
         </details>
+       </div>
+      </div>
+     </div>
+    </section>
+
+    <!-- Ingredients Database Section -->
+    <section class="py-16 bg-gradient-to-br from-green-50 via-white to-green-50" id="ingredients-database">
+     <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-8 bg-gradient-to-r from-green-400 to-emerald-500 bg-clip-text text-transparent">
+       Ingrediensdatabas
+      </h2>
+      <div class="bg-white/80 backdrop-blur-sm rounded-lg p-6 border border-gray-200 mb-8">
+       <p class="text-gray-800 text-center mb-6">Bemästra alla 30+ ingredienser för att låsa upp alla receptvarianter!</p>
+       <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
+        <div class="bg-white/50 border border-gray-200 rounded-lg p-4 text-center hover:bg-white/70 transition-all duration-200">
+         <div class="text-2xl mb-2">🍅</div>
+         <div class="text-sm text-gray-900 font-medium">Tomat</div>
+         <div class="text-xs text-gray-400">Vanlig</div>
+        </div>
+        <div class="bg-white/50 border border-gray-200 rounded-lg p-4 text-center hover:bg-white/70 transition-all duration-200">
+         <div class="text-2xl mb-2">🌽</div>
+         <div class="text-sm text-gray-900 font-medium">Korn</div>
+         <div class="text-xs text-gray-400">Vanlig</div>
+        </div>
+        <div class="bg-white/50 border border-gray-200 rounded-lg p-4 text-center hover:bg-white/70 transition-all duration-200">
+         <div class="text-2xl mb-2">🌶️</div>
+         <div class="text-sm text-gray-900 font-medium">Peppar</div>
+         <div class="text-xs text-gray-400">Vanlig</div>
+        </div>
+        <div class="bg-white/50 border border-gray-200 rounded-lg p-4 text-center hover:bg-white/70 transition-all duration-200">
+         <div class="text-2xl mb-2">🎃</div>
+         <div class="text-sm text-gray-900 font-medium">Pumpa</div>
+         <div class="text-xs text-gray-400">Vanlig</div>
+        </div>
+        <div class="bg-white/50 border border-gray-200 rounded-lg p-4 text-center hover:bg-white/70 transition-all duration-200">
+         <div class="text-2xl mb-2">🍎</div>
+         <div class="text-sm text-gray-900 font-medium">Äpple</div>
+         <div class="text-xs text-gray-400">Vanlig</div>
+        </div>
+        <div class="bg-white/50 border border-gray-200 rounded-lg p-4 text-center hover:bg-white/70 transition-all duration-200">
+         <div class="text-2xl mb-2">🍌</div>
+         <div class="text-sm text-gray-900 font-medium">Banan</div>
+         <div class="text-xs text-gray-400">Vanlig</div>
+        </div>
+        <div class="bg-white/50 border border-gray-200 rounded-lg p-4 text-center hover:bg-white/70 transition-all duration-200">
+         <div class="text-2xl mb-2">🍓</div>
+         <div class="text-sm text-gray-900 font-medium">Jordgubbe</div>
+         <div class="text-xs text-gray-400">Vanlig</div>
+        </div>
+        <div class="bg-white/50 border border-gray-200 rounded-lg p-4 text-center hover:bg-white/70 transition-all duration-200">
+         <div class="text-2xl mb-2">🫐</div>
+         <div class="text-sm text-gray-900 font-medium">Blåbär</div>
+         <div class="text-xs text-gray-400">Vanlig</div>
+        </div>
+        <div class="bg-white/50 border border-gray-200 rounded-lg p-4 text-center hover:bg-white/70 transition-all duration-200">
+         <div class="text-2xl mb-2">🍉</div>
+         <div class="text-sm text-gray-900 font-medium">Vattenmelon</div>
+         <div class="text-xs text-gray-400">Vanlig</div>
+        </div>
+        <div class="bg-white/50 border border-gray-200 rounded-lg p-4 text-center hover:bg-white/70 transition-all duration-200">
+         <div class="text-2xl mb-2">🥥</div>
+         <div class="text-sm text-gray-900 font-medium">Kokosnöt</div>
+         <div class="text-xs text-gray-400">Ovanlig</div>
+        </div>
+        <div class="bg-white/50 border border-gray-200 rounded-lg p-4 text-center hover:bg-white/70 transition-all duration-200">
+         <div class="text-2xl mb-2">🥝</div>
+         <div class="text-sm text-gray-900 font-medium">Kiwi</div>
+         <div class="text-xs text-gray-400">Ovanlig</div>
+        </div>
+        <div class="bg-white/50 border border-gray-200 rounded-lg p-4 text-center hover:bg-white/70 transition-all duration-200">
+         <div class="text-2xl mb-2">🍍</div>
+         <div class="text-sm text-gray-900 font-medium">Ananas</div>
+         <div class="text-xs text-gray-400">Ovanlig</div>
+        </div>
+        <div class="bg-white/50 border border-gray-200 rounded-lg p-4 text-center hover:bg-white/70 transition-all duration-200">
+         <div class="text-2xl mb-2">🎋</div>
+         <div class="text-sm text-gray-900 font-medium">Bambu</div>
+         <div class="text-xs text-rarity-common">Sällsynt</div>
+        </div>
+        <div class="bg-white/50 border border-gray-200 rounded-lg p-4 text-center hover:bg-white/70 transition-all duration-200">
+         <div class="text-2xl mb-2">🍏</div>
+         <div class="text-sm text-gray-900 font-medium">Sockeräpple</div>
+         <div class="text-xs text-blue-400">Episk</div>
+        </div>
+        <div class="bg-white/50 border border-gray-200 rounded-lg p-4 text-center hover:bg-white/70 transition-all duration-200">
+         <div class="text-2xl mb-2">🌺</div>
+         <div class="text-sm text-gray-900 font-medium">Benblomma</div>
+         <div class="text-xs text-rarity-epic">Legendarisk</div>
+        </div>
+        <div class="bg-white/50 border border-gray-200 rounded-lg p-4 text-center hover:bg-white/70 transition-all duration-200">
+         <div class="text-2xl mb-2">🌿</div>
+         <div class="text-sm text-gray-900 font-medium">Bönstjälk</div>
+         <div class="text-xs text-rarity-rare">Mytisk</div>
+        </div>
+        <div class="bg-white/50 border border-gray-200 rounded-lg p-4 text-center hover:bg-white/70 transition-all duration-200">
+         <div class="text-2xl mb-2">🍄</div>
+         <div class="text-sm text-gray-900 font-medium">Svamp</div>
+         <div class="text-xs text-gray-400">Vanlig</div>
+        </div>
+        <div class="bg-white/50 border border-gray-200 rounded-lg p-4 text-center hover:bg-white/70 transition-all duration-200">
+         <div class="text-2xl mb-2">🌰</div>
+         <div class="text-sm text-gray-900 font-medium">Jättekotte</div>
+         <div class="text-xs text-rarity-rare">Event</div>
+        </div>
+       </div>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+       <div class="bg-white rounded-lg p-6 shadow-lg border border-gray-200">
+        <h3 class="text-xl font-bold text-gray-800 mb-4">Viktiga Ingredienser</h3>
+        <ul class="space-y-2 text-gray-800">
+         <li class="flex items-start gap-2">
+          <span class="text-dessert-600 mt-1">•</span>
+          <span><strong>Benblomma:</strong> Nyckeln till de flesta Prismatiska recept - odla dessa!</span>
+         </li>
+         <li class="flex items-start gap-2">
+          <span class="text-dessert-600 mt-1">•</span>
+          <span><strong>Korn:</strong> Används i 80% av alla recept - ha alltid i lager</span>
+         </li>
+         <li class="flex items-start gap-2">
+          <span class="text-dessert-600 mt-1">•</span>
+          <span><strong>Bambu:</strong> Exklusivt för Sushi - sällsynt men värdefullt</span>
+         </li>
+        </ul>
+       </div>
+       <div class="bg-white rounded-lg p-6 shadow-lg border border-gray-200">
+        <h3 class="text-xl font-bold text-gray-800 mb-4">Ingredienstips</h3>
+        <ul class="space-y-2 text-gray-800">
+         <li class="flex items-start gap-2">
+          <span class="text-secondary-600 mt-1">•</span>
+          <span>Jätte/Muterade grödor ökar belöningskvaliteten med 15%</span>
+         </li>
+         <li class="flex items-start gap-2">
+          <span class="text-secondary-600 mt-1">•</span>
+          <span>Event-föremål som Jättekotte låser upp speciella varianter</span>
+         </li>
+         <li class="flex items-start gap-2">
+          <span class="text-secondary-600 mt-1">•</span>
+          <span>Högre nivå ingredienser = bättre rättsällsynthet</span>
+         </li>
+        </ul>
+       </div>
+      </div>
+     </div>
+    </section>
+
+    <!-- Rarity System Section -->
+    <section class="py-16 bg-gradient-to-br from-white to-green-50" id="rarity-system">
+     <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-8 bg-gradient-to-r from-purple-400 to-pink-500 bg-clip-text text-transparent">
+       Sällsynthetssystem Guide
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+       <div class="bg-white rounded-lg p-6 shadow-lg border-2 border-gray-600 hover:border-gray-500 transition-all duration-300">
+        <h3 class="text-lg font-bold text-gray-800 mb-2">Vanlig</h3>
+        <p class="text-gray-800 text-sm mb-3">Grundläggande recept med standardingredienser</p>
+        <div class="text-xs text-gray-500">Belöningsgrad: 100%</div>
+       </div>
+       <div class="bg-white rounded-lg p-6 shadow-lg border-2 border-green-600 hover:border-green-500 transition-all duration-300">
+        <h3 class="text-lg font-bold text-primary-600 mb-2">Ovanlig</h3>
+        <p class="text-gray-800 text-sm mb-3">Förbättrade recept med bättre belöningar</p>
+        <div class="text-xs text-gray-500">Belöningsgrad: 150%</div>
+       </div>
+       <div class="bg-white rounded-lg p-6 shadow-lg border-2 border-blue-600 hover:border-blue-500 transition-all duration-300">
+        <h3 class="text-lg font-bold text-blue-600 mb-2">Sällsynt</h3>
+        <p class="text-gray-800 text-sm mb-3">Kvalitetsrätter med sällsynta ingredienser</p>
+        <div class="text-xs text-gray-500">Belöningsgrad: 200%</div>
+       </div>
+       <div class="bg-white rounded-lg p-6 shadow-lg border-2 border-yellow-600 hover:border-yellow-500 transition-all duration-300">
+        <h3 class="text-lg font-bold text-secondary-600 mb-2">Legendarisk</h3>
+        <p class="text-gray-800 text-sm mb-3">Premiumrecept med episka belöningar</p>
+        <div class="text-xs text-gray-500">Belöningsgrad: 300%</div>
+       </div>
+       <div class="bg-white rounded-lg p-6 shadow-lg border-2 border-purple-600 hover:border-purple-500 transition-all duration-300">
+        <h3 class="text-lg font-bold text-dessert-600 mb-2">Mytisk</h3>
+        <p class="text-gray-800 text-sm mb-3">Eliträtter med mytiska ingredienser</p>
+        <div class="text-xs text-gray-500">Belöningsgrad: 500%</div>
+       </div>
+       <div class="bg-white rounded-lg p-6 shadow-lg border-2 border-orange-600 hover:border-orange-500 transition-all duration-300">
+        <h3 class="text-lg font-bold text-orange-600 mb-2">Gudomlig</h3>
+        <p class="text-gray-800 text-sm mb-3">Gudomliga recept med gudomliga belöningar</p>
+        <div class="text-xs text-gray-500">Belöningsgrad: 750%</div>
+       </div>
+      </div>
+      <div class="bg-gradient-to-r from-pink-100 to-purple-100 rounded-lg p-8 border-2 border-pink-400">
+       <h3 class="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-pink-400 to-purple-400 mb-4 text-center">✨ Prismatiska Recept</h3>
+       <p class="text-gray-800 text-center mb-6">Det ultimata matlagningsresultatet! Prismatiska recept kräver de sällsyntaste ingredienserna men erbjuder exklusiva belöningar.</p>
+       <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-white/80 rounded-lg p-4">
+         <h4 class="text-gray-800 font-semibold mb-2">Krav:</h4>
+         <ul class="text-sm text-gray-800 space-y-1">
+          <li>• 3-4 Benblommor (vanligtvis)</li>
+          <li>• Speciella event-föremål</li>
+          <li>• Perfekta ingredienskombinationer</li>
+         </ul>
+        </div>
+        <div class="bg-white/80 rounded-lg p-4">
+         <h4 class="text-gray-800 font-semibold mb-2">Exklusiva Belöningar:</h4>
+         <ul class="text-sm text-gray-800 space-y-1">
+          <li>• Mochi Mouse Husdjur</li>
+          <li>• Taco Fern Frön</li>
+          <li>• 3x Gourmet Ägg</li>
+         </ul>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+
+    <!-- Recipe Tier List Section -->
+    <section class="py-16 bg-gradient-to-br from-green-50 via-white to-green-50" id="recipe-tier-list">
+     <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-8 bg-gradient-to-r from-cyan-400 to-teal-500 bg-clip-text text-transparent">
+       Recept Ranglista
+      </h2>
+      <div class="space-y-6">
+       <div class="bg-gradient-to-r from-yellow-900/30 to-orange-900/30 rounded-lg p-6 border-2 border-yellow-500/50">
+        <h3 class="text-2xl font-bold text-rarity-rare mb-4">S-Tier - Meta Recept</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+         <div class="bg-white/80 rounded-lg p-4">
+          <h4 class="text-lg font-semibold text-gray-800 mb-2">🍕 Pizza</h4>
+          <p class="text-gray-900 text-sm">Bästa vinst-potentialen överlag. Prismatisk variant ger massiva belöningar. Essentiell för seriösa odlare.</p>
+         </div>
+        </div>
+       </div>
+       <div class="bg-gradient-to-r from-green-100 to-emerald-100 rounded-lg p-6 border-2 border-green-400">
+        <h3 class="text-2xl font-bold text-rarity-common mb-4">A-Tier - Utmärkta Val</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+         <div class="bg-white/80 rounded-lg p-4">
+          <h4 class="text-lg font-semibold text-gray-800 mb-2">🍣 Sushi</h4>
+          <p class="text-gray-900 text-sm">Exklusiva belöningar, kräver sällsynt Bambu. Gudomlig variant kan droppa Mochi Mouse husdjur.</p>
+         </div>
+         <div class="bg-white/80 rounded-lg p-4">
+          <h4 class="text-lg font-semibold text-gray-800 mb-2">🥗 Sallad</h4>
+          <p class="text-gray-900 text-sm">Lättaste Prismatiska receptet (4x Benblomma + 1x Tomat). Perfekt för nybörjare.</p>
+         </div>
+        </div>
+       </div>
+       <div class="bg-gradient-to-r from-blue-100 to-indigo-100 rounded-lg p-6 border-2 border-blue-400">
+        <h3 class="text-2xl font-bold text-blue-400 mb-4">B-Tier - Solida Alternativ</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+         <div class="bg-white/80 rounded-lg p-4">
+          <h4 class="text-lg font-semibold text-gray-800 mb-2">🧇 Våffla</h4>
+          <p class="text-gray-900 text-sm">Bra Sockeräpple-synergi, anständiga belöningar.</p>
+         </div>
+         <div class="bg-white/80 rounded-lg p-4">
+          <h4 class="text-lg font-semibold text-gray-800 mb-2">🍔 Hamburgare</h4>
+          <p class="text-gray-900 text-sm">Mytisk nivå-potential, 10 min tillagningstid.</p>
+         </div>
+         <div class="bg-white/80 rounded-lg p-4">
+          <h4 class="text-lg font-semibold text-gray-800 mb-2">🌭 Varmkorv</h4>
+          <p class="text-gray-900 text-sm">Flexibla recept, medelsvårighet.</p>
+         </div>
+        </div>
+       </div>
+       <div class="bg-gradient-to-r from-purple-900/30 to-pink-900/30 rounded-lg p-6 border-2 border-purple-500/50">
+        <h3 class="text-2xl font-bold text-rarity-epic mb-4">C-Tier - Situationella</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+         <div class="bg-white/80 rounded-lg p-4">
+          <h4 class="text-lg font-semibold text-gray-800 mb-2">🥪 Smörgås</h4>
+          <p class="text-gray-900 text-sm">Gudomlig nivå tillgänglig, genomsnittliga belöningar.</p>
+         </div>
+         <div class="bg-white/80 rounded-lg p-4">
+          <h4 class="text-lg font-semibold text-gray-800 mb-2">🎂 Tårta</h4>
+          <p class="text-gray-900 text-sm">Flera varianter, 8 min tillagningstid.</p>
+         </div>
+         <div class="bg-white/80 rounded-lg p-4">
+          <h4 class="text-lg font-semibold text-gray-800 mb-2">🍦 Glass</h4>
+          <p class="text-gray-900 text-sm">Snabbt 5-min recept, grundläggande belöningar.</p>
+         </div>
+        </div>
+       </div>
+       <div class="bg-gradient-to-r from-gray-100 to-gray-50 rounded-lg p-6 border-2 border-gray-400">
+        <h3 class="text-2xl font-bold text-gray-400 mb-4">D-Tier - Låg Prioritet</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+         <div class="bg-white/80 rounded-lg p-4">
+          <h4 class="text-lg font-semibold text-gray-800 mb-2">🍩 Munk</h4>
+          <p class="text-gray-900 text-sm">Lång 9-min tillagningstid, genomsnittliga belöningar.</p>
+         </div>
+         <div class="bg-white/80 rounded-lg p-4">
+          <h4 class="text-lg font-semibold text-gray-800 mb-2">🥧 Paj</h4>
+          <p class="text-gray-900 text-sm">Begränsade högklassiga alternativ.</p>
+         </div>
+         <div class="bg-white/80 rounded-lg p-4">
+          <h4 class="text-lg font-semibold text-gray-800 mb-2">🍲 Soppa</h4>
+          <p class="text-gray-900 text-sm">Standard misslyckad recept, minimala belöningar.</p>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+
+    <!-- Community Discoveries Section -->
+    <section class="py-16 bg-gradient-to-br from-white to-green-50" id="community-discoveries">
+     <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-8 bg-gradient-to-r from-indigo-400 to-purple-500 bg-clip-text text-transparent">
+       Community Upptäckter
+      </h2>
+      <div class="bg-white rounded-lg p-6 shadow-lg border border-gray-200 mb-8">
+       <h3 class="text-xl font-bold text-gray-800 mb-4 flex items-center gap-2">
+        <span class="text-2xl">🔬</span> Senaste Forskning från Reddit
+       </h3>
+       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="space-y-4">
+         <div class="bg-yellow-100/90 rounded-lg p-4 border border-yellow-300">
+          <h4 class="text-gray-800 font-semibold mb-2">Jättegröda Upptäckt</h4>
+          <p class="text-gray-700 text-sm">Att använda alla Jätte/Muterade ingredienser ökar Gourmet Ägg drop-chansen från 2% till 15%!</p>
+         </div>
+         <div class="bg-yellow-100/90 rounded-lg p-4 border border-yellow-300">
+          <h4 class="text-gray-800 font-semibold mb-2">Pizza Meta Bekräftat</h4>
+          <p class="text-gray-700 text-sm">Spelare rapporterar 500k+ Sheckles/timme med Prismatisk Pizza under dubbla belöningar.</p>
+         </div>
+         <div class="bg-yellow-100/90 rounded-lg p-4 border border-yellow-300">
+          <h4 class="text-gray-800 font-semibold mb-2">Dold Sushi Variant</h4>
+          <p class="text-gray-700 text-sm">2x Bambu + 1x Korn + 1x Pumpa skapar alternativ Sushi (obekräftat).</p>
+         </div>
+        </div>
+        <div class="space-y-4">
+         <div class="bg-yellow-100/90 rounded-lg p-4 border border-yellow-300">
+          <h4 class="text-gray-800 font-semibold mb-2">Recept Konflikter</h4>
+          <p class="text-gray-700 text-sm">Pizza och Hamburgare kan dela ingredienser - ordning spelar roll! Lägg till Tomat sist för Pizza.</p>
+         </div>
+         <div class="bg-yellow-100/90 rounded-lg p-4 border border-yellow-300">
+          <h4 class="text-gray-800 font-semibold mb-2">Mochi Mouse Hemlighet</h4>
+          <p class="text-gray-700 text-sm">Droppar endast från Gudomlig Sushi när Chris P. längtar efter det (0.5% chans).</p>
+         </div>
+         <div class="bg-yellow-100/90 rounded-lg p-4 border border-yellow-300">
+          <h4 class="text-gray-800 font-semibold mb-2">Korn är Kung</h4>
+          <p class="text-gray-700 text-sm">Community är överens: "Massor av korn!!" - används i 80% av recepten.</p>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="bg-blue-900/30 border border-blue-700/50 rounded-lg p-6">
+       <p class="text-blue-700 text-center">
+        <span class="text-xl mr-2">💬</span>
+        <strong>Gå med i Diskussionen:</strong> Dela dina upptäckter på r/growagarden - communityn hittar ständigt nya receptkombinationer!
+       </p>
+      </div>
+     </div>
+    </section>
+
+    <!-- Chris P. Section -->
+    <section class="py-12" id="chris-p">
+     <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-8 bg-gradient-to-r from-pink-400 to-orange-400 bg-clip-text text-transparent">
+       Chris P. Dagliga Beställningar
+      </h2>
+      <div class="bg-white rounded-lg p-8 shadow-lg border border-gray-200">
+       <div class="flex items-center gap-4 mb-8">
+        <div aria-label="Chris P. Bacon karaktär i Grow a Garden" class="text-6xl">
+         🐷
+        </div>
+        <div>
+         <h3 class="text-2xl font-bold text-gray-900 mb-2">
+          Dagens Begär
+         </h3>
+         <p class="text-gray-900">
+          Mata Chris P. med rätt rätt för att få bättre belöningar!
+         </p>
+        </div>
+       </div>
+       <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="p-4 rounded-lg border-2 transition-all duration-200 bg-green-100 border-green-400 shadow-lg shadow-green-400/20">
+         <div class="text-center space-y-3">
+          <div class="text-sm text-gray-400">
+           Nu - 12:00
+          </div>
+          <div class="text-2xl">
+           🍕 Pizza
+          </div>
+          <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent hover:bg-primary/80 bg-green-500 text-gray-900">
+           2x Belöningar
+          </div>
+         </div>
+        </div>
+        <div class="p-4 rounded-lg border-2 transition-all duration-200 bg-gray-50 border-gray-300 hover:border-gray-400">
+         <div class="text-center space-y-3">
+          <div class="text-sm text-gray-400">
+           12:00 - 18:00
+          </div>
+          <div class="text-2xl">
+           🍣 Sushi
+          </div>
+          <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent hover:bg-primary/80 bg-gray-700 text-white">
+           Mochi Mouse Husdjur
+          </div>
+         </div>
+        </div>
+        <div class="p-4 rounded-lg border-2 transition-all duration-200 bg-gray-50 border-gray-300 hover:border-gray-400">
+         <div class="text-center space-y-3">
+          <div class="text-sm text-gray-400">
+           18:00 - 24:00
+          </div>
+          <div class="text-2xl">
+           🎂 Tårta
+          </div>
+          <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent hover:bg-primary/80 bg-gray-700 text-white">
+           Gourmet Ägg
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+
+    <!-- Rewards Section -->
+    <section class="py-12 bg-gradient-to-br from-white to-green-50" id="rewards">
+     <div class="container mx-auto px-4">
+      <h2 class="text-4xl font-bold text-center mb-6 bg-gradient-to-r from-yellow-400 to-orange-400 bg-clip-text text-transparent">
+       Alla Matlagnings Event Belöningar i Grow a Garden
+      </h2>
+      <p class="text-xl text-gray-800 text-center mb-8 max-w-4xl mx-auto">
+       Det finns ingen mening med att svettas över kokgrytan om du inte får några gratis grejer, eller hur? Tack och lov har Gris-NPCn dig täckt med massor av belöningar. Här är en lista över alla Chris P:s matlagningsbelöningar du kan få i Grow a Garden:
+      </p>
+      <div class="space-y-8">
+       <!-- Common Rewards -->
+       <div class="bg-gradient-to-r from-gray-100 to-gray-50 rounded-lg p-6 border border-gray-300">
+        <h3 class="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-2">
+         <span class="w-4 h-4 bg-gray-400 rounded-full"></span>
+         Vanliga Belöningar
+        </h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+         <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+          <div class="text-2xl mb-2">💰</div>
+          <div class="text-sm font-medium text-gray-800">Sheckles</div>
+         </div>
+         <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+          <div class="text-2xl mb-2">🪣</div>
+          <div class="text-sm font-medium text-gray-800">5x Vattenkanna</div>
+         </div>
+         <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+          <div class="text-2xl mb-2">🧪</div>
+          <div class="text-sm font-medium text-gray-800">Mutations Spray Bränt</div>
+         </div>
+         <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+          <div class="text-2xl mb-2">🍴</div>
+          <div class="text-sm font-medium text-gray-800">Gaffel Staket</div>
+         </div>
+        </div>
+       </div>
+       
+       <!-- Uncommon Rewards -->
+       <div class="bg-gradient-to-r from-green-100 to-green-50 rounded-lg p-6 border border-green-400">
+        <h3 class="text-2xl font-bold text-primary-600 mb-4 flex items-center gap-2">
+         <span class="w-4 h-4 bg-green-500 rounded-full"></span>
+         Ovanliga Belöningar
+        </h3>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+         <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+          <div class="text-2xl mb-2">📦</div>
+          <div class="text-sm font-medium text-gray-800">Mat Låda</div>
+         </div>
+         <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+          <div class="text-2xl mb-2">♻️</div>
+          <div class="text-sm font-medium text-gray-800">Återvinnare</div>
+         </div>
+         <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+          <div class="text-2xl mb-2">🌽</div>
+          <div class="text-sm font-medium text-gray-800">3x Korn Frö</div>
+         </div>
+        </div>
+       </div>
+
+       <!-- Rare Rewards -->
+       <div class="bg-gradient-to-r from-blue-100 to-blue-50 rounded-lg p-6 border border-blue-400">
+        <h3 class="text-2xl font-bold text-blue-600 mb-4 flex items-center gap-2">
+         <span class="w-4 h-4 bg-blue-500 rounded-full"></span>
+         Sällsynta Belöningar
+        </h3>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+         <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+          <div class="text-2xl mb-2">💦</div>
+          <div class="text-sm font-medium text-gray-800">Avancerad Sprinkler</div>
+         </div>
+         <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+          <div class="text-2xl mb-2">🎁</div>
+          <div class="text-sm font-medium text-gray-800">Gourmet Frö Paket</div>
+         </div>
+         <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+          <div class="text-2xl mb-2">🥬</div>
+          <div class="text-sm font-medium text-gray-800">Kronärtskocka</div>
+         </div>
+        </div>
+       </div>
+
+       <!-- Legendary Rewards -->
+       <div class="bg-gradient-to-r from-yellow-100 to-yellow-50 rounded-lg p-6 border border-yellow-400">
+        <h3 class="text-2xl font-bold text-secondary-600 mb-4 flex items-center gap-2">
+         <span class="w-4 h-4 bg-yellow-500 rounded-full"></span>
+         Legendariska Belöningar
+        </h3>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+         <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+          <div class="text-2xl mb-2">🥚</div>
+          <div class="text-sm font-medium text-gray-800">Gourmet Ägg</div>
+         </div>
+         <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+          <div class="text-2xl mb-2">🧸</div>
+          <div class="text-sm font-medium text-gray-800">2x Liten Leksak</div>
+         </div>
+         <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+          <div class="text-2xl mb-2">🍯</div>
+          <div class="text-sm font-medium text-gray-800">2x Mutations Spray HonungsGlaserad</div>
+         </div>
+        </div>
+       </div>
+
+       <!-- Mythical Rewards -->
+       <div class="bg-gradient-to-r from-purple-100 to-purple-50 rounded-lg p-6 border border-purple-400">
+        <h3 class="text-2xl font-bold text-dessert-600 mb-4 flex items-center gap-2">
+         <span class="w-4 h-4 bg-purple-500 rounded-full"></span>
+         Mytiska Belöningar
+        </h3>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+         <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+          <div class="text-2xl mb-2">🥨</div>
+          <div class="text-sm font-medium text-gray-800">Kringla Vagn</div>
+         </div>
+         <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+          <div class="text-2xl mb-2">🧸</div>
+          <div class="text-sm font-medium text-gray-800">Medium Leksak</div>
+         </div>
+         <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+          <div class="text-2xl mb-2">🎁</div>
+          <div class="text-sm font-medium text-gray-800">2x Gourmet Frö Paket</div>
+         </div>
+        </div>
+       </div>
+
+       <!-- Divine Rewards -->
+       <div class="bg-gradient-to-r from-orange-100 to-orange-50 rounded-lg p-6 border border-orange-400">
+        <h3 class="text-2xl font-bold text-orange-600 mb-4 flex items-center gap-2">
+         <span class="w-4 h-4 bg-orange-500 rounded-full"></span>
+         Gudomliga Belöningar
+        </h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+         <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+          <div class="text-2xl mb-2">🍳</div>
+          <div class="text-sm font-medium text-gray-800">3x Mutations Spray Stekt</div>
+         </div>
+         <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+          <div class="text-2xl mb-2">🔮</div>
+          <div class="text-sm font-medium text-gray-800">Husdjur Skärva Stekt</div>
+         </div>
+         <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+          <div class="text-2xl mb-2">📦</div>
+          <div class="text-sm font-medium text-gray-800">2x Mat Låda</div>
+         </div>
+         <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+          <div class="text-2xl mb-2">🐭</div>
+          <div class="text-sm font-medium text-gray-800">Mochi Mouse</div>
+         </div>
+        </div>
+       </div>
+
+       <!-- Prismatic Rewards -->
+       <div class="bg-gradient-to-r from-pink-100 to-purple-100 rounded-lg p-6 border-2 border-pink-400">
+        <h3 class="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-pink-400 to-purple-400 mb-4 flex items-center gap-2">
+         <span class="w-4 h-4 bg-gradient-to-r from-pink-400 to-purple-400 rounded-full"></span>
+         Prismatiska Belöningar
+        </h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+         <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+          <div class="text-2xl mb-2">🌿</div>
+          <div class="text-sm font-medium text-gray-800">Taco Ormbunke</div>
+         </div>
+         <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+          <div class="text-2xl mb-2">🎁</div>
+          <div class="text-sm font-medium text-gray-800">4x Gourmet Frö Paket</div>
+         </div>
+         <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+          <div class="text-2xl mb-2">🥚</div>
+          <div class="text-sm font-medium text-gray-800">3x Gourmet Ägg</div>
+         </div>
+         <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+          <div class="text-2xl mb-2">🥞</div>
+          <div class="text-sm font-medium text-gray-800">Pannkake Stack</div>
+         </div>
+        </div>
+       </div>
+      </div>
+
+      <!-- Reward Tips -->
+      <div class="mt-12 bg-yellow-50 border border-yellow-200 rounded-lg p-6">
+       <h3 class="text-xl font-bold text-gray-800 mb-4">💡 Belöningstips</h3>
+       <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <ul class="space-y-2 text-gray-800">
+         <li class="flex items-start gap-2">
+          <span class="text-yellow-600 mt-1">•</span>
+          <span>Laga rätter med högre sällsynthet - Prismatiska och Gudomliga recept ger bäst chans för sällsynta belöningar</span>
+         </li>
+         <li class="flex items-start gap-2">
+          <span class="text-yellow-600 mt-1">•</span>
+          <span>Använd jätte/muterade grödor för 15% bättre belöningschans</span>
+         </li>
+         <li class="flex items-start gap-2">
+          <span class="text-yellow-600 mt-1">•</span>
+          <span>Bästa belöningar kommer från: Prismatiska recept som Pizza, Sallad och Tårta</span>
+         </li>
+        </ul>
+        <ul class="space-y-2 text-gray-800">
+         <li class="flex items-start gap-2">
+          <span class="text-yellow-600 mt-1">•</span>
+          <span>Vänta på Chris P:s begär för 2-3x bättre belöningar</span>
+         </li>
+         <li class="flex items-start gap-2">
+          <span class="text-yellow-600 mt-1">•</span>
+          <span>Konsekventa belöningar: Även Vanliga recept kan ge användbara föremål som Sheckles och verktyg</span>
+         </li>
+         <li class="flex items-start gap-2">
+          <span class="text-yellow-600 mt-1">•</span>
+          <span>Under dubbla belöningsevent kan du få upp till 1M+ Sheckles/timme!</span>
+         </li>
+        </ul>
+       </div>
+      </div>
+     </div>
+    </section>
+
+    <!-- YouTube Video Gallery Section -->
+    <section class="py-16 bg-gradient-to-br from-gray-900 to-gray-800">
+     <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12 text-white">
+       🎥 GAG-recept Videogalleri
+      </h2>
+      <p class="text-center text-gray-300 mb-8 max-w-2xl mx-auto">
+       Titta på detaljerade visuella guider för alla GAG-recept. Perfekt för visuella lärare som vill se exakt hur varje steg görs!
+      </p>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+       <div class="aspect-video bg-white rounded-lg overflow-hidden shadow-lg border border-gray-200">
+        <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="w-full h-full" frameborder="0" height="100%" src="https://www.youtube.com/embed/CDpIYH1Pf9s" title="GAG-receptguide" width="100%">
+        </iframe>
+       </div>
+       <div class="aspect-video bg-white rounded-lg overflow-hidden shadow-lg border border-gray-200">
+        <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="w-full h-full" frameborder="0" height="100%" src="https://www.youtube.com/embed/6bu-3sx-hcw" title="Matlagingstips" width="100%">
+        </iframe>
+       </div>
+       <div class="aspect-video bg-white rounded-lg overflow-hidden shadow-lg border border-gray-200">
+        <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscr20="" class="w-full h-full" frameborder="0" height="100%" src="https://www.youtube.com/embed/HDs7T_vVOCk" title="Avancerade recept" width="100%">
+        </iframe>
+       </div>
+       <div class="aspect-video bg-white rounded-lg overflow-hidden shadow-lg border border-gray-200">
+        <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="w-full h-full" frameborder="0" height="100%" src="https://www.youtube.com/embed/o56G6UiZjSA" title="Hur man gör Glass i Grow a Garden" width="100%">
+        </iframe>
+       </div>
+       <div class="aspect-video bg-white rounded-lg overflow-hidden shadow-lg border border-gray-200">
+        <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="w-full h-full" frameborder="0" height="100%" src="https://www.youtube.com/embed/0Pez3Iv9Ep8" title="Hur man gör Tårta i Grow a Garden" width="100%">
+        </iframe>
+       </div>
+       <div class="aspect-video bg-white rounded-lg overflow-hidden shadow-lg border border-gray-200">
+        <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="w-full h-full" frameborder="0" height="100%" src="https://www.youtube.com/embed/8yPLZ7GYoDQ" title="Hur man gör Sallad i Grow a Garden" width="100%">
+        </iframe>
+       </div>
+       <div class="aspect-video bg-white rounded-lg overflow-hidden shadow-lg border border-gray-200">
+        <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="w-full h-full" frameborder="0" height="100%" src="https://www.youtube.com/embed/Haw016IBxyo" title="Hur man gör Varmkorv i Grow a Garden" width="100%">
+        </iframe>
+       </div>
+       <div class="aspect-video bg-white rounded-lg overflow-hidden shadow-lg border border-gray-200">
+        <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="w-full h-full" frameborder="0" height="100%" src="https://www.youtube.com/embed/gP4sTp2lE5k" title="Hur man gör Paj i Grow a Garden" width="100%">
+        </iframe>
+       </div>
+       <div class="aspect-video bg-white rounded-lg overflow-hidden shadow-lg border border-gray-200">
+        <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="w-full h-full" frameborder="0" height="100%" src="https://www.youtube.com/embed/sLc8KL2rs-U" title="Hur man gör Smörgås i Grow a Garden" width="100%">
+        </iframe>
+       </div>
+       <div class="aspect-video bg-white rounded-lg overflow-hidden shadow-lg border border-gray-200">
+        <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="w-full h-full" frameborder="0" height="100%" src="https://www.youtube.com/embed/sgUfMV4iQco" title="Hur man gör Våffla i Grow a Garden" width="100%">
+        </iframe>
+       </div>
+       <div class="aspect-video bg-white rounded-lg overflow-hidden shadow-lg border border-gray-200">
+        <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="w-full h-full" frameborder="0" height="100%" src="https://www.youtube.com/embed/mLpzNe4qNnk" title="Hur man gör Munk i Grow a Garden" width="100%">
+        </iframe>
        </div>
       </div>
      </div>
