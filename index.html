@@ -417,14 +417,57 @@
    !function(){try{var d=document.documentElement,c=d.classList;c.remove('light','dark');var e=localStorage.getItem('theme');if('system'===e||(!e&&true)){var t='(prefers-color-scheme: dark)',m=window.matchMedia(t);if(m.media!==t||m.matches){d.style.colorScheme = 'dark';c.add('dark')}else{d.style.colorScheme = 'light';c.add('light')}}else if(e){c.add(e|| '')}if(e==='light'||e==='dark')d.style.colorScheme=e}catch(e){}}()
   </script>
   <div class="relative overflow-x-hidden" style="min-height: auto;">
-   <header class="sticky flex flex-wrap md:justify-start md:flex-nowrap z-[52] w-full py-7" style="display: none;">
+   <header class="sticky flex flex-wrap md:justify-start md:flex-nowrap z-[52] w-full py-4" style="background: var(--bg-surface); border-bottom: 1px solid var(--border-default); box-shadow: var(--shadow-sm);">
     <nav aria-label="Global" class="relative max-w-7xl w-full flex flex-wrap justify-between basis-full items-center px-4 md:px-8 mx-auto">
-     <div class="">
-
+     <div class="flex items-center space-x-4">
+      <h2 class="text-lg font-semibold" style="color: var(--primary-600);">🎮 GAG Recipe</h2>
      </div>
-
-
-
+     
+     <!-- Language Switcher -->
+     <div class="relative group">
+      <button class="flex items-center space-x-2 px-3 py-2 rounded-lg transition-colors duration-200" style="background: var(--primary-50); color: var(--primary-700); border: 1px solid var(--primary-200);" onmouseover="this.style.background='var(--primary-100)'" onmouseout="this.style.background='var(--primary-50)'" aria-haspopup="menu">
+       <span class="text-lg">🇺🇸</span>
+       <span class="font-medium">EN</span>
+       <svg class="w-4 h-4 ml-1 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+       </svg>
+      </button>
+      
+      <div class="absolute right-0 mt-2 w-56 rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50" style="background: var(--bg-surface); border: 1px solid var(--border-default);">
+       <div class="py-2">
+        <a href="index.html" class="flex items-center px-4 py-2 text-sm font-medium transition-colors duration-200" style="color: var(--primary-600); background: var(--primary-50);">
+         <span class="mr-3 text-lg">🇺🇸</span>English
+        </a>
+        <a href="es.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇪🇸</span>Español
+        </a>
+        <a href="fr.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇫🇷</span>Français
+        </a>
+        <a href="de.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇩🇪</span>Deutsch
+        </a>
+        <a href="it.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇮🇹</span>Italiano
+        </a>
+        <a href="nl.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇳🇱</span>Nederlands
+        </a>
+        <a href="sv.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇸🇪</span>Svenska
+        </a>
+        <a href="ko.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇰🇷</span>한국어
+        </a>
+        <a href="ja.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇯🇵</span>日本語
+        </a>
+        <a href="ar.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇸🇦</span>العربية
+        </a>
+       </div>
+      </div>
+     </div>
     </nav>
    </header>
    <!-- Sidebar Navigation -->
