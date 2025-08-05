@@ -187,10 +187,10 @@
          All Recipes
         </button>
         <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 border h-10 px-4 py-2 transition-all duration-200 bg-gray-800 border-gray-700 text-gray-300 hover:bg-gray-700 hover:text-white">
-         Easy (&lt; 5 min)
+         Easy (≤ 5 min)
         </button>
         <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 border h-10 px-4 py-2 transition-all duration-200 bg-gray-800 border-gray-700 text-gray-300 hover:bg-gray-700 hover:text-white">
-         Medium (5-7 min)
+         Medium (6-7 min)
         </button>
         <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 border h-10 px-4 py-2 transition-all duration-200 bg-gray-800 border-gray-700 text-gray-300 hover:bg-gray-700 hover:text-white">
          Hard (&gt; 7 min)
@@ -5988,24 +5988,31 @@
       
       // Recipe filtering functionality
       const recipesSection = document.getElementById('recipes');
-      if (!recipesSection) return;
+      if (!recipesSection) {
+        console.error('Recipes section not found');
+        return;
+      }
       
       // Find filter buttons - the 4 buttons under "Quick Filter"
       const filterButtonsContainer = recipesSection.querySelector('.flex.flex-wrap.justify-center.gap-4');
       const filterButtons = filterButtonsContainer ? filterButtonsContainer.querySelectorAll('button') : [];
+      
+      console.log('Filter buttons found:', filterButtons.length);
+      filterButtons.forEach((btn, i) => console.log(`Button ${i}:`, btn.textContent.trim()));
       
       // Find recipe cards
       const recipeGrid = recipesSection.querySelector('.grid');
       const recipeCards = recipeGrid ? Array.from(recipeGrid.children) : [];
       
       // Add data attributes to recipe cards based on cooking time
-      recipeCards.forEach(card => {
+      console.log('Total recipe cards found:', recipeCards.length);
+      recipeCards.forEach((card, index) => {
         // Find time element - look for span containing "min"
         const timeSpans = card.querySelectorAll('span');
         let timeElement = null;
         
         for (let span of timeSpans) {
-          if (span.textContent.includes('min')) {
+          if (span.textContent.includes(' min')) {
             timeElement = span;
             break;
           }
@@ -6015,13 +6022,21 @@
           const timeText = timeElement.textContent.trim();
           const minutes = parseInt(timeText.match(/\d+/)?.[0] || '0');
           
-          if (minutes < 5) {
+          if (minutes <= 5) {
             card.setAttribute('data-difficulty', 'easy');
           } else if (minutes <= 7) {
-            card.setAttribute('data-difficulty', 'medium');
+            card.setAttribute('data-difficulty', 'medium');  
           } else {
             card.setAttribute('data-difficulty', 'hard');
           }
+          
+          const recipeName = card.querySelector('h3')?.textContent?.trim() || 'Unknown';
+          console.log(`Card ${index}: "${recipeName}" - ${minutes} min - difficulty: ${card.getAttribute('data-difficulty')}`);
+        } else {
+          const recipeName = card.querySelector('h3')?.textContent?.trim() || 'Unknown';
+          console.warn(`Card ${index}: "${recipeName}" - No time element found`);
+          // 打印所有span看看内容
+          console.log('  Spans in this card:', Array.from(timeSpans).map(s => s.textContent.trim()));
         }
       });
       
@@ -6035,9 +6050,10 @@
       }
       
       // Filter button click handler
-      filterButtons.forEach(button => {
+      filterButtons.forEach((button, btnIndex) => {
         button.addEventListener('click', function(e) {
           e.preventDefault();
+          console.log(`Button ${btnIndex} clicked:`, this.textContent.trim());
           
           // Remove active state from all buttons
           filterButtons.forEach(btn => {
@@ -6061,9 +6077,12 @@
             filterType = 'hard';
           }
           
+          console.log('Filter type:', filterType);
+          
           // Show/hide recipe cards
           let visibleCount = 0;
-          recipeCards.forEach(card => {
+          let hiddenCount = 0;
+          recipeCards.forEach((card, cardIndex) => {
             const difficulty = card.getAttribute('data-difficulty');
             
             if (filterType === 'all' || difficulty === filterType) {
@@ -6073,8 +6092,11 @@
             } else {
               card.style.display = 'none';
               card.classList.remove('animate-fadeIn');
+              hiddenCount++;
             }
           });
+          
+          console.log(`Showing ${visibleCount} cards, hiding ${hiddenCount} cards`);
           
           // Update result counter
           if (resultCounter) {
