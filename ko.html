@@ -327,7 +327,7 @@
   <meta property="og:image:height" content="630"/>
   <meta name="twitter:image" content="https://gagrecipe.org/logo/twitter-image.png"/>
   <meta name="author" content="GAG 레시피 팀"/>
-  <meta name="keywords" content="GAG 레시피, Grow a Garden 레시피, GAG 요리 가이드, 프리즈매틱 레시피, 레전더리 레시피, Chris P bacon, GAG 레시피 조합, 가든 요리 게임"/>
+  <meta name="keywords" content="GAG 레시피, Grow a Garden 레시피, GAG 요리 가이드, 프리즈매틱 레시피, 레전더리 레시피, 크리스 P 베이컨, GAG 레시피 조합, 가든 요리 게임"/>
   <meta property="og:site_name" content="GAG 레시피 - 완벽 가이드"/>
   <meta property="og:locale" content="ko_KR"/>
   
@@ -408,14 +408,58 @@
    !function(){try{var d=document.documentElement,c=d.classList;c.remove('light','dark');var e=localStorage.getItem('theme');if('system'===e||(!e&&true)){var t='(prefers-color-scheme: dark)',m=window.matchMedia(t);if(m.media!==t||m.matches){d.style.colorScheme = 'dark';c.add('dark')}else{d.style.colorScheme = 'light';c.add('light')}}else if(e){c.add(e|| '')}if(e==='light'||e==='dark')d.style.colorScheme=e}catch(e){}}()
   </script>
   <div class="relative overflow-x-hidden" style="min-height: auto;">
-   <header class="sticky flex flex-wrap md:justify-start md:flex-nowrap z-[52] w-full py-7" style="display: none;">
+   <header class="sticky flex flex-wrap md:justify-start md:flex-nowrap z-[52] w-full py-4" style="background: var(--bg-surface); border-bottom: 1px solid var(--border-default); box-shadow: var(--shadow-sm);">
     <nav aria-label="Global" class="relative max-w-7xl w-full flex flex-wrap justify-between basis-full items-center px-4 md:px-8 mx-auto">
-     <div class="">
-
+     <div class="flex items-center space-x-4">
+      <h2 class="text-lg font-semibold" style="color: var(--primary-600);">🎮 GAG Recipe</h2>
      </div>
+     
+     <!-- Language Switcher -->
+     <div class="relative group">
+      <button class="flex items-center space-x-2 px-3 py-2 rounded-lg transition-colors duration-200" style="background: var(--primary-50); color: var(--primary-700); border: 1px solid var(--primary-200);" onmouseover="this.style.background='var(--primary-100)'" onmouseout="this.style.background='var(--primary-50)'">
+       <span class="text-lg">🇰🇷</span>
+       <span class="font-medium">KO</span>
+       <svg class="w-4 h-4 ml-1 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+       </svg>
+      </button>
+      
+      <div class="absolute right-0 mt-2 w-56 rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50" style="background: var(--bg-surface); border: 1px solid var(--border-default);">
+       <div class="py-2">
+        <a href="en.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇺🇸</span>English
+        </a>
+        <a href="es.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇪🇸</span>Español
+        </a>
+        <a href="fr.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇫🇷</span>Français
+        </a>
+        <a href="de.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇩🇪</span>Deutsch
+        </a>
 
-
-
+        <a href="it.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇮🇹</span>Italiano
+        </a>
+        <a href="nl.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇳🇱</span>Nederlands
+        </a>
+        <a href="sv.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇸🇪</span>Svenska
+        </a>
+        <a href="ko.html" class="flex items-center px-4 py-2 text-sm font-medium transition-colors duration-200" style="color: var(--primary-600); background: var(--primary-50);">
+         <span class="mr-3 text-lg">🇰🇷</span>한국어
+        </a>
+        <a href="ja.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇯🇵</span>日本語
+        </a>
+        <a href="ar.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇸🇦</span>العربية
+        </a>
+       </div>
+      </div>
+     </div>
     </nav>
    </header>
    <!-- Sidebar Navigation -->
@@ -790,7 +834,7 @@
     <section class="py-12 bg-gradient-to-br from-white to-green-50">
      <div class="container mx-auto px-4">
       <h2 class="text-3xl md:text-4xl font-bold text-center mb-8 bg-gradient-to-r from-green-600 to-blue-600 bg-clip-text text-transparent">
-       🌟 What Players Say About GAG Recipes
+       🌟 플레이어들이 말하는 GAG 레시피
       </h2>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
        <div class="bg-white rounded-lg p-6 shadow-lg hover:shadow-xl border border-green-200 hover:border-green-400 transition-all duration-300">
@@ -813,14 +857,14 @@
      <div class="space-y-8">
       <section class="py-8" id="레시피">
        <h2 class="text-3xl font-bold text-center mb-8 text-gray-800">
-        Complete List of All GAG Recipes - Master Every GAG Recipe!
+        모든 GAG 레시피 완벽 목록 - 모든 GAG 레시피를 마스터하세요!
        </h2>
        <div class="mb-6 flex flex-col sm:flex-row items-center justify-center gap-4">
         <label class="text-gray-900 font-medium text-sm">
          Quick Filter:
         </label>
         <button aria-autocomplete="none" aria-controls="radix-:Rkhkvfafcq:" aria-expanded="false" class="flex h-10 items-center justify-between rounded-md border px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 [&amp;&gt;span]:line-clamp-1 w-full sm:w-[280px] bg-white border-green-200 text-gray-900 shadow-md hover:shadow-lg" data-state="closed" dir="ltr" role="combobox" type="button">
-         <span style="pointer-events:none">All Recipes</span>
+         <span style="pointer-events:none">모든 레시피</span>
          <svg aria-hidden="true" class="lucide lucide-chevron-down h-4 w-4 opacity-50" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
           <path d="m6 9 6 6 6-6">
           </path>
@@ -858,7 +902,7 @@
        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         <div class="rounded-lg p-6 transition-all duration-200 relative overflow-hidden" style="background: var(--bg-surface); box-shadow: var(--shadow-md); border: 1px solid var(--recipe-meat-border);">
          <div class="absolute top-3 right-3 flex gap-2">
-          <span class="text-xs px-2 py-1 rounded-full font-medium" style="background: var(--error); color: white;">Hard</span>
+          <span class="text-xs px-2 py-1 rounded-full font-medium" style="background: var(--error); color: white;">어려움</span>
           <span class="text-xs px-2 py-1 rounded-full font-medium" style="background: var(--recipe-dessert); color: white;">인기</span>
          </div>
          <div class="flex items-center justify-between mb-4">
@@ -2471,7 +2515,7 @@
       </div>
      </section>
      
-     <!-- Detailed Recipe Guides Section -->
+     <!-- Detailed 레시피 가이드s Section -->
      <section class="py-16 bg-gradient-to-br from-green-50 via-white to-green-50">
       <div class="container mx-auto px-4">
        <div class="text-center mb-12">
@@ -2503,7 +2547,7 @@
              <!-- -->
              버거
              <!-- -->
-             GAG Recipe in Grow a Garden
+             Grow a Garden의 GAG 레시피
             </h3>
            </div>
            <div class="flex items-center gap-3">
@@ -2558,7 +2602,7 @@
          <div class="p-6 pt-0 space-y-6">
           <div>
            <h4 class="text-xl font-semibold text-gray-800 mb-4 flex items-center gap-2">
-            📋 Step-by-Step Instructions
+            📋 단계별 지침
            </h4>
            <ol class="space-y-3">
             <li class="flex items-start gap-3 text-gray-800">
@@ -2566,7 +2610,7 @@
               1
              </span>
              <span class="leading-relaxed">
-              Gather the required crops from your garden: pepper, corn, and tomato
+              정원에서 필요한 작물을 수집하세요: 고추, 옥수수, 토마토
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -2590,7 +2634,7 @@
               4
              </span>
              <span class="leading-relaxed">
-              Press E to add each ingredient to the pot one by one
+              E를 눌러 각 재료를 하나씩 냄비에 추가하세요
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -2598,7 +2642,7 @@
               5
              </span>
              <span class="leading-relaxed">
-              Click the green COOK button to start cooking
+              요리를 시작하려면 초록색 COOK 버튼을 클릭하세요
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -2606,7 +2650,7 @@
               6
              </span>
              <span class="leading-relaxed">
-              Wait for 10분utes for the cooking process to complete
+              10분 동안 기다리세요 요리 과정이 완료될 때까지
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -2614,7 +2658,7 @@
               7
              </span>
              <span class="leading-relaxed">
-              Press E again to collect your finished burger
+              E를 다시 눌러 완성된 burger
              </span>
             </li>
            </ol>
@@ -2675,10 +2719,10 @@
                <!-- -->
                버거
                <!-- -->
-               GAG Recipe in Grow a Garden
+               Grow a Garden의 GAG 레시피
               </h5>
               <p class="text-gray-900 text-sm">
-               Step-by-step video guide
+               단계별 비디오 가이드
               </p>
              </div>
             </div>
@@ -2744,7 +2788,7 @@
              <!-- -->
              아이스크림
              <!-- -->
-             GAG Recipe in Grow a Garden
+             Grow a Garden의 GAG 레시피
             </h3>
            </div>
            <div class="flex items-center gap-3">
@@ -2796,7 +2840,7 @@
          <div class="p-6 pt-0 space-y-6">
           <div>
            <h4 class="text-xl font-semibold text-gray-800 mb-4 flex items-center gap-2">
-            📋 Step-by-Step Instructions
+            📋 단계별 지침
            </h4>
            <ol class="space-y-3">
             <li class="flex items-start gap-3 text-gray-800">
@@ -2804,7 +2848,7 @@
               1
              </span>
              <span class="leading-relaxed">
-              Gather corn and any sweet plant from your garden (basic recipe: 옥수수 1개 + 수박 1개)
+              정원에서 옥수수와 달콤한 식물을 수집하세요 (basic recipe: 옥수수 1개 + 수박 1개)
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -2820,7 +2864,7 @@
               3
              </span>
              <span class="leading-relaxed">
-              Add corn to the cooking pot by holding it and pressing E
+              옥수수를 들고 E를 눌러 요리 냄비에 추가하세요
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -2828,7 +2872,7 @@
               4
              </span>
              <span class="leading-relaxed">
-              Add your chosen sweet plant (watermelon, sugar apple, etc.) using the same method
+              선택한 달콤한 식물을 추가하세요 (watermelon, sugar apple, etc.) 같은 방법으로
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -2844,7 +2888,7 @@
               6
              </span>
              <span class="leading-relaxed">
-              Press the green COOK button to start the quick 5-minute cooking process
+              초록색 COOK 버튼을 눌러 to 빠른 5분 요리 과정을 시작하세요
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -2852,7 +2896,7 @@
               7
              </span>
              <span class="leading-relaxed">
-              Collect your ice cream once ready - you might get mythical ice cream!
+              준비되면 아이스크림을 수집하세요 - 신화적인 아이스크림을 얻을 수도 있습니다!
              </span>
             </li>
            </ol>
@@ -2921,10 +2965,10 @@
                <!-- -->
                아이스크림
                <!-- -->
-               GAG Recipe in Grow a Garden
+               Grow a Garden의 GAG 레시피
               </h5>
               <p class="text-gray-900 text-sm">
-               Step-by-step video guide
+               단계별 비디오 가이드
               </p>
              </div>
             </div>
@@ -3014,7 +3058,7 @@
              <!-- -->
              스시
              <!-- -->
-             GAG Recipe in Grow a Garden
+             Grow a Garden의 GAG 레시피
             </h3>
            </div>
            <div class="flex items-center gap-3">
@@ -3066,7 +3110,7 @@
          <div class="p-6 pt-0 space-y-6">
           <div>
            <h4 class="text-xl font-semibold text-gray-800 mb-4 flex items-center gap-2">
-            📋 Step-by-Step Instructions
+            📋 단계별 지침
            </h4>
            <ol class="space-y-3">
             <li class="flex items-start gap-3 text-gray-800">
@@ -3074,7 +3118,7 @@
               1
              </span>
              <span class="leading-relaxed">
-              Start by heading to the Cooking Pot in the lobby, a new addition to the game's central area
+              게임 중앙 지역에 새로 추가된 로비의 요리 냄비로 이동하여 시작하세요
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -3082,7 +3126,7 @@
               2
              </span>
              <span class="leading-relaxed">
-              Gather 4 Bamboo crops and 1 Corn crop from your garden - aim for higher-tier harvests for better rewards
+              Gather 4 Bamboo crops and 1 Corn crop from your garden - 더 나은 보상을 위해 고급 수확물을 목표로 하세요
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -3098,7 +3142,7 @@
               4
              </span>
              <span class="leading-relaxed">
-              Press the E key to add each bamboo piece to the pot one by one
+              E 키를 눌러 대나무 조각을 하나씩 냄비에 추가하세요
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -3106,7 +3150,7 @@
               5
              </span>
              <span class="leading-relaxed">
-              Add the corn to the pot using the same method
+              같은 방법으로 옥수수를 냄비에 추가하세요
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -3114,7 +3158,7 @@
               6
              </span>
              <span class="leading-relaxed">
-              Click the green 'Cook' button to start the cooking process
+              요리 과정을 시작하려면 초록색 'Cook' 버튼을 클릭하세요
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -3122,7 +3166,7 @@
               7
              </span>
              <span class="leading-relaxed">
-              The pot turns turquoise and a timer of approximately 7분utes and 21 seconds begins (timing varies with crop size)
+              The pot turns turquoise and a timer of approximately 7분 and 21 초가 시작됩니다 (시간은 작물 크기에 따라 다름)
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -3138,7 +3182,7 @@
               9
              </span>
              <span class="leading-relaxed">
-              Submit it to Chris P, whose cravings change hourly, to earn rewards like Gourmet Seed Packs or Eggs
+              매시간 바뀌는 Chris P의 욕구에 맞춰 제출하면 고급 씨앗 팩이나 알 같은 보상을 얻을 수 있습니다
              </span>
             </li>
            </ol>
@@ -3207,10 +3251,10 @@
                <!-- -->
                스시
                <!-- -->
-               GAG Recipe in Grow a Garden
+               Grow a Garden의 GAG 레시피
               </h5>
               <p class="text-gray-900 text-sm">
-               Step-by-step video guide
+               단계별 비디오 가이드
               </p>
              </div>
             </div>
@@ -3278,7 +3322,7 @@
               •
              </span>
              <span>
-              Outcomes depend on the dish's rarity and Chris P's mood
+              결과는 요리의 희귀도와 크리스 P의 기분
              </span>
             </li>
             <li class="flex items-start gap-2 text-gray-900">
@@ -3316,7 +3360,7 @@
              <!-- -->
              케이크
              <!-- -->
-             GAG Recipe in Grow a Garden
+             Grow a Garden의 GAG 레시피
             </h3>
            </div>
            <div class="flex items-center gap-3">
@@ -3368,7 +3412,7 @@
          <div class="p-6 pt-0 space-y-6">
           <div>
            <h4 class="text-xl font-semibold text-gray-800 mb-4 flex items-center gap-2">
-            📋 Step-by-Step Instructions
+            📋 단계별 지침
            </h4>
            <ol class="space-y-3">
             <li class="flex items-start gap-3 text-gray-800">
@@ -3400,7 +3444,7 @@
               4
              </span>
              <span class="leading-relaxed">
-              Add the first kiwi to the cooking pot by holding it and pressing E
+              첫 번째 키위를 들고 E를 눌러 요리 냄비에 추가하세요
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -3408,7 +3452,7 @@
               5
              </span>
              <span class="leading-relaxed">
-              Continue adding the remaining two kiwis using the same method
+              Continue adding the remaining two kiwis 같은 방법으로
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -3416,7 +3460,7 @@
               6
              </span>
              <span class="leading-relaxed">
-              Add the first banana to the pot by holding it and pressing E
+              첫 번째 바나나를 들고 E를 눌러 냄비에 추가하세요
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -3424,7 +3468,7 @@
               7
              </span>
              <span class="leading-relaxed">
-              Add the second banana to complete the legendary cake recipe
+              두 번째 바나나를 추가하여 레전더리 케이크 레시피를 완성하세요
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -3432,7 +3476,7 @@
               8
              </span>
              <span class="leading-relaxed">
-              Click the green COOK button to start the 8-minute cooking process
+              초록색 COOK 버튼을 클릭하여 8분 요리 과정을 시작하세요
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -3440,7 +3484,7 @@
               9
              </span>
              <span class="leading-relaxed">
-              Wait for the cooking to complete - this gives you the best results
+              요리가 완료될 때까지 기다리세요 - 최상의 결과를 얻을 수 있습니다
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -3525,10 +3569,10 @@
                <!-- -->
                케이크
                <!-- -->
-               GAG Recipe in Grow a Garden
+               Grow a Garden의 GAG 레시피
               </h5>
               <p class="text-gray-900 text-sm">
-               Step-by-step video guide
+               단계별 비디오 가이드
               </p>
              </div>
             </div>
@@ -3626,7 +3670,7 @@
              <!-- -->
              피자
              <!-- -->
-             GAG Recipe in Grow a Garden
+             Grow a Garden의 GAG 레시피
             </h3>
            </div>
            <div class="flex items-center gap-3">
@@ -3684,7 +3728,7 @@
          <div class="p-6 pt-0 space-y-6">
           <div>
            <h4 class="text-xl font-semibold text-gray-800 mb-4 flex items-center gap-2">
-            📋 Step-by-Step Instructions
+            📋 단계별 지침
            </h4>
            <ol class="space-y-3">
             <li class="flex items-start gap-3 text-gray-800">
@@ -3692,7 +3736,7 @@
               1
              </span>
              <span class="leading-relaxed">
-              Collect the core ingredients: tomato, corn, and pepper from your garden
+              정원에서 핵심 재료를 수집하세요: 토마토, 옥수수, 고추
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -3716,7 +3760,7 @@
               4
              </span>
              <span class="leading-relaxed">
-              Add tomato to the cooking pot by holding it and pressing E
+              토마토를 들고 E를 눌러 요리 냄비에 추가하세요
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -3724,7 +3768,7 @@
               5
              </span>
              <span class="leading-relaxed">
-              Add corn to the pot using the same method
+              Add corn to the pot 같은 방법으로
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -3732,7 +3776,7 @@
               6
              </span>
              <span class="leading-relaxed">
-              Add pepper as the third ingredient
+              세 번째 재료로 고추를 추가하세요
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -3740,7 +3784,7 @@
               7
              </span>
              <span class="leading-relaxed">
-              Add your filler item (Lucky Bamboo, Giant Pinecone, etc.) to complete the recipe
+              채우기 아이템을 추가하세요 (Lucky Bamboo, Giant Pinecone, etc.) 레시피를 완성하기 위해
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -3748,7 +3792,7 @@
               8
              </span>
              <span class="leading-relaxed">
-              Press the green COOK button to initiate cooking
+              초록색 COOK 버튼을 눌러 to initiate cooking
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -3756,7 +3800,7 @@
               9
              </span>
              <span class="leading-relaxed">
-              Allow 7분utes for the pizza to cook completely
+              Allow 7분 for the pizza to cook completely
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -3764,7 +3808,7 @@
               10
              </span>
              <span class="leading-relaxed">
-              Press E to collect your freshly made pizza
+              E를 눌러 갓 만든 피자를 수집하세요
              </span>
             </li>
            </ol>
@@ -3833,10 +3877,10 @@
                <!-- -->
                피자
                <!-- -->
-               GAG Recipe in Grow a Garden
+               Grow a Garden의 GAG 레시피
               </h5>
               <p class="text-gray-900 text-sm">
-               Step-by-step video guide
+               단계별 비디오 가이드
               </p>
              </div>
             </div>
@@ -3926,7 +3970,7 @@
              <!-- -->
              샐러드
              <!-- -->
-             GAG Recipe in Grow a Garden
+             Grow a Garden의 GAG 레시피
             </h3>
            </div>
            <div class="flex items-center gap-3">
@@ -3975,7 +4019,7 @@
          <div class="p-6 pt-0 space-y-6">
           <div>
            <h4 class="text-xl font-semibold text-gray-800 mb-4 flex items-center gap-2">
-            📋 Step-by-Step Instructions
+            📋 단계별 지침
            </h4>
            <ol class="space-y-3">
             <li class="flex items-start gap-3 text-gray-800">
@@ -3999,7 +4043,7 @@
               3
              </span>
              <span class="leading-relaxed">
-              Place the first tomato in the cooking pot by holding it and pressing E
+              첫 번째 토마토를 들고 E를 눌러 요리 냄비에 넣으세요
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -4007,7 +4051,7 @@
               4
              </span>
              <span class="leading-relaxed">
-              Add the second tomato to complete the basic recipe
+              두 번째 토마토를 추가하여 기본 레시피를 완성하세요
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -4015,7 +4059,7 @@
               5
              </span>
              <span class="leading-relaxed">
-              Click the green COOK button to start cooking
+              요리를 시작하려면 초록색 COOK 버튼을 클릭하세요
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -4023,7 +4067,7 @@
               6
              </span>
              <span class="leading-relaxed">
-              Wait 5분utes for the fastest cooking recipe
+              가장 빠른 요리 레시피를 위해 5분 기다리세요
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -4031,7 +4075,7 @@
               7
              </span>
              <span class="leading-relaxed">
-              Collect your finished salad from the pot
+              냄비에서 완성된 샐러드를 수집하세요
              </span>
             </li>
            </ol>
@@ -4140,7 +4184,7 @@
              <!-- -->
              핫도그
              <!-- -->
-             GAG Recipe in Grow a Garden
+             Grow a Garden의 GAG 레시피
             </h3>
            </div>
            <div class="flex items-center gap-3">
@@ -4192,7 +4236,7 @@
          <div class="p-6 pt-0 space-y-6">
           <div>
            <h4 class="text-xl font-semibold text-gray-800 mb-4 flex items-center gap-2">
-            📋 Step-by-Step Instructions
+            📋 단계별 지침
            </h4>
            <ol class="space-y-3">
             <li class="flex items-start gap-3 text-gray-800">
@@ -4200,7 +4244,7 @@
               1
              </span>
              <span class="leading-relaxed">
-              Collect the required ingredients (basic: 바나나 1개 + 고추 1개)
+              필요한 재료를 수집하세요 (basic: 바나나 1개 + 고추 1개)
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -4216,7 +4260,7 @@
               3
              </span>
              <span class="leading-relaxed">
-              Add banana to the cooking pot by holding it and pressing E
+              바나나를 들고 E를 눌러 요리 냄비에 추가하세요
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -4224,7 +4268,7 @@
               4
              </span>
              <span class="leading-relaxed">
-              Add pepper using the same method
+              Add pepper 같은 방법으로
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -4240,7 +4284,7 @@
               6
              </span>
              <span class="leading-relaxed">
-              Press the green COOK button for 6-minute cooking
+              초록색 COOK 버튼을 눌러 for 6-분 cooking
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -4373,7 +4417,7 @@
              <!-- -->
              파이
              <!-- -->
-             GAG Recipe in Grow a Garden
+             Grow a Garden의 GAG 레시피
             </h3>
            </div>
            <div class="flex items-center gap-3">
@@ -4425,7 +4469,7 @@
          <div class="p-6 pt-0 space-y-6">
           <div>
            <h4 class="text-xl font-semibold text-gray-800 mb-4 flex items-center gap-2">
-            📋 Step-by-Step Instructions
+            📋 단계별 지침
            </h4>
            <ol class="space-y-3">
             <li class="flex items-start gap-3 text-gray-800">
@@ -4433,7 +4477,7 @@
               1
              </span>
              <span class="leading-relaxed">
-              Gather the required ingredients from your garden: 사과 1개 and 호박 1개 for the mythical recipe
+              정원에서 필요한 재료를 수집하세요: 사과 1개 and 호박 1개 신화적인 레시피를 위해
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -4481,7 +4525,7 @@
               7
              </span>
              <span class="leading-relaxed">
-              Click the green COOK button to start cooking
+              요리를 시작하려면 초록색 COOK 버튼을 클릭하세요
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -4489,7 +4533,7 @@
               8
              </span>
              <span class="leading-relaxed">
-              Wait for 7분utes for the cooking process to complete
+              Wait for 7분 요리 과정이 완료될 때까지
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -4566,10 +4610,10 @@
                <!-- -->
                파이
                <!-- -->
-               GAG Recipe in Grow a Garden
+               Grow a Garden의 GAG 레시피
               </h5>
               <p class="text-gray-900 text-sm">
-               Step-by-step video guide
+               단계별 비디오 가이드
               </p>
              </div>
             </div>
@@ -4651,7 +4695,7 @@
              <!-- -->
              샌드위치
              <!-- -->
-             GAG Recipe in Grow a Garden
+             Grow a Garden의 GAG 레시피
             </h3>
            </div>
            <div class="flex items-center gap-3">
@@ -4703,7 +4747,7 @@
          <div class="p-6 pt-0 space-y-6">
           <div>
            <h4 class="text-xl font-semibold text-gray-800 mb-4 flex items-center gap-2">
-            📋 Step-by-Step Instructions
+            📋 단계별 지침
            </h4>
            <ol class="space-y-3">
             <li class="flex items-start gap-3 text-gray-800">
@@ -4743,7 +4787,7 @@
               5
              </span>
              <span class="leading-relaxed">
-              Next, add the corn to the pot using the same method
+              Next, add the corn to the pot 같은 방법으로
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -4759,7 +4803,7 @@
               7
              </span>
              <span class="leading-relaxed">
-              Click the green COOK button to start cooking
+              요리를 시작하려면 초록색 COOK 버튼을 클릭하세요
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -4767,7 +4811,7 @@
               8
              </span>
              <span class="leading-relaxed">
-              Wait for 6분utes for the cooking process to complete
+              Wait for 6분utes 요리 과정이 완료될 때까지
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -4775,7 +4819,7 @@
               9
              </span>
              <span class="leading-relaxed">
-              Press E again to collect your finished tomato corn sandwich
+              E를 다시 눌러 완성된 tomato corn sandwich
              </span>
             </li>
            </ol>
@@ -4844,10 +4888,10 @@
                <!-- -->
                샌드위치
                <!-- -->
-               GAG Recipe in Grow a Garden
+               Grow a Garden의 GAG 레시피
               </h5>
               <p class="text-gray-900 text-sm">
-               Step-by-step video guide
+               단계별 비디오 가이드
               </p>
              </div>
             </div>
@@ -4937,7 +4981,7 @@
              <!-- -->
              와플
              <!-- -->
-             GAG Recipe in Grow a Garden
+             Grow a Garden의 GAG 레시피
             </h3>
            </div>
            <div class="flex items-center gap-3">
@@ -4989,7 +5033,7 @@
          <div class="p-6 pt-0 space-y-6">
           <div>
            <h4 class="text-xl font-semibold text-gray-800 mb-4 flex items-center gap-2">
-            📋 Step-by-Step Instructions
+            📋 단계별 지침
            </h4>
            <ol class="space-y-3">
             <li class="flex items-start gap-3 text-gray-800">
@@ -4997,7 +5041,7 @@
               1
              </span>
              <span class="leading-relaxed">
-              Gather the required ingredients from your garden: 딸기 1개 and 코코넛 1개 for the basic waffle recipe
+              정원에서 필요한 재료를 수집하세요: 딸기 1개 and 코코넛 1개 기본 와플 레시피를 위해
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -5061,7 +5105,7 @@
               9
              </span>
              <span class="leading-relaxed">
-              Press E again to collect your finished waffle from the pot
+              E를 다시 눌러 완성된 waffle from the pot
              </span>
             </li>
            </ol>
@@ -5130,10 +5174,10 @@
                <!-- -->
                와플
                <!-- -->
-               GAG Recipe in Grow a Garden
+               Grow a Garden의 GAG 레시피
               </h5>
               <p class="text-gray-900 text-sm">
-               Step-by-step video guide
+               단계별 비디오 가이드
               </p>
              </div>
             </div>
@@ -5161,7 +5205,7 @@
               •
              </span>
              <span>
-              Note: Some players report recipe inconsistencies in test servers
+              참고: Some players report recipe inconsistencies in test servers
              </span>
             </li>
             <li class="flex items-start gap-2 text-gray-900">
@@ -5231,7 +5275,7 @@
              <!-- -->
              도넛
              <!-- -->
-             GAG Recipe in Grow a Garden
+             Grow a Garden의 GAG 레시피
             </h3>
            </div>
            <div class="flex items-center gap-3">
@@ -5286,7 +5330,7 @@
          <div class="p-6 pt-0 space-y-6">
           <div>
            <h4 class="text-xl font-semibold text-gray-800 mb-4 flex items-center gap-2">
-            📋 Step-by-Step Instructions
+            📋 단계별 지침
            </h4>
            <ol class="space-y-3">
             <li class="flex items-start gap-3 text-gray-800">
@@ -5294,7 +5338,7 @@
               1
              </span>
              <span class="leading-relaxed">
-              Gather the required ingredients: 옥수수 1개, 블루베리 1개, and 딸기 1개 for the basic uncommon donut recipe
+              필요한 재료를 수집하세요: 옥수수 1개, 블루베리 1개, and 딸기 1개 기본 언커먼 도넛 레시피를 위해
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -5326,7 +5370,7 @@
               5
              </span>
              <span class="leading-relaxed">
-              Next, hold the corn and add it to the pot using the same method
+              Next, hold the corn and add it to the pot 같은 방법으로
              </span>
             </li>
             <li class="flex items-start gap-3 text-gray-800">
@@ -5435,10 +5479,10 @@
                <!-- -->
                도넛
                <!-- -->
-               GAG Recipe in Grow a Garden
+               Grow a Garden의 GAG 레시피
               </h5>
               <p class="text-gray-900 text-sm">
-               Step-by-step video guide
+               단계별 비디오 가이드
               </p>
              </div>
             </div>
@@ -5539,7 +5583,7 @@
      <section class="py-16 bg-gradient-to-br from-green-50 via-white to-green-50" id="cooking-system">
       <div class="container mx-auto px-4">
        <h2 class="text-3xl font-bold text-center mb-8 bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
-        Cooking System Introduction
+        요리 시스템 소개
        </h2>
        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
         <div class="bg-white rounded-lg p-6 shadow-lg border border-gray-200">
@@ -5553,7 +5597,7 @@
           </li>
           <li class="flex items-start gap-2">
            <span class="text-primary-600 mt-1">•</span>
-           <span>Head to the cooking area in the game lobby near Chris P. Bacon</span>
+           <span>Head to the cooking area in the game lobby near 크리스 P. 베이컨</span>
           </li>
           <li class="flex items-start gap-2">
            <span class="text-primary-600 mt-1">•</span>
@@ -5571,16 +5615,16 @@
         </div>
         <div class="bg-white rounded-lg p-6 shadow-lg border border-gray-200">
          <h3 class="text-xl font-bold text-gray-800 mb-4 flex items-center gap-2">
-          <span class="text-2xl">🐷</span> Chris P. Bacon's Role
+          <span class="text-2xl">🐷</span> 크리스 P. 베이컨's Role
          </h3>
          <ul class="space-y-3 text-gray-900">
           <li class="flex items-start gap-2">
            <span class="text-secondary-600 mt-1">•</span>
-           <span>Chris P. changes his cravings every hour - check what he wants!</span>
+           <span>크리스 P.는 매시간 욕구가 바뀝니다 - 무엇을 원하는지 확인하세요!</span>
           </li>
           <li class="flex items-start gap-2">
            <span class="text-secondary-600 mt-1">•</span>
-           <span>Feed him his craved dish for 2-3x better rewards</span>
+           <span>원하는 요리를 먹이면 2-3배 더 나은 보상을 받습니다</span>
           </li>
           <li class="flex items-start gap-2">
            <span class="text-secondary-600 mt-1">•</span>
@@ -5602,7 +5646,7 @@
      <section class="py-16 bg-gradient-to-br from-white to-green-50" id="cooking-guide">
       <div class="container mx-auto px-4">
        <h2 class="text-3xl font-bold text-center mb-8 bg-gradient-to-r from-orange-400 to-red-500 bg-clip-text text-transparent">
-        Complete Cooking Guide
+        완벽한 요리 가이드
        </h2>
        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
         <div class="bg-white rounded-lg p-6 shadow-lg border border-orange-200 hover:border-orange-400 transition-all duration-300">
@@ -5614,7 +5658,7 @@
           <li>• 일반 crops: Tomato, Corn, Pepper</li>
           <li>• 레어 ingredients: Bamboo, Sugar Apple</li>
           <li>• Prismatic essentials: Bone Blossom</li>
-          <li>• Event items: Giant Pinecone, Lucky Bamboo</li>
+          <li>• 이벤트 아이템: Giant Pinecone, Lucky Bamboo</li>
          </ul>
         </div>
         <div class="bg-white rounded-lg p-6 shadow-lg border border-orange-200 hover:border-orange-400 transition-all duration-300">
@@ -5636,8 +5680,8 @@
          <p class="text-gray-800 mb-4">Feed your dish to Chris P. for amazing rewards:</p>
          <ul class="space-y-2 text-sm text-gray-400">
           <li>• 일반: Sheckles, Watering Cans</li>
-          <li>• 레어: Gourmet Seed Packs</li>
-          <li>• 레전더리: Gourmet Eggs</li>
+          <li>• 레어: 고급 씨앗 팩s</li>
+          <li>• 레전더리: 고급 알s</li>
           <li>• Prismatic: Exclusive Pets & Items</li>
          </ul>
         </div>
@@ -5645,7 +5689,7 @@
        <div class="mt-8 bg-blue-900/30 border border-blue-700/50 rounded-lg p-6">
         <p class="text-blue-700 text-center">
          <span class="text-xl mr-2">💡</span>
-         <strong>프로 팁:</strong> Always check Chris P.'s current craving before cooking! Matching his desires gives significantly better rewards.
+         <strong>프로 팁:</strong> 요리하기 전에 항상 크리스 P.의 현재 욕구를 확인하세요! 그의 욕구에 맞추면 훨씬 더 나은 보상을 받습니다.
         </p>
        </div>
       </div>
@@ -5777,7 +5821,7 @@
           </li>
           <li class="flex items-start gap-2">
            <span class="text-secondary-600 mt-1">•</span>
-           <span>Event items like Giant Pinecone unlock special variants</span>
+           <span>거대 솔방울 같은 이벤트 아이템은 특별한 변형을 언락합니다</span>
           </li>
           <li class="flex items-start gap-2">
            <span class="text-secondary-600 mt-1">•</span>
@@ -5801,7 +5845,7 @@
         </div>
         <div class="bg-white rounded-lg p-6 shadow-lg border-2 border-green-600 hover:border-green-500 transition-all duration-300">
          <h3 class="text-lg font-bold text-primary-600 mb-2">언커먼</h3>
-         <p class="text-gray-800 text-sm mb-3">Improved 레시피 with better rewards</p>
+         <p class="text-gray-800 text-sm mb-3">더 나은 보상의 개선된 레시피</p>
          <div class="text-xs text-gray-500">Reward Rate: 150%</div>
         </div>
         <div class="bg-white rounded-lg p-6 shadow-lg border-2 border-blue-600 hover:border-blue-500 transition-all duration-300">
@@ -5838,11 +5882,11 @@
           </ul>
          </div>
          <div class="bg-white/80 rounded-lg p-4">
-          <h4 class="text-gray-800 font-semibold mb-2">Exclusive Rewards:</h4>
+          <h4 class="text-gray-800 font-semibold mb-2">Exclusive 보상:</h4>
           <ul class="text-sm text-gray-800 space-y-1">
            <li>• Mochi Mouse Pet</li>
            <li>• Taco Fern Seeds</li>
-           <li>• 3x Gourmet Eggs</li>
+           <li>• 3x 고급 알s</li>
           </ul>
          </div>
         </div>
@@ -5874,7 +5918,7 @@
           </li>
           <li class="flex items-start gap-2">
            <span class="text-rarity-rare font-bold">4.</span>
-           <span>Expected profit: 500k-1M Sheckles per hour!</span>
+           <span>예상 수익: 시간당 500k-1M 셰클!</span>
           </li>
          </ol>
         </div>
@@ -5897,7 +5941,7 @@
           </li>
           <li class="flex items-start gap-2">
            <span class="text-primary-600 mt-1">•</span>
-           <span><strong>Event Items:</strong> Save Giant Pinecones for Prismatic 레시피</span>
+           <span><strong>이벤트 아이템:</strong> 프리즘 레시피를 위해 거대 솔방울을 저장하세요</span>
           </li>
          </ul>
         </div>
@@ -5940,11 +5984,11 @@
            </li>
            <li class="flex items-start gap-2">
             <span class="text-rarity-epic">•</span>
-            <span><strong>Double Rewards:</strong> Weekends only</span>
+            <span><strong>Double 보상:</strong> Weekends only</span>
            </li>
            <li class="flex items-start gap-2">
             <span class="text-rarity-epic">•</span>
-            <span><strong>Chris P. Rotation:</strong> Every hour</span>
+            <span><strong>Chris P. Rotation:</strong> Every 시간</span>
            </li>
           </ul>
          </div>
@@ -5963,7 +6007,7 @@
            </li>
            <li class="flex items-start gap-2">
             <span class="text-rarity-rare">•</span>
-            <span>Chris P. Bacon judges your dishes</span>
+            <span>크리스 P. 베이컨 judges your dishes</span>
            </li>
            <li class="flex items-start gap-2">
             <span class="text-rarity-rare">•</span>
@@ -5975,8 +6019,8 @@
        </div>
        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         <div class="bg-gradient-to-br from-orange-100 to-red-100 rounded-lg p-6 border border-orange-400">
-         <h4 class="text-lg font-bold text-rarity-rare mb-3">🐷 About Chris P. Bacon</h4>
-         <p class="text-gray-900 text-sm">This culinary pig NPC changes his cravings hourly. Feed him what he wants for 2-3x better rewards!</p>
+         <h4 class="text-lg font-bold text-rarity-rare mb-3">🐷 About 크리스 P. 베이컨</h4>
+         <p class="text-gray-900 text-sm">이 요리사 돼지 NPC는 매시간 욕구가 바뀝니다. 원하는 것을 먹이면 2-3배 더 나은 보상을 받습니다!</p>
         </div>
         <div class="bg-gradient-to-br from-green-100 to-emerald-100 rounded-lg p-6 border border-green-400">
          <h4 class="text-lg font-bold text-rarity-common mb-3">🎁 Event Rewards</h4>
@@ -6084,11 +6128,11 @@
          <div class="space-y-4">
           <div class="bg-yellow-100/90 rounded-lg p-4 border border-yellow-300">
            <h4 class="text-gray-800 font-semibold mb-2">Giant Crop Discovery</h4>
-           <p class="text-gray-700 text-sm">Using all Giant/Mutated ingredients increases Gourmet Egg drop rate from 2% to 15%!</p>
+           <p class="text-gray-700 text-sm">Using all Giant/Mutated ingredients increases 고급 알 drop rate from 2% to 15%!</p>
           </div>
           <div class="bg-yellow-100/90 rounded-lg p-4 border border-yellow-300">
            <h4 class="text-gray-800 font-semibold mb-2">피자 Meta Confirmed</h4>
-           <p class="text-gray-700 text-sm">Players report 500k+ Sheckles/hour with Prismatic 피자 during double rewards.</p>
+           <p class="text-gray-700 text-sm">플레이어들은 더블 보상 기간 동안 프리즘 피자로 시간당 500k+ 셰클을 보고합니다.</p>
           </div>
           <div class="bg-yellow-100/90 rounded-lg p-4 border border-yellow-300">
            <h4 class="text-gray-800 font-semibold mb-2">Hidden 스시 Variant</h4>
@@ -6165,7 +6209,7 @@
            <span class="text-gray-400 group-open:rotate-180 transition-transform">▼</span>
           </summary>
           <div class="p-4 pt-0 text-gray-800">
-           Chris P. Bacon changes his desired dish every hour. Check the board near him to see what he wants for bonus rewards!
+           크리스 P. 베이컨은 매시간 원하는 요리가 바뀝니다. 보너스 보상을 위해 근처 보드를 확인하세요!
           </div>
          </details>
         </div>
@@ -6239,7 +6283,7 @@
         <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">🎯 Recipe Cheat Sheet</h3>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-sm">
          <div class="bg-white/80 rounded p-3">
-          <div class="font-semibold text-gray-900 mb-1">Easy Start</div>
+          <div class="font-semibold text-gray-900 mb-1">쉬운 시작</div>
           <div class="text-gray-800">샐러드: 토마토 2개</div>
          </div>
          <div class="bg-white/80 rounded p-3">
@@ -6251,7 +6295,7 @@
           <div class="text-gray-800">스시: 대나무 4개 + Corn</div>
          </div>
          <div class="bg-white/80 rounded p-3">
-          <div class="font-semibold text-gray-900 mb-1">Easy Prismatic</div>
+          <div class="font-semibold text-gray-900 mb-1">쉬운 프리즘</div>
           <div class="text-gray-800">샐러드: 4x Bone + Tomato</div>
          </div>
         </div>
@@ -6264,12 +6308,12 @@
       </h2>
       <div class="bg-white rounded-lg p-8 shadow-lg border border-gray-200">
        <div class="flex items-center gap-4 mb-8">
-        <div aria-label="Chris P. Bacon character in Grow a Garden" class="text-6xl">
+        <div aria-label="크리스 P. 베이컨 character in Grow a Garden" class="text-6xl">
          🐷
         </div>
         <div>
          <h3 class="text-2xl font-bold text-gray-900 mb-2">
-          Today's Cravings
+          오늘의 욕구
          </h3>
          <p class="text-gray-900">
           Feed Chris P. the right dish to get better rewards!
@@ -6286,7 +6330,7 @@
            🍕 피자
           </div>
           <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent hover:bg-primary/80 bg-green-500 text-gray-900">
-           2x Rewards
+           2배 보상
           </div>
          </div>
         </div>
@@ -6312,7 +6356,7 @@
            🎂 케이크
           </div>
           <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent hover:bg-primary/80 bg-gray-700 text-white">
-           Gourmet Egg
+           고급 알
           </div>
          </div>
         </div>
@@ -6322,7 +6366,7 @@
      <section class="py-12 bg-gradient-to-br from-white to-green-50" id="rewards">
       <div class="container mx-auto px-4">
        <h2 class="text-4xl font-bold text-center mb-6 bg-gradient-to-r from-yellow-400 to-orange-400 bg-clip-text text-transparent">
-        All Cooking Event Rewards in Grow a Garden
+        Grow a Garden의 모든 요리 이벤트 보상
        </h2>
        <p class="text-xl text-gray-800 text-center mb-8 max-w-4xl mx-auto">
         There's no point sweating over the cooker if you're not getting any freebies, right? Thankfully, the Pig NPC has you covered with a bunch of rewards. Here's a list of all the Chris P's cooking rewards you can get in Grow a Garden:
@@ -6330,10 +6374,10 @@
        <div class="space-y-8">
         <div class="hidden md:grid md:grid-cols-12 gap-4 bg-gray-700 rounded-lg p-4 font-semibold text-white">
          <div class="col-span-3 text-center">
-          Reward Image
+          보상 이미지
          </div>
          <div class="col-span-6">
-          Reward Name
+          보상 이름
          </div>
          <div class="col-span-3 text-center">
           희귀도
@@ -6519,20 +6563,20 @@
          <article class="bg-white/80 rounded-lg p-4 border border-gray-200 hover:border-gray-300 transition-all duration-200 hover:bg-white/70" itemscope="" itemtype="https://schema.org/Thing">
           <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
            <div class="col-span-1 md:col-span-3 flex justify-center">
-            <div aria-label="Gourmet Seed Pack icon" class="w-16 h-16 rounded-lg border-2 border-blue-500 bg-gray-700 flex items-center justify-center text-2xl" role="img">
+            <div aria-label="고급 씨앗 팩 icon" class="w-16 h-16 rounded-lg border-2 border-blue-500 bg-gray-700 flex items-center justify-center text-2xl" role="img">
              🎁
             </div>
            </div>
            <div class="col-span-1 md:col-span-6">
             <div class="flex flex-col md:flex-row items-center md:items-start gap-3">
              <h3 class="text-lg font-medium text-center md:text-left text-yellow-700" itemprop="name">
-              Gourmet Seed Pack
+              고급 씨앗 팩
              </h3>
              <div class="inline-flex items-center rounded-full px-2.5 py-0.5 font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-primary/80 bg-yellow-600/20 text-yellow-700 border border-yellow-600/50 text-xs">
               ⭐ 특별
              </div>
             </div>
-            <meta content="Gourmet Seed Pack is a rare rarity reward from Chris P's cooking event in Grow a Garden" itemprop="description"/>
+            <meta content="고급 씨앗 팩 is a rare rarity reward from Chris P's cooking event in Grow a Garden" itemprop="description"/>
            </div>
            <div class="col-span-1 md:col-span-3 flex justify-center">
             <div class="inline-flex items-center rounded-full border text-xs transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent hover:bg-primary/80 bg-blue-600 text-gray-900 font-semibold px-3 py-1" itemprop="category">
@@ -6566,20 +6610,20 @@
          <article class="bg-white/80 rounded-lg p-4 border border-gray-200 hover:border-gray-300 transition-all duration-200 hover:bg-white/70" itemscope="" itemtype="https://schema.org/Thing">
           <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
            <div class="col-span-1 md:col-span-3 flex justify-center">
-            <div aria-label="Gourmet Egg icon" class="w-16 h-16 rounded-lg border-2 border-yellow-500 bg-gray-700 flex items-center justify-center text-2xl" role="img">
+            <div aria-label="고급 알 icon" class="w-16 h-16 rounded-lg border-2 border-yellow-500 bg-gray-700 flex items-center justify-center text-2xl" role="img">
              🥚
             </div>
            </div>
            <div class="col-span-1 md:col-span-6">
             <div class="flex flex-col md:flex-row items-center md:items-start gap-3">
              <h3 class="text-lg font-medium text-center md:text-left text-yellow-700" itemprop="name">
-              Gourmet Egg
+              고급 알
              </h3>
              <div class="inline-flex items-center rounded-full px-2.5 py-0.5 font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-primary/80 bg-yellow-600/20 text-yellow-700 border border-yellow-600/50 text-xs">
               ⭐ 특별
              </div>
             </div>
-            <meta content="Gourmet Egg is a legendary rarity reward from Chris P's cooking event in Grow a Garden" itemprop="description"/>
+            <meta content="고급 알 is a legendary rarity reward from Chris P's cooking event in Grow a Garden" itemprop="description"/>
            </div>
            <div class="col-span-1 md:col-span-3 flex justify-center">
             <div class="inline-flex items-center rounded-full border text-xs transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent hover:bg-primary/80 bg-yellow-500 text-gray-900 font-semibold px-3 py-1" itemprop="category">
@@ -6657,17 +6701,17 @@
          <article class="bg-white/80 rounded-lg p-4 border border-gray-200 hover:border-gray-300 transition-all duration-200 hover:bg-white/70" itemscope="" itemtype="https://schema.org/Thing">
           <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
            <div class="col-span-1 md:col-span-3 flex justify-center">
-            <div aria-label="Medium Toy icon" class="w-16 h-16 rounded-lg border-2 border-pink-500 bg-gray-700 flex items-center justify-center text-2xl" role="img">
+            <div aria-label="중형 장난감 icon" class="w-16 h-16 rounded-lg border-2 border-pink-500 bg-gray-700 flex items-center justify-center text-2xl" role="img">
              🎮
             </div>
            </div>
            <div class="col-span-1 md:col-span-6">
             <div class="flex flex-col md:flex-row items-center md:items-start gap-3">
              <h3 class="text-lg font-medium text-center md:text-left text-gray-900" itemprop="name">
-              Medium Toy
+              중형 장난감
              </h3>
             </div>
-            <meta content="Medium Toy is a mythical rarity reward from Chris P's cooking event in Grow a Garden" itemprop="description"/>
+            <meta content="중형 장난감 is a mythical rarity reward from Chris P's cooking event in Grow a Garden" itemprop="description"/>
            </div>
            <div class="col-span-1 md:col-span-3 flex justify-center">
             <div class="inline-flex items-center rounded-full border text-xs transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent hover:bg-primary/80 bg-pink-600 text-gray-900 font-semibold px-3 py-1" itemprop="category">
@@ -6679,17 +6723,17 @@
          <article class="bg-white/80 rounded-lg p-4 border border-gray-200 hover:border-gray-300 transition-all duration-200 hover:bg-white/70" itemscope="" itemtype="https://schema.org/Thing">
           <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
            <div class="col-span-1 md:col-span-3 flex justify-center">
-            <div aria-label="2x Gourmet Seed Pack icon" class="w-16 h-16 rounded-lg border-2 border-pink-500 bg-gray-700 flex items-center justify-center text-2xl" role="img">
+            <div aria-label="2x 고급 씨앗 팩 icon" class="w-16 h-16 rounded-lg border-2 border-pink-500 bg-gray-700 flex items-center justify-center text-2xl" role="img">
              🎁
             </div>
            </div>
            <div class="col-span-1 md:col-span-6">
             <div class="flex flex-col md:flex-row items-center md:items-start gap-3">
              <h3 class="text-lg font-medium text-center md:text-left text-gray-900" itemprop="name">
-              2x Gourmet Seed Pack
+              2x 고급 씨앗 팩
              </h3>
             </div>
-            <meta content="2x Gourmet Seed Pack is a mythical rarity reward from Chris P's cooking event in Grow a Garden" itemprop="description"/>
+            <meta content="2x 고급 씨앗 팩 is a mythical rarity reward from Chris P's cooking event in Grow a Garden" itemprop="description"/>
            </div>
            <div class="col-span-1 md:col-span-3 flex justify-center">
             <div class="inline-flex items-center rounded-full border text-xs transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent hover:bg-primary/80 bg-pink-600 text-gray-900 font-semibold px-3 py-1" itemprop="category">
@@ -6820,17 +6864,17 @@
          <article class="bg-white/80 rounded-lg p-4 border border-gray-200 hover:border-gray-300 transition-all duration-200 hover:bg-white/70" itemscope="" itemtype="https://schema.org/Thing">
           <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
            <div class="col-span-1 md:col-span-3 flex justify-center">
-            <div aria-label="4x Gourmet Seed Pack icon" class="w-16 h-16 rounded-lg border-2 border-purple-500 bg-gray-700 flex items-center justify-center text-2xl" role="img">
+            <div aria-label="4x 고급 씨앗 팩 icon" class="w-16 h-16 rounded-lg border-2 border-purple-500 bg-gray-700 flex items-center justify-center text-2xl" role="img">
              🎁
             </div>
            </div>
            <div class="col-span-1 md:col-span-6">
             <div class="flex flex-col md:flex-row items-center md:items-start gap-3">
              <h3 class="text-lg font-medium text-center md:text-left text-gray-900" itemprop="name">
-              4x Gourmet Seed Pack
+              4x 고급 씨앗 팩
              </h3>
             </div>
-            <meta content="4x Gourmet Seed Pack is a prismatic rarity reward from Chris P's cooking event in Grow a Garden" itemprop="description"/>
+            <meta content="4x 고급 씨앗 팩 is a prismatic rarity reward from Chris P's cooking event in Grow a Garden" itemprop="description"/>
            </div>
            <div class="col-span-1 md:col-span-3 flex justify-center">
             <div class="inline-flex items-center rounded-full border text-xs transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-primary hover:bg-primary/80 bg-gradient-to-r from-purple-500 to-pink-500 text-gray-900 font-semibold px-3 py-1" itemprop="category">
@@ -6842,17 +6886,17 @@
          <article class="bg-white/80 rounded-lg p-4 border border-gray-200 hover:border-gray-300 transition-all duration-200 hover:bg-white/70" itemscope="" itemtype="https://schema.org/Thing">
           <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
            <div class="col-span-1 md:col-span-3 flex justify-center">
-            <div aria-label="3x Gourmet Egg icon" class="w-16 h-16 rounded-lg border-2 border-purple-500 bg-gray-700 flex items-center justify-center text-2xl" role="img">
+            <div aria-label="3x 고급 알 icon" class="w-16 h-16 rounded-lg border-2 border-purple-500 bg-gray-700 flex items-center justify-center text-2xl" role="img">
              🥚
             </div>
            </div>
            <div class="col-span-1 md:col-span-6">
             <div class="flex flex-col md:flex-row items-center md:items-start gap-3">
              <h3 class="text-lg font-medium text-center md:text-left text-gray-900" itemprop="name">
-              3x Gourmet Egg
+              3x 고급 알
              </h3>
             </div>
-            <meta content="3x Gourmet Egg is a prismatic rarity reward from Chris P's cooking event in Grow a Garden" itemprop="description"/>
+            <meta content="3x 고급 알 is a prismatic rarity reward from Chris P's cooking event in Grow a Garden" itemprop="description"/>
            </div>
            <div class="col-span-1 md:col-span-3 flex justify-center">
             <div class="inline-flex items-center rounded-full border text-xs transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-primary hover:bg-primary/80 bg-gradient-to-r from-purple-500 to-pink-500 text-gray-900 font-semibold px-3 py-1" itemprop="category">
@@ -6886,7 +6930,7 @@
         </div>
        </div>
        <script type="application/ld+json">
-        {"@context":"https://schema.org","@type":"ItemList","name":"Grow a Garden Cooking Event Rewards","description":"Complete list of all cooking event rewards available from Chris P in Grow a Garden Roblox game","numberOfItems":24,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Thing","name":"Sheckles","category":"일반","description":"Sheckles is a common rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":2,"item":{"@type":"Thing","name":"5x Watering Can","category":"일반","description":"5x Watering Can is a common rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":3,"item":{"@type":"Thing","name":"Mutation Spray Burnt","category":"일반","description":"Mutation Spray Burnt is a common rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":4,"item":{"@type":"Thing","name":"Fork Fence","category":"일반","description":"Fork Fence is a common rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":5,"item":{"@type":"Thing","name":"Food Crate","category":"언커먼","description":"Food Crate is a uncommon rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":6,"item":{"@type":"Thing","name":"Reclaimer","category":"언커먼","description":"Reclaimer is a uncommon rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":7,"item":{"@type":"Thing","name":"3x Corn Seed","category":"언커먼","description":"3x Corn Seed is a uncommon rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":8,"item":{"@type":"Thing","name":"Advanced Sprinkler","category":"레어","description":"Advanced Sprinkler is a rare rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":9,"item":{"@type":"Thing","name":"Gourmet Seed Pack","category":"레어","description":"Gourmet Seed Pack is a rare rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":10,"item":{"@type":"Thing","name":"Artichoke","category":"레어","description":"Artichoke is a rare rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":11,"item":{"@type":"Thing","name":"Gourmet Egg","category":"레전더리","description":"Gourmet Egg is a legendary rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":12,"item":{"@type":"Thing","name":"2x Small Toy","category":"레전더리","description":"2x Small Toy is a legendary rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":13,"item":{"@type":"Thing","name":"2x Mutation Spray HoneyGlazed","category":"레전더리","description":"2x Mutation Spray HoneyGlazed is a legendary rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":14,"item":{"@type":"Thing","name":"Pretzel Cart","category":"신화","description":"Pretzel Cart is a mythical rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":15,"item":{"@type":"Thing","name":"Medium Toy","category":"신화","description":"Medium Toy is a mythical rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":16,"item":{"@type":"Thing","name":"2x Gourmet Seed Pack","category":"신화","description":"2x Gourmet Seed Pack is a mythical rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":17,"item":{"@type":"Thing","name":"3x Mutation Spray Fried","category":"Divine","description":"3x Mutation Spray Fried is a divine rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":18,"item":{"@type":"Thing","name":"Pet Shard Fried","category":"Divine","description":"Pet Shard Fried is a divine rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":19,"item":{"@type":"Thing","name":"2x Food Crate","category":"Divine","description":"2x Food Crate is a divine rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":20,"item":{"@type":"Thing","name":"Mochi Mouse","category":"Divine","description":"Mochi Mouse is a divine rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":21,"item":{"@type":"Thing","name":"Taco Fern","category":"Prismatic","description":"Taco Fern is a prismatic rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":22,"item":{"@type":"Thing","name":"4x Gourmet Seed Pack","category":"Prismatic","description":"4x Gourmet Seed Pack is a prismatic rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":23,"item":{"@type":"Thing","name":"3x Gourmet Egg","category":"Prismatic","description":"3x Gourmet Egg is a prismatic rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":24,"item":{"@type":"Thing","name":"Pancake Stack","category":"Prismatic","description":"Pancake Stack is a prismatic rarity reward from cooking events in Grow a Garden"}}]}
+        {"@context":"https://schema.org","@type":"ItemList","name":"Grow a Garden Cooking Event Rewards","description":"Complete list of all cooking event rewards available from Chris P in Grow a Garden Roblox game","numberOfItems":24,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Thing","name":"Sheckles","category":"일반","description":"Sheckles is a common rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":2,"item":{"@type":"Thing","name":"5x Watering Can","category":"일반","description":"5x Watering Can is a common rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":3,"item":{"@type":"Thing","name":"Mutation Spray Burnt","category":"일반","description":"Mutation Spray Burnt is a common rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":4,"item":{"@type":"Thing","name":"Fork Fence","category":"일반","description":"Fork Fence is a common rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":5,"item":{"@type":"Thing","name":"Food Crate","category":"언커먼","description":"Food Crate is a uncommon rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":6,"item":{"@type":"Thing","name":"Reclaimer","category":"언커먼","description":"Reclaimer is a uncommon rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":7,"item":{"@type":"Thing","name":"3x Corn Seed","category":"언커먼","description":"3x Corn Seed is a uncommon rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":8,"item":{"@type":"Thing","name":"Advanced Sprinkler","category":"레어","description":"Advanced Sprinkler is a rare rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":9,"item":{"@type":"Thing","name":"고급 씨앗 팩","category":"레어","description":"고급 씨앗 팩 is a rare rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":10,"item":{"@type":"Thing","name":"Artichoke","category":"레어","description":"Artichoke is a rare rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":11,"item":{"@type":"Thing","name":"고급 알","category":"레전더리","description":"고급 알 is a legendary rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":12,"item":{"@type":"Thing","name":"2x Small Toy","category":"레전더리","description":"2x Small Toy is a legendary rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":13,"item":{"@type":"Thing","name":"2x Mutation Spray HoneyGlazed","category":"레전더리","description":"2x Mutation Spray HoneyGlazed is a legendary rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":14,"item":{"@type":"Thing","name":"Pretzel Cart","category":"신화","description":"Pretzel Cart is a mythical rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":15,"item":{"@type":"Thing","name":"중형 장난감","category":"신화","description":"중형 장난감 is a mythical rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":16,"item":{"@type":"Thing","name":"2x 고급 씨앗 팩","category":"신화","description":"2x 고급 씨앗 팩 is a mythical rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":17,"item":{"@type":"Thing","name":"3x Mutation Spray Fried","category":"Divine","description":"3x Mutation Spray Fried is a divine rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":18,"item":{"@type":"Thing","name":"Pet Shard Fried","category":"Divine","description":"Pet Shard Fried is a divine rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":19,"item":{"@type":"Thing","name":"2x Food Crate","category":"Divine","description":"2x Food Crate is a divine rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":20,"item":{"@type":"Thing","name":"Mochi Mouse","category":"Divine","description":"Mochi Mouse is a divine rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":21,"item":{"@type":"Thing","name":"Taco Fern","category":"Prismatic","description":"Taco Fern is a prismatic rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":22,"item":{"@type":"Thing","name":"4x 고급 씨앗 팩","category":"Prismatic","description":"4x 고급 씨앗 팩 is a prismatic rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":23,"item":{"@type":"Thing","name":"3x 고급 알","category":"Prismatic","description":"3x 고급 알 is a prismatic rarity reward from cooking events in Grow a Garden"}},{"@type":"ListItem","position":24,"item":{"@type":"Thing","name":"Pancake Stack","category":"Prismatic","description":"Pancake Stack is a prismatic rarity reward from cooking events in Grow a Garden"}}]}
        </script>
       </div>
      </section>
@@ -7029,13 +7073,13 @@
           <span class="text-rarity-common mr-2">
            •
           </span>
-          Gourmet Seed Pack
+          고급 씨앗 팩
          </li>
          <li class="text-gray-800 text-sm flex items-center">
           <span class="text-rarity-common mr-2">
            •
           </span>
-          Gourmet Egg
+          고급 알
          </li>
          <li class="text-gray-800 text-sm flex items-center">
           <span class="text-rarity-common mr-2">
@@ -7058,14 +7102,14 @@
          💡
         </div>
         <h4 class="text-lg font-bold text-blue-700">
-         프로 팁s for Getting Better Rewards
+         더 나은 보상을 얻기 위한 프로 팁
         </h4>
        </div>
        <ul class="text-gray-800 space-y-2">
         <li>
          •
          <strong>
-          Cook higher rarity dishes - Prismatic and Divine 레시피 give the best chance for rare rewards
+          더 높은 희귀도 요리를 만드세요 - 프리즘과 신성한 레시피가 희귀 보상의 최고 확률을 제공합니다
          </strong>
         </li>
         <li>
@@ -7184,7 +7228,7 @@
         </iframe>
        </div>
        <div class="aspect-video bg-white rounded-lg overflow-hidden shadow-lg border border-gray-200">
-        <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="w-full h-full" frameborder="0" height="100%" src="https://www.youtube.com/embed/6bu-3sx-hcw" title="Cooking Tips" width="100%">
+        <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="w-full h-full" frameborder="0" height="100%" src="https://www.youtube.com/embed/6bu-3sx-hcw" title="요리 팁" width="100%">
         </iframe>
        </div>
        <div class="aspect-video bg-white rounded-lg overflow-hidden shadow-lg border border-gray-200">
@@ -7220,7 +7264,7 @@
         <div class="flex items-start gap-3">
          <span class="text-2xl">🎉</span>
          <div>
-          <h3 class="text-lg font-semibold text-rarity-common">GAG Recipe Event: Double Rewards Week!</h3>
+          <h3 class="text-lg font-semibold text-rarity-common">GAG Recipe 이벤트: Double Rewards Week!</h3>
           <p class="text-gray-900 text-sm">All GAG 레시피 give 2x rewards until next Friday. Time to cook!</p>
          </div>
         </div>
@@ -7364,18 +7408,18 @@
         
         if (timeElement) {
           const timeText = timeElement.textContent.trim();
-          const minutes = parseInt(timeText.match(/\d+/)?.[0] || '0');
+          const 분 = parseInt(timeText.match(/\d+/)?.[0] || '0');
           
-          if (minutes <= 5) {
+          if (분 <= 5) {
             card.setAttribute('data-difficulty', 'easy');
-          } else if (minutes <= 7) {
+          } else if (분 <= 7) {
             card.setAttribute('data-difficulty', 'medium');  
           } else {
             card.setAttribute('data-difficulty', 'hard');
           }
           
           const recipeName = card.querySelector('h3')?.textContent?.trim() || 'Unknown';
-          console.log(`Card ${index}: "${recipeName}" - ${minutes} min - difficulty: ${card.getAttribute('data-difficulty')}`);
+          console.log(`Card ${index}: "${recipeName}" - ${분} min - difficulty: ${card.getAttribute('data-difficulty')}`);
         } else {
           const recipeName = card.querySelector('h3')?.textContent?.trim() || 'Unknown';
           console.warn(`Card ${index}: "${recipeName}" - No time element found`);
@@ -7470,7 +7514,7 @@
         dropdownMenu.style.marginTop = '4px';
         
         const options = [
-          { value: 'all', label: 'All Recipes' },
+          { value: 'all', label: '모든 레시피' },
           { value: 'burger', label: '버거' },
           { value: 'sushi', label: '스시' },
           { value: 'cake', label: '케이크' },

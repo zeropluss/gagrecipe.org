@@ -408,14 +408,60 @@
    !function(){try{var d=document.documentElement,c=d.classList;c.remove('light','dark');var e=localStorage.getItem('theme');if('system'===e||(!e&&true)){var t='(prefers-color-scheme: dark)',m=window.matchMedia(t);if(m.media!==t||m.matches){d.style.colorScheme = 'dark';c.add('dark')}else{d.style.colorScheme = 'light';c.add('light')}}else if(e){c.add(e|| '')}if(e==='light'||e==='dark')d.style.colorScheme=e}catch(e){}}()
   </script>
   <div class="relative overflow-x-hidden" style="min-height: auto;">
-   <header class="sticky flex flex-wrap md:justify-start md:flex-nowrap z-[52] w-full py-7" style="display: none;">
+   <header class="sticky flex flex-wrap md:justify-start md:flex-nowrap z-[52] w-full py-4" style="background: var(--bg-surface); border-bottom: 1px solid var(--border-default); box-shadow: var(--shadow-sm);">
     <nav aria-label="Global" class="relative max-w-7xl w-full flex flex-wrap justify-between basis-full items-center px-4 md:px-8 mx-auto">
-     <div class="">
-
+     <div class="flex items-center space-x-4">
+      <h2 class="text-lg font-semibold" style="color: var(--primary-600);">🎮 GAG Recipe</h2>
      </div>
-
-
-
+     
+     <!-- Language Switcher -->
+     <div class="relative group">
+      <button class="flex items-center space-x-2 px-3 py-2 rounded-lg transition-colors duration-200" style="background: var(--primary-50); color: var(--primary-700); border: 1px solid var(--primary-200);" onmouseover="this.style.background='var(--primary-100)'" onmouseout="this.style.background='var(--primary-50)'">
+       <span class="text-lg">🇸🇪</span>
+       <span class="font-medium">SV</span>
+       <svg class="w-4 h-4 ml-1 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+       </svg>
+      </button>
+      
+      <div class="absolute right-0 mt-2 w-56 rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50" style="background: var(--bg-surface); border: 1px solid var(--border-default);">
+       <div class="py-2">
+        <a href="en.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇺🇸</span>English
+        </a>
+        <a href="es.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇪🇸</span>Español
+        </a>
+        <a href="fr.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇫🇷</span>Français
+        </a>
+        <a href="de.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇩🇪</span>Deutsch
+        </a>
+        <a href="de-at.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇦🇹</span>Österreich
+        </a>
+        <a href="it.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇮🇹</span>Italiano
+        </a>
+        <a href="nl.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇳🇱</span>Nederlands
+        </a>
+        <a href="sv.html" class="flex items-center px-4 py-2 text-sm font-medium transition-colors duration-200" style="color: var(--primary-600); background: var(--primary-50);">
+         <span class="mr-3 text-lg">🇸🇪</span>Svenska
+        </a>
+        <a href="ko.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇰🇷</span>한국어
+        </a>
+        <a href="ja.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇯🇵</span>日本語
+        </a>
+        <a href="ar.html" class="flex items-center px-4 py-2 text-sm transition-colors duration-200 hover:bg-gray-50" style="color: var(--text-primary);">
+         <span class="mr-3 text-lg">🇸🇦</span>العربية
+        </a>
+       </div>
+      </div>
+     </div>
     </nav>
    </header>
    <!-- Sidebar Navigation -->
@@ -763,6 +809,133 @@
      </div>
     </section>
     
+    <!-- Footer -->
+    <footer class="bg-gradient-to-b from-gray-100 to-gray-200 py-12 mt-20">
+     <div class="container mx-auto px-4">
+      <div class="text-center">
+       <h3 class="text-2xl font-bold text-gray-800 mb-4">GAG Recept Community</h3>
+       <p class="text-gray-600 mb-6">Gå med i tusentals spelare som bemästrar GAG-recept dagligen!</p>
+       <div class="flex justify-center gap-4 mb-8">
+        <a href="#" class="px-6 py-3 bg-primary-600 text-white rounded-lg hover:bg-primary-700 transition-colors">
+         Börja laga mat
+        </a>
+        <a href="#" class="px-6 py-3 bg-gray-600 text-white rounded-lg hover:bg-gray-700 transition-colors">
+         Se alla guider
+        </a>
+       </div>
+       <p class="text-sm text-gray-500">
+        © 2025 GAG Recipe Guide. Alla rättigheter förbehållna. | Inte associerad med Grow a Garden
+       </p>
+      </div>
+     </div>
+    </footer>
+   </main>
+
+   <!-- JavaScript for sidebar toggle -->
+   <script>
+    // Sidebar toggle functionality
+    const sideNav = document.getElementById('side-nav');
+    const overlay = document.getElementById('overlay');
+    const menuBtn = document.getElementById('menu-btn');
+    const sidebarToggle = document.getElementById('sidebar-toggle');
+    const desktopToggle = document.getElementById('desktop-toggle');
+    const toggleIcon = document.getElementById('toggle-icon');
+    const mainContent = document.getElementById('main-content');
+    
+    let isSidebarOpen = true;
+    
+    // Mobile menu toggle
+    function toggleMobileMenu() {
+     const isOpen = sideNav.style.transform === 'translateX(0px)';
+     sideNav.style.transform = isOpen ? 'translateX(-100%)' : 'translateX(0)';
+     overlay.classList.toggle('hidden');
+    }
+    
+    // Desktop sidebar toggle
+    function toggleDesktopSidebar() {
+     isSidebarOpen = !isSidebarOpen;
+     if (isSidebarOpen) {
+      sideNav.style.transform = 'translateX(0)';
+      mainContent.style.marginLeft = '18rem';
+      toggleIcon.style.transform = 'rotate(0deg)';
+     } else {
+      sideNav.style.transform = 'translateX(-100%)';
+      mainContent.style.marginLeft = '0';
+      toggleIcon.style.transform = 'rotate(180deg)';
+     }
+    }
+    
+    // Event listeners
+    if (menuBtn) menuBtn.addEventListener('click', toggleMobileMenu);
+    if (sidebarToggle) sidebarToggle.addEventListener('click', toggleMobileMenu);
+    if (overlay) overlay.addEventListener('click', toggleMobileMenu);
+    if (desktopToggle) desktopToggle.addEventListener('click', toggleDesktopSidebar);
+    
+    // Handle responsive behavior
+    function handleResize() {
+     if (window.innerWidth >= 1024) {
+      // Desktop
+      overlay.classList.add('hidden');
+      if (isSidebarOpen) {
+       sideNav.style.transform = 'translateX(0)';
+       mainContent.style.marginLeft = '18rem';
+      }
+     } else {
+      // Mobile
+      sideNav.style.transform = 'translateX(-100%)';
+      mainContent.style.marginLeft = '0';
+     }
+    }
+    
+    window.addEventListener('resize', handleResize);
+    handleResize(); // Initial check
+    
+    // Smooth scroll for navigation links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+     anchor.addEventListener('click', function (e) {
+      e.preventDefault();
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+       target.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+       });
+       // Close mobile menu if open
+       if (window.innerWidth < 1024 && sideNav.style.transform === 'translateX(0px)') {
+        toggleMobileMenu();
+       }
+      }
+     });
+    });
+    
+    // Active section highlighting
+    const sections = document.querySelectorAll('section[id]');
+    const navItems = document.querySelectorAll('.nav-item');
+    
+    function highlightActiveSection() {
+     const scrollPos = window.scrollY + 100;
+     
+     sections.forEach((section, index) => {
+      const top = section.offsetTop;
+      const height = section.offsetHeight;
+      
+      if (scrollPos >= top && scrollPos < top + height) {
+       navItems.forEach(item => item.classList.remove('active'));
+       const activeLink = document.querySelector(`a[href="#${section.id}"]`);
+       if (activeLink && activeLink.classList.contains('nav-item')) {
+        activeLink.classList.add('active');
+       }
+      }
+     });
+    }
+    
+    window.addEventListener('scroll', highlightActiveSection);
+    highlightActiveSection(); // Initial check
+   </script>
+  </div>
+ </body>
+</html>
+    
     <!-- GAG Recipes Section -->
     <section id="recept" class="py-12 bg-gradient-to-b from-yellow-50 to-orange-50">
      <div class="container mx-auto px-4">
@@ -948,6 +1121,133 @@
       </div>
      </div>
     </section>
+    
+    <!-- Footer -->
+    <footer class="bg-gradient-to-b from-gray-100 to-gray-200 py-12 mt-20">
+     <div class="container mx-auto px-4">
+      <div class="text-center">
+       <h3 class="text-2xl font-bold text-gray-800 mb-4">GAG Recept Community</h3>
+       <p class="text-gray-600 mb-6">Gå med i tusentals spelare som bemästrar GAG-recept dagligen!</p>
+       <div class="flex justify-center gap-4 mb-8">
+        <a href="#" class="px-6 py-3 bg-primary-600 text-white rounded-lg hover:bg-primary-700 transition-colors">
+         Börja laga mat
+        </a>
+        <a href="#" class="px-6 py-3 bg-gray-600 text-white rounded-lg hover:bg-gray-700 transition-colors">
+         Se alla guider
+        </a>
+       </div>
+       <p class="text-sm text-gray-500">
+        © 2025 GAG Recipe Guide. Alla rättigheter förbehållna. | Inte associerad med Grow a Garden
+       </p>
+      </div>
+     </div>
+    </footer>
+   </main>
+
+   <!-- JavaScript for sidebar toggle -->
+   <script>
+    // Sidebar toggle functionality
+    const sideNav = document.getElementById('side-nav');
+    const overlay = document.getElementById('overlay');
+    const menuBtn = document.getElementById('menu-btn');
+    const sidebarToggle = document.getElementById('sidebar-toggle');
+    const desktopToggle = document.getElementById('desktop-toggle');
+    const toggleIcon = document.getElementById('toggle-icon');
+    const mainContent = document.getElementById('main-content');
+    
+    let isSidebarOpen = true;
+    
+    // Mobile menu toggle
+    function toggleMobileMenu() {
+     const isOpen = sideNav.style.transform === 'translateX(0px)';
+     sideNav.style.transform = isOpen ? 'translateX(-100%)' : 'translateX(0)';
+     overlay.classList.toggle('hidden');
+    }
+    
+    // Desktop sidebar toggle
+    function toggleDesktopSidebar() {
+     isSidebarOpen = !isSidebarOpen;
+     if (isSidebarOpen) {
+      sideNav.style.transform = 'translateX(0)';
+      mainContent.style.marginLeft = '18rem';
+      toggleIcon.style.transform = 'rotate(0deg)';
+     } else {
+      sideNav.style.transform = 'translateX(-100%)';
+      mainContent.style.marginLeft = '0';
+      toggleIcon.style.transform = 'rotate(180deg)';
+     }
+    }
+    
+    // Event listeners
+    if (menuBtn) menuBtn.addEventListener('click', toggleMobileMenu);
+    if (sidebarToggle) sidebarToggle.addEventListener('click', toggleMobileMenu);
+    if (overlay) overlay.addEventListener('click', toggleMobileMenu);
+    if (desktopToggle) desktopToggle.addEventListener('click', toggleDesktopSidebar);
+    
+    // Handle responsive behavior
+    function handleResize() {
+     if (window.innerWidth >= 1024) {
+      // Desktop
+      overlay.classList.add('hidden');
+      if (isSidebarOpen) {
+       sideNav.style.transform = 'translateX(0)';
+       mainContent.style.marginLeft = '18rem';
+      }
+     } else {
+      // Mobile
+      sideNav.style.transform = 'translateX(-100%)';
+      mainContent.style.marginLeft = '0';
+     }
+    }
+    
+    window.addEventListener('resize', handleResize);
+    handleResize(); // Initial check
+    
+    // Smooth scroll for navigation links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+     anchor.addEventListener('click', function (e) {
+      e.preventDefault();
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+       target.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+       });
+       // Close mobile menu if open
+       if (window.innerWidth < 1024 && sideNav.style.transform === 'translateX(0px)') {
+        toggleMobileMenu();
+       }
+      }
+     });
+    });
+    
+    // Active section highlighting
+    const sections = document.querySelectorAll('section[id]');
+    const navItems = document.querySelectorAll('.nav-item');
+    
+    function highlightActiveSection() {
+     const scrollPos = window.scrollY + 100;
+     
+     sections.forEach((section, index) => {
+      const top = section.offsetTop;
+      const height = section.offsetHeight;
+      
+      if (scrollPos >= top && scrollPos < top + height) {
+       navItems.forEach(item => item.classList.remove('active'));
+       const activeLink = document.querySelector(`a[href="#${section.id}"]`);
+       if (activeLink && activeLink.classList.contains('nav-item')) {
+        activeLink.classList.add('active');
+       }
+      }
+     });
+    }
+    
+    window.addEventListener('scroll', highlightActiveSection);
+    highlightActiveSection(); // Initial check
+   </script>
+  </div>
+ </body>
+</html>
     
     <!-- GAG Recipe Pro Tips Section -->
     <section class="py-12 bg-gradient-to-br from-green-50 to-white">
@@ -972,6 +1272,133 @@
      </div>
     </section>
     
+    <!-- Footer -->
+    <footer class="bg-gradient-to-b from-gray-100 to-gray-200 py-12 mt-20">
+     <div class="container mx-auto px-4">
+      <div class="text-center">
+       <h3 class="text-2xl font-bold text-gray-800 mb-4">GAG Recept Community</h3>
+       <p class="text-gray-600 mb-6">Gå med i tusentals spelare som bemästrar GAG-recept dagligen!</p>
+       <div class="flex justify-center gap-4 mb-8">
+        <a href="#" class="px-6 py-3 bg-primary-600 text-white rounded-lg hover:bg-primary-700 transition-colors">
+         Börja laga mat
+        </a>
+        <a href="#" class="px-6 py-3 bg-gray-600 text-white rounded-lg hover:bg-gray-700 transition-colors">
+         Se alla guider
+        </a>
+       </div>
+       <p class="text-sm text-gray-500">
+        © 2025 GAG Recipe Guide. Alla rättigheter förbehållna. | Inte associerad med Grow a Garden
+       </p>
+      </div>
+     </div>
+    </footer>
+   </main>
+
+   <!-- JavaScript for sidebar toggle -->
+   <script>
+    // Sidebar toggle functionality
+    const sideNav = document.getElementById('side-nav');
+    const overlay = document.getElementById('overlay');
+    const menuBtn = document.getElementById('menu-btn');
+    const sidebarToggle = document.getElementById('sidebar-toggle');
+    const desktopToggle = document.getElementById('desktop-toggle');
+    const toggleIcon = document.getElementById('toggle-icon');
+    const mainContent = document.getElementById('main-content');
+    
+    let isSidebarOpen = true;
+    
+    // Mobile menu toggle
+    function toggleMobileMenu() {
+     const isOpen = sideNav.style.transform === 'translateX(0px)';
+     sideNav.style.transform = isOpen ? 'translateX(-100%)' : 'translateX(0)';
+     overlay.classList.toggle('hidden');
+    }
+    
+    // Desktop sidebar toggle
+    function toggleDesktopSidebar() {
+     isSidebarOpen = !isSidebarOpen;
+     if (isSidebarOpen) {
+      sideNav.style.transform = 'translateX(0)';
+      mainContent.style.marginLeft = '18rem';
+      toggleIcon.style.transform = 'rotate(0deg)';
+     } else {
+      sideNav.style.transform = 'translateX(-100%)';
+      mainContent.style.marginLeft = '0';
+      toggleIcon.style.transform = 'rotate(180deg)';
+     }
+    }
+    
+    // Event listeners
+    if (menuBtn) menuBtn.addEventListener('click', toggleMobileMenu);
+    if (sidebarToggle) sidebarToggle.addEventListener('click', toggleMobileMenu);
+    if (overlay) overlay.addEventListener('click', toggleMobileMenu);
+    if (desktopToggle) desktopToggle.addEventListener('click', toggleDesktopSidebar);
+    
+    // Handle responsive behavior
+    function handleResize() {
+     if (window.innerWidth >= 1024) {
+      // Desktop
+      overlay.classList.add('hidden');
+      if (isSidebarOpen) {
+       sideNav.style.transform = 'translateX(0)';
+       mainContent.style.marginLeft = '18rem';
+      }
+     } else {
+      // Mobile
+      sideNav.style.transform = 'translateX(-100%)';
+      mainContent.style.marginLeft = '0';
+     }
+    }
+    
+    window.addEventListener('resize', handleResize);
+    handleResize(); // Initial check
+    
+    // Smooth scroll for navigation links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+     anchor.addEventListener('click', function (e) {
+      e.preventDefault();
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+       target.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+       });
+       // Close mobile menu if open
+       if (window.innerWidth < 1024 && sideNav.style.transform === 'translateX(0px)') {
+        toggleMobileMenu();
+       }
+      }
+     });
+    });
+    
+    // Active section highlighting
+    const sections = document.querySelectorAll('section[id]');
+    const navItems = document.querySelectorAll('.nav-item');
+    
+    function highlightActiveSection() {
+     const scrollPos = window.scrollY + 100;
+     
+     sections.forEach((section, index) => {
+      const top = section.offsetTop;
+      const height = section.offsetHeight;
+      
+      if (scrollPos >= top && scrollPos < top + height) {
+       navItems.forEach(item => item.classList.remove('active'));
+       const activeLink = document.querySelector(`a[href="#${section.id}"]`);
+       if (activeLink && activeLink.classList.contains('nav-item')) {
+        activeLink.classList.add('active');
+       }
+      }
+     });
+    }
+    
+    window.addEventListener('scroll', highlightActiveSection);
+    highlightActiveSection(); // Initial check
+   </script>
+  </div>
+ </body>
+</html>
+    
     <!-- GAG Recipes Section -->
     <section id="recept" class="py-12 bg-gradient-to-b from-yellow-50 to-orange-50">
      <div class="container mx-auto px-4">
@@ -1157,3 +1584,130 @@
       </div>
      </div>
     </section>
+    
+    <!-- Footer -->
+    <footer class="bg-gradient-to-b from-gray-100 to-gray-200 py-12 mt-20">
+     <div class="container mx-auto px-4">
+      <div class="text-center">
+       <h3 class="text-2xl font-bold text-gray-800 mb-4">GAG Recept Community</h3>
+       <p class="text-gray-600 mb-6">Gå med i tusentals spelare som bemästrar GAG-recept dagligen!</p>
+       <div class="flex justify-center gap-4 mb-8">
+        <a href="#" class="px-6 py-3 bg-primary-600 text-white rounded-lg hover:bg-primary-700 transition-colors">
+         Börja laga mat
+        </a>
+        <a href="#" class="px-6 py-3 bg-gray-600 text-white rounded-lg hover:bg-gray-700 transition-colors">
+         Se alla guider
+        </a>
+       </div>
+       <p class="text-sm text-gray-500">
+        © 2025 GAG Recipe Guide. Alla rättigheter förbehållna. | Inte associerad med Grow a Garden
+       </p>
+      </div>
+     </div>
+    </footer>
+   </main>
+
+   <!-- JavaScript for sidebar toggle -->
+   <script>
+    // Sidebar toggle functionality
+    const sideNav = document.getElementById('side-nav');
+    const overlay = document.getElementById('overlay');
+    const menuBtn = document.getElementById('menu-btn');
+    const sidebarToggle = document.getElementById('sidebar-toggle');
+    const desktopToggle = document.getElementById('desktop-toggle');
+    const toggleIcon = document.getElementById('toggle-icon');
+    const mainContent = document.getElementById('main-content');
+    
+    let isSidebarOpen = true;
+    
+    // Mobile menu toggle
+    function toggleMobileMenu() {
+     const isOpen = sideNav.style.transform === 'translateX(0px)';
+     sideNav.style.transform = isOpen ? 'translateX(-100%)' : 'translateX(0)';
+     overlay.classList.toggle('hidden');
+    }
+    
+    // Desktop sidebar toggle
+    function toggleDesktopSidebar() {
+     isSidebarOpen = !isSidebarOpen;
+     if (isSidebarOpen) {
+      sideNav.style.transform = 'translateX(0)';
+      mainContent.style.marginLeft = '18rem';
+      toggleIcon.style.transform = 'rotate(0deg)';
+     } else {
+      sideNav.style.transform = 'translateX(-100%)';
+      mainContent.style.marginLeft = '0';
+      toggleIcon.style.transform = 'rotate(180deg)';
+     }
+    }
+    
+    // Event listeners
+    if (menuBtn) menuBtn.addEventListener('click', toggleMobileMenu);
+    if (sidebarToggle) sidebarToggle.addEventListener('click', toggleMobileMenu);
+    if (overlay) overlay.addEventListener('click', toggleMobileMenu);
+    if (desktopToggle) desktopToggle.addEventListener('click', toggleDesktopSidebar);
+    
+    // Handle responsive behavior
+    function handleResize() {
+     if (window.innerWidth >= 1024) {
+      // Desktop
+      overlay.classList.add('hidden');
+      if (isSidebarOpen) {
+       sideNav.style.transform = 'translateX(0)';
+       mainContent.style.marginLeft = '18rem';
+      }
+     } else {
+      // Mobile
+      sideNav.style.transform = 'translateX(-100%)';
+      mainContent.style.marginLeft = '0';
+     }
+    }
+    
+    window.addEventListener('resize', handleResize);
+    handleResize(); // Initial check
+    
+    // Smooth scroll for navigation links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+     anchor.addEventListener('click', function (e) {
+      e.preventDefault();
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+       target.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+       });
+       // Close mobile menu if open
+       if (window.innerWidth < 1024 && sideNav.style.transform === 'translateX(0px)') {
+        toggleMobileMenu();
+       }
+      }
+     });
+    });
+    
+    // Active section highlighting
+    const sections = document.querySelectorAll('section[id]');
+    const navItems = document.querySelectorAll('.nav-item');
+    
+    function highlightActiveSection() {
+     const scrollPos = window.scrollY + 100;
+     
+     sections.forEach((section, index) => {
+      const top = section.offsetTop;
+      const height = section.offsetHeight;
+      
+      if (scrollPos >= top && scrollPos < top + height) {
+       navItems.forEach(item => item.classList.remove('active'));
+       const activeLink = document.querySelector(`a[href="#${section.id}"]`);
+       if (activeLink && activeLink.classList.contains('nav-item')) {
+        activeLink.classList.add('active');
+       }
+      }
+     });
+    }
+    
+    window.addEventListener('scroll', highlightActiveSection);
+    highlightActiveSection(); // Initial check
+   </script>
+  </div>
+ </body>
+</html>
