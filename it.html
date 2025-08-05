@@ -451,9 +451,21 @@
      </div>
      
      <div class="space-y-2">
-      <a href="#come-fare-torta" class="nav-item flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-white/10 transition-colors">
-       <span class="text-xl">🍰</span>
-       <span>Torta Risotta</span>
+      <a href="#recipes" class="nav-item flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-white/10 transition-colors">
+       <span class="text-xl">📋</span>
+       <span>Tutte le Ricette</span>
+      </a>
+      <a href="#come-preparare-burger" class="nav-item flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-white/10 transition-colors">
+       <span class="text-xl">🍔</span>
+       <span>Come Preparare</span>
+      </a>
+      <a href="#recipe-tier-list" class="nav-item flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-white/10 transition-colors">
+       <span class="text-xl">🏆</span>
+       <span>Classifica Ricette</span>
+      </a>
+      <a href="#faq" class="nav-item flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-white/10 transition-colors">
+       <span class="text-xl">❓</span>
+       <span>FAQ</span>
       </a>
      </div>
     </div>
@@ -478,13 +490,1409 @@
      </div>
     </section>
 
-    <section class="py-12 bg-gradient-to-br from-green-50 to-white">
-     <div class="container mx-auto px-4">
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-      </div>
+    <div class="container mx-auto px-4 py-8 space-y-12">
+     <div class="space-y-8">
+      <section class="py-8" id="recipes">
+       <h2 class="text-3xl font-bold text-center mb-8 text-gray-800">
+        Elenco Completo di Tutte le Ricette GAG - Padroneggia Ogni Ricetta GAG!
+       </h2>
+       <div class="mb-6 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <label class="text-gray-900 font-medium text-sm">
+         Filtro Rapido:
+        </label>
+        <button aria-autocomplete="none" aria-controls="radix-:Rkhkvfafcq:" aria-expanded="false" class="flex h-10 items-center justify-between rounded-md border px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 [&amp;&gt;span]:line-clamp-1 w-full sm:w-[280px] bg-white border-green-200 text-gray-900 shadow-md hover:shadow-lg" data-state="closed" dir="ltr" role="combobox" type="button">
+         <span style="pointer-events:none">Tutte le Ricette</span>
+         <svg aria-hidden="true" class="lucide lucide-chevron-down h-4 w-4 opacity-50" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+          <path d="m6 9 6 6 6-6">
+          </path>
+         </svg>
+        </button>
+        <select aria-hidden="true" style="position:absolute;border:0;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0, 0, 0, 0);white-space:nowrap;word-wrap:normal" tabindex="-1">
+        </select>
+       </div>
+       <div class="flex flex-wrap justify-center gap-4">
+        <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 h-10 px-4 py-2 transition-all duration-200" style="background: var(--primary-500); color: var(--text-on-primary)">
+         Tutte le Ricette GAG
+        </button>
+        <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 border h-10 px-4 py-2 transition-all duration-200 bg-white border-gray-300 text-gray-800 hover:bg-gray-50 hover:text-gray-800 shadow-md hover:shadow-lg">
+         Ricette GAG Facili (≤ 5 min)
+        </button>
+        <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 border h-10 px-4 py-2 transition-all duration-200 bg-white border-gray-300 text-gray-800 hover:bg-gray-50 hover:text-gray-800 shadow-md hover:shadow-lg">
+         Ricette GAG Medie (6-7 min)
+        </button>
+        <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 border h-10 px-4 py-2 transition-all duration-200 bg-white border-gray-300 text-gray-800 hover:bg-gray-50 hover:text-gray-800 shadow-md hover:shadow-lg">
+         Ricette GAG Difficili (&gt; 7 min)
+        </button>
+       </div>
+      </section>
+      <section class="py-8">
+       <div class="text-center mb-6">
+        <p class="text-gray-800">
+         Mostrando
+         <!-- -->
+         11
+         <!-- -->
+         fantastiche ricette GAG per la tua collezione di ricette GAG!
+         <!-- -->
+        </p>
+       </div>
+       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Burger Recipe Card -->
+        <div class="rounded-lg p-6 transition-all duration-200 relative overflow-hidden" style="background: var(--bg-surface); box-shadow: var(--shadow-md); border: 1px solid var(--recipe-meat-border);">
+         <div class="absolute top-3 right-3 flex gap-2">
+          <span class="text-xs px-2 py-1 rounded-full font-medium" style="background: var(--error); color: white;">Difficile</span>
+          <span class="text-xs px-2 py-1 rounded-full font-medium" style="background: var(--recipe-dessert); color: white;">Popolare</span>
+         </div>
+         <div class="flex items-center justify-between mb-4">
+          <h3 class="text-xl font-bold text-gray-800">
+           Burger
+          </h3>
+          <div class="flex items-center gap-2 flex-wrap mt-8">
+           <div class="flex items-center gap-1 text-gray-800">
+            <svg class="lucide lucide-clock h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+             <circle cx="12" cy="12" r="10">
+             </circle>
+             <polyline points="12 6 12 12 16 14">
+             </polyline>
+            </svg>
+            <span class="text-sm">
+             10 min
+            </span>
+           </div>
+          </div>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-rare font-semibold mb-2">
+           Ricetta GAG Leggendaria:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Pepe + 1x Mais + 1x Pomodoro
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-epic font-semibold mb-2">
+           Ricetta GAG Mitica:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Pepe + 1x Mais + 1x Pomodoro + 1x Fiore di Osso + 1x Gambo di Fagiolo
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-rare font-semibold mb-2">
+           Ricetta GAG Divina:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            3x Fiore di Osso + 1x Mais + 1x Pomodoro
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-epic font-semibold mb-2">
+           Ricetta GAG Prismatica:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Mais Violetto + 1x Pomodoro + 3x Fiore di Osso
+           </li>
+          </ul>
+         </div>
+         <div class="flex items-center gap-3 mb-4 flex-wrap">
+          <div class="flex items-center gap-2">
+           <div class="w-4 h-4 rounded-full border border-gray-600" style="background: var(--recipe-meat)">
+           </div>
+           <span class="text-gray-900 text-sm">
+            Marrone
+           </span>
+          </div>
+          <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 text-gray-800 border-gray-300 text-xs">
+           Prismatico Disponibile
+          </div>
+         </div>
+         <div class="mt-4 pt-4 border-t border-gray-200">
+          <a class="inline-flex items-center gap-2 px-4 py-2 rounded-lg transition-all duration-200 text-sm font-medium" style="background: var(--accent-100); color: var(--accent-700); border: 1px solid var(--accent-200);" onmouseover="this.style.background='var(--accent-200)'; this.style.borderColor='var(--accent-300)';" onmouseout="this.style.background='var(--accent-100)'; this.style.borderColor='var(--accent-200)';" href="#come-preparare-burger">
+           <span>
+            📖
+           </span>
+           Visualizza Guida Dettagliata di Cottura
+           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path d="M13 7l5 5-5 5M6 12h12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+            </path>
+           </svg>
+          </a>
+         </div>
+        </div>
+
+        <!-- Sushi Recipe Card -->
+        <div class="rounded-lg p-6 transition-all duration-200 relative overflow-hidden" style="background: var(--bg-surface); box-shadow: var(--shadow-lg); border: 2px solid var(--recipe-seafood-border);">
+         <div class="absolute top-3 right-3 flex gap-2">
+          <span class="text-xs px-2 py-1 rounded-full font-medium" style="background: var(--warning); color: white;">Medio</span>
+          <span class="text-xs px-2 py-1 rounded-full font-medium" style="background: var(--accent-500); color: white;">Più Cercato</span>
+         </div>
+         <div class="flex items-center justify-between mb-4">
+          <h3 class="text-xl font-bold text-gray-800">
+           Sushi
+          </h3>
+          <div class="flex items-center gap-2 flex-wrap mt-8">
+           <div class="flex items-center gap-1 text-gray-800">
+            <svg class="lucide lucide-clock h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+             <circle cx="12" cy="12" r="10">
+             </circle>
+             <polyline points="12 6 12 12 16 14">
+             </polyline>
+            </svg>
+            <span class="text-sm">
+             7 min
+            </span>
+           </div>
+           <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent hover:bg-primary/80 bg-red-500 text-gray-900 text-xs">
+            <svg class="lucide lucide-flame h-3 w-3 mr-1" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+             <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z">
+             </path>
+            </svg>
+            Più Cercato
+           </div>
+          </div>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-gray-800 font-semibold mb-2">
+           Ricetta GAG Normale:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            4x Bambù + 1x Mais
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-rare font-semibold mb-2">
+           Ricetta GAG Leggendaria:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Pepe + 1x Cocco + 1x Bambù + 1x Mais
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-epic font-semibold mb-2">
+           Ricetta GAG Mitica:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            3x Mele Zuccherate + 1x Bambù + 1x Mais
+           </li>
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            2x Bambù + 2x Fiore di Osso + 1x Mais
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-rare font-semibold mb-2">
+           Ricetta GAG Divina:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            3x Fiore di Osso + 1x Bambù + 1x Mais
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-epic font-semibold mb-2">
+           Ricetta GAG Prismatica:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            Da Determinare
+           </li>
+          </ul>
+         </div>
+         <div class="flex items-center gap-3 mb-4 flex-wrap">
+          <div class="flex items-center gap-2">
+           <div class="w-4 h-4 rounded-full border border-gray-600" style="background: var(--recipe-drink)">
+           </div>
+           <span class="text-gray-900 text-sm">
+            Turchese
+           </span>
+          </div>
+          <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 text-gray-800 border-gray-300 text-xs">
+           Divino Disponibile (Prismatico Da Determinare)
+          </div>
+         </div>
+         <div class="bg-blue-100 border border-blue-400 rounded-lg p-3">
+          <p class="text-blue-700 text-sm">
+           💡
+           <!-- -->
+           Hai bisogno di Bambù! Molti giocatori non lo hanno pronto.
+          </p>
+         </div>
+         <div class="mt-4 pt-4 border-t border-gray-200">
+          <a class="inline-flex items-center gap-2 px-4 py-2 btn-secondary-ghost rounded-lg transition-all duration-200 text-sm font-medium" href="#come-preparare-sushi">
+           <span>
+            📖
+           </span>
+           Visualizza Guida Dettagliata di Cottura
+           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path d="M13 7l5 5-5 5M6 12h12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+            </path>
+           </svg>
+          </a>
+         </div>
+        </div>
+
+        <!-- Cake Recipe Card -->
+        <div class="bg-white rounded-lg p-6 shadow-lg border border-gray-200 hover:border-gray-400 transition-all duration-200">
+         <div class="flex items-center justify-between mb-4">
+          <h3 class="text-xl font-bold text-gray-800">
+           Torta
+          </h3>
+          <div class="flex items-center gap-2 flex-wrap">
+           <div class="flex items-center gap-1 text-gray-800">
+            <svg class="lucide lucide-clock h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+             <circle cx="12" cy="12" r="10">
+             </circle>
+             <polyline points="12 6 12 12 16 14">
+             </polyline>
+            </svg>
+            <span class="text-sm">
+             8 min
+            </span>
+           </div>
+          </div>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-common font-semibold mb-2">
+           Ricetta GAG Non Comune:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            2x Mais + 2x Fragola
+           </li>
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            2x Mirtillo + 1x Mais + 1x Pomodoro
+           </li>
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            2x Mais + 2x Anguria
+           </li>
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Zucca + 1x Pigna Gigante + 1x Mais + 1x Mela
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-blue-400 font-semibold mb-2">
+           Ricetta GAG Rara:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Mirtillo + 1x Uva + 1x Mela + 1x Mais
+           </li>
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            2x Banana + 2x Fragola + 1x Zucca
+           </li>
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Giglio di Brace + 2x Pesca
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-rare font-semibold mb-2">
+           Ricetta GAG Leggendaria:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            2x Kiwi + 2x Banana
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-epic font-semibold mb-2">
+           Ricetta GAG Mitica:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            2x Mela Zuccherata + 2x Mais
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-rare font-semibold mb-2">
+           Ricetta GAG Divina:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Banana + 1x Kiwi + 3x Fiore di Osso
+           </li>
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            4x Mela Zuccherata + 1x Mais
+           </li>
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            4x Fragola Antica + 1x Mais
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-epic font-semibold mb-2">
+           Ricetta GAG Prismatica:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            3x Fiore di Osso + 1x Mela Zuccherata + 1x Banana
+           </li>
+          </ul>
+         </div>
+         <div class="flex items-center gap-3 mb-4 flex-wrap">
+          <div class="flex items-center gap-2">
+           <div class="w-4 h-4 rounded-full border border-gray-600 bg-recipe-golden">
+           </div>
+           <span class="text-gray-900 text-sm">
+            Giallo Torta
+           </span>
+          </div>
+          <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 text-gray-800 border-gray-300 text-xs">
+           Prismatico Disponibile
+          </div>
+         </div>
+         <div class="mt-4 pt-4 border-t border-gray-200">
+          <a class="inline-flex items-center gap-2 px-4 py-2 btn-secondary-ghost rounded-lg transition-all duration-200 text-sm font-medium" href="#come-preparare-torta">
+           <span>
+            📖
+           </span>
+           Visualizza Guida Dettagliata di Cottura
+           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path d="M13 7l5 5-5 5M6 12h12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+            </path>
+           </svg>
+          </a>
+         </div>
+        </div>
+
+        <!-- Pizza Recipe Card -->
+        <div class="bg-white rounded-lg p-6 shadow-lg border border-blue-300 hover:border-blue-500 transition-all duration-200 ring-2 ring-blue-400 relative overflow-hidden group hover:shadow-xl hover:shadow-blue-400/20">
+         <div class="absolute top-3 right-3 flex gap-2">
+          <span class="bg-green-500 text-gray-900 text-xs px-2 py-1 rounded-full font-medium">Facile</span>
+          <span class="bg-gradient-to-r from-blue-600 to-purple-600 text-gray-900 text-xs px-2 py-1 rounded-full font-medium">Tendenza</span>
+         </div>
+         <div class="flex items-center justify-between mb-4">
+          <h3 class="text-xl font-bold text-gray-800">
+           Pizza
+          </h3>
+          <div class="flex items-center gap-2 flex-wrap mt-8">
+           <div class="flex items-center gap-1 text-gray-800">
+            <svg class="lucide lucide-clock h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+             <circle cx="12" cy="12" r="10">
+             </circle>
+             <polyline points="12 6 12 12 16 14">
+             </polyline>
+            </svg>
+            <span class="text-sm">
+             7 min
+            </span>
+           </div>
+           <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent hover:bg-primary/80 bg-orange-500 text-gray-900 text-xs">
+            <svg class="lucide lucide-flame h-3 w-3 mr-1" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+             <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z">
+             </path>
+            </svg>
+            Popolare
+           </div>
+          </div>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-blue-400 font-semibold mb-2">
+           Ricetta GAG Rara:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Banana + 1x Pomodoro
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-rare font-semibold mb-2">
+           Ricetta GAG Leggendaria:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            2x Mais + 2x Mela + 1x Pepe
+           </li>
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Cactus + 1x Mais + 1x Cocco
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-epic font-semibold mb-2">
+           Ricetta GAG Mitica:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Pomodoro + 1x Mais + 1x Pepe + 2x Mela Zuccherata
+           </li>
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Pigna Gigante + 1x Mais + 1x Mela + 1x Fungo + 1x Pepe
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-rare font-semibold mb-2">
+           Ricetta GAG Divina:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Mela Zuccherata + 1x Fiore di Osso + 1x Mais
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-epic font-semibold mb-2">
+           Ricetta GAG Pizza Prismatica:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Gambo di Fagiolo + 1x Banana + 3x Fiore di Osso
+           </li>
+          </ul>
+         </div>
+         <div class="flex items-center gap-3 mb-4 flex-wrap">
+          <div class="flex items-center gap-2">
+           <div class="w-4 h-4 rounded-full border border-gray-600" style="background: var(--secondary-500)">
+           </div>
+           <span class="text-gray-900 text-sm">
+            Rosso Pomodoro
+           </span>
+          </div>
+          <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 text-gray-800 border-gray-300 text-xs">
+           Prismatico Disponibile
+          </div>
+         </div>
+         <div class="bg-blue-100 border border-blue-400 rounded-lg p-3">
+          <p class="text-blue-700 text-sm">
+           💡
+           <!-- -->
+           La Pizza Prismatica dà le migliori ricompense!
+          </p>
+         </div>
+         <div class="mt-4 pt-4 border-t border-gray-200">
+          <a class="inline-flex items-center gap-2 px-4 py-2 btn-secondary-ghost rounded-lg transition-all duration-200 text-sm font-medium" href="#come-preparare-pizza">
+           <span>
+            📖
+           </span>
+           Visualizza Guida Dettagliata di Cottura
+           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path d="M13 7l5 5-5 5M6 12h12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+            </path>
+           </svg>
+          </a>
+         </div>
+        </div>
+
+        <!-- Ice Cream Recipe Card -->
+        <div class="bg-white rounded-lg p-6 shadow-lg border border-gray-200 hover:border-gray-400 transition-all duration-200">
+         <div class="flex items-center justify-between mb-4">
+          <h3 class="text-xl font-bold text-gray-800">
+           Gelato
+          </h3>
+          <div class="flex items-center gap-2 flex-wrap">
+           <div class="flex items-center gap-1 text-gray-800">
+            <svg class="lucide lucide-clock h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+             <circle cx="12" cy="12" r="10">
+             </circle>
+             <polyline points="12 6 12 12 16 14">
+             </polyline>
+            </svg>
+            <span class="text-sm">
+             5 min
+            </span>
+           </div>
+          </div>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-common font-semibold mb-2">
+           Ricetta GAG Non Comune:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Mirtillo + 1x Mais
+           </li>
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Fragola + 1x Mais
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-rare font-semibold mb-2">
+           Ricetta GAG Leggendaria:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            2x Banana
+           </li>
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Ananas + 1x Mais
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-epic font-semibold mb-2">
+           Ricetta GAG Mitica:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Banana + 1x Mela Zuccherata
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-rare font-semibold mb-2">
+           Ricetta GAG Divina:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            3x Mela Zuccherata + 1x Mais
+           </li>
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Pomodoro + 1x Fiore di Osso + 1x Mela Zuccherata
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-epic font-semibold mb-2">
+           Ricetta GAG Prismatica:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Glassa di Zucchero + 1x Mela Zuccherata + 3x Fiore di Osso
+           </li>
+          </ul>
+         </div>
+         <div class="flex items-center gap-3 mb-4 flex-wrap">
+          <div class="flex items-center gap-2">
+           <div class="w-4 h-4 rounded-full border border-gray-600" style="background: var(--recipe-dessert)">
+           </div>
+           <span class="text-gray-900 text-sm">
+            Azzurro Chiaro
+           </span>
+          </div>
+          <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 text-gray-800 border-gray-300 text-xs">
+           Prismatico Disponibile
+          </div>
+         </div>
+         <div class="mt-4 pt-4 border-t border-gray-200">
+          <a class="inline-flex items-center gap-2 px-4 py-2 btn-secondary-ghost rounded-lg transition-all duration-200 text-sm font-medium" href="#come-preparare-gelato">
+           <span>
+            📖
+           </span>
+           Visualizza Guida Dettagliata di Cottura
+           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path d="M13 7l5 5-5 5M6 12h12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+            </path>
+           </svg>
+          </a>
+         </div>
+        </div>
+
+        <!-- Waffle Recipe Card -->
+        <div class="bg-white rounded-lg p-6 shadow-lg border border-gray-200 hover:border-gray-400 transition-all duration-200">
+         <div class="flex items-center justify-between mb-4">
+          <h3 class="text-xl font-bold text-gray-800">
+           Waffle
+          </h3>
+          <div class="flex items-center gap-2 flex-wrap">
+           <div class="flex items-center gap-1 text-gray-800">
+            <svg class="lucide lucide-clock h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+             <circle cx="12" cy="12" r="10">
+             </circle>
+             <polyline points="12 6 12 12 16 14">
+             </polyline>
+            </svg>
+            <span class="text-sm">
+             6 min
+            </span>
+           </div>
+          </div>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-gray-800 font-semibold mb-2">
+           Ricetta GAG Normale:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Fragola + 1x Cocco
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-rare font-semibold mb-2">
+           Ricetta GAG Leggendaria:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Mela Zuccherata + 1x Anguria + 1x Mais + 1x Glassa di Zucchero
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-epic font-semibold mb-2">
+           Ricetta GAG Mitica:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            2x Mela Zuccherata + 1x Ananas + 1x Glassa di Zucchero
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-rare font-semibold mb-2">
+           Ricetta GAG Divina:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            2x Banana + 1x Fiore di Osso + 1x Mela Zuccherata
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-epic font-semibold mb-2">
+           Ricetta GAG Prismatica:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Mela Zuccherata + 3x Fiore di Osso + 1x Glassa di Zucchero
+           </li>
+          </ul>
+         </div>
+         <div class="flex items-center gap-3 mb-4 flex-wrap">
+          <div class="flex items-center gap-2">
+           <div class="w-4 h-4 rounded-full border border-gray-600" style="background: var(--recipe-veg)">
+           </div>
+           <span class="text-gray-900 text-sm">
+            Verde
+           </span>
+          </div>
+          <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 text-gray-800 border-gray-300 text-xs">
+           Prismatico Disponibile
+          </div>
+         </div>
+         <div class="mt-4 pt-4 border-t border-gray-200">
+          <a class="inline-flex items-center gap-2 px-4 py-2 btn-secondary-ghost rounded-lg transition-all duration-200 text-sm font-medium" href="#come-preparare-waffle">
+           <span>
+            📖
+           </span>
+           Visualizza Guida Dettagliata di Cottura
+           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path d="M13 7l5 5-5 5M6 12h12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+            </path>
+           </svg>
+          </a>
+         </div>
+        </div>
+
+        <!-- Salad Recipe Card -->
+        <div class="bg-white rounded-lg p-6 shadow-lg border border-gray-200 hover:border-gray-400 transition-all duration-200">
+         <div class="flex items-center justify-between mb-4">
+          <h3 class="text-xl font-bold text-gray-800">
+           Insalata
+          </h3>
+          <div class="flex items-center gap-2 flex-wrap">
+           <div class="flex items-center gap-1 text-gray-800">
+            <svg class="lucide lucide-clock h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+             <circle cx="12" cy="12" r="10">
+             </circle>
+             <polyline points="12 6 12 12 16 14">
+             </polyline>
+            </svg>
+            <span class="text-sm">
+             5 min
+            </span>
+           </div>
+          </div>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-common font-semibold mb-2">
+           Ricetta GAG Non Comune:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            2x Pomodoro
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-blue-400 font-semibold mb-2">
+           Ricetta GAG Rara:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            5x Pomodoro
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-rare font-semibold mb-2">
+           Ricetta GAG Leggendaria:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            2x Banana di Sangue + 2x Pomodoro
+           </li>
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Bambù + 1x Mango + 1x Ananas + 1x Pomodoro + 1x Gambo di Fagiolo
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-epic font-semibold mb-2">
+           Ricetta GAG Mitica:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Pomodoro + 1x Pigna Gigante
+           </li>
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            2x Mela Zuccherata + 1x Pepe + 1x Pomodoro
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-rare font-semibold mb-2">
+           Ricetta GAG Divina:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            4x Gambo di Fagiolo + 1x Pomodoro
+           </li>
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            2x Fiore di Osso + 1x Ananas + 1x Pepe + 1x Pomodoro
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-epic font-semibold mb-2">
+           Ricetta GAG Prismatica:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Pomodoro + 4x Fiore di Osso
+           </li>
+          </ul>
+         </div>
+         <div class="flex items-center gap-3 mb-4 flex-wrap">
+          <div class="flex items-center gap-2">
+           <div class="w-4 h-4 rounded-full border border-gray-600" style="background: var(--recipe-veg)">
+           </div>
+           <span class="text-gray-900 text-sm">
+            Rosso
+           </span>
+          </div>
+          <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 text-gray-800 border-gray-300 text-xs">
+           Prismatico Disponibile
+          </div>
+         </div>
+         <div class="mt-4 pt-4 border-t border-gray-200">
+          <a class="inline-flex items-center gap-2 px-4 py-2 btn-secondary-ghost rounded-lg transition-all duration-200 text-sm font-medium" href="#come-preparare-insalata">
+           <span>
+            📖
+           </span>
+           Visualizza Guida Dettagliata di Cottura
+           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path d="M13 7l5 5-5 5M6 12h12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+            </path>
+           </svg>
+          </a>
+         </div>
+        </div>
+
+        <!-- Sandwich Recipe Card -->
+        <div class="bg-white rounded-lg p-6 shadow-lg border border-gray-200 hover:border-gray-400 transition-all duration-200">
+         <div class="flex items-center justify-between mb-4">
+          <h3 class="text-xl font-bold text-gray-800">
+           Panino
+          </h3>
+          <div class="flex items-center gap-2 flex-wrap">
+           <div class="flex items-center gap-1 text-gray-800">
+            <svg class="lucide lucide-clock h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+             <circle cx="12" cy="12" r="10">
+             </circle>
+             <polyline points="12 6 12 12 16 14">
+             </polyline>
+            </svg>
+            <span class="text-sm">
+             6 min
+            </span>
+           </div>
+          </div>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-gray-800 font-semibold mb-2">
+           Ricetta GAG Normale:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            2x Pomodoro + 1x Mais
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-rare font-semibold mb-2">
+           Ricetta GAG Leggendaria:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Cacao + 1x Pomodoro + 1x Mais
+           </li>
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Pomodoro + 1x Mais + 1x Fragola Antica
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-epic font-semibold mb-2">
+           Ricetta GAG Mitica:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            2x Pigna Gigante + 1x Pomodoro + 1x Mais
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-rare font-semibold mb-2">
+           Ricetta GAG Divina:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            3x Fiore di Osso + 1x Pomodoro + 1x Mais
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-epic font-semibold mb-2">
+           Ricetta GAG Prismatica:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Pomodoro + 1x Banana + 3x Fiore di Osso
+           </li>
+          </ul>
+         </div>
+         <div class="flex items-center gap-3 mb-4 flex-wrap">
+          <div class="flex items-center gap-2">
+           <div class="w-4 h-4 rounded-full border border-gray-600" style="background: var(--secondary-500)">
+           </div>
+           <span class="text-gray-900 text-sm">
+            Arancione
+           </span>
+          </div>
+          <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 text-gray-800 border-gray-300 text-xs">
+           Prismatico Disponibile
+          </div>
+         </div>
+         <div class="mt-4 pt-4 border-t border-gray-200">
+          <a class="inline-flex items-center gap-2 px-4 py-2 btn-secondary-ghost rounded-lg transition-all duration-200 text-sm font-medium" href="#come-preparare-panino">
+           <span>
+            📖
+           </span>
+           Visualizza Guida Dettagliata di Cottura
+           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path d="M13 7l5 5-5 5M6 12h12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+            </path>
+           </svg>
+          </a>
+         </div>
+        </div>
+
+        <!-- Pie Recipe Card -->
+        <div class="bg-white rounded-lg p-6 shadow-lg border border-gray-200 hover:border-gray-400 transition-all duration-200">
+         <div class="flex items-center justify-between mb-4">
+          <h3 class="text-xl font-bold text-gray-800">
+           Torta Salata
+          </h3>
+          <div class="flex items-center gap-2 flex-wrap">
+           <div class="flex items-center gap-1 text-gray-800">
+            <svg class="lucide lucide-clock h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+             <circle cx="12" cy="12" r="10">
+             </circle>
+             <polyline points="12 6 12 12 16 14">
+             </polyline>
+            </svg>
+            <span class="text-sm">
+             7 min
+            </span>
+           </div>
+          </div>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-gray-800 font-semibold mb-2">
+           Ricetta GAG Normale:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Mais + 1x Zucca
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-rare font-semibold mb-2">
+           Ricetta GAG Leggendaria:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Mais + 1x Cocco
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-epic font-semibold mb-2">
+           Ricetta GAG Mitica:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Mela + 1x Zucca
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-rare font-semibold mb-2">
+           Ricetta GAG Divina:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Cocco + 1x Gambo di Fagiolo
+           </li>
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Cocco + 1x Pepe + 2x Fragola Antica + 1x Bacca Celeste
+           </li>
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            3x Mela Zuccherata + 1x Zucca
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-epic font-semibold mb-2">
+           Ricetta GAG Prismatica:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Zucca + 4x Fiore di Osso
+           </li>
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Cocco + 2x Fiore di Osso
+           </li>
+          </ul>
+         </div>
+         <div class="flex items-center gap-3 mb-4 flex-wrap">
+          <div class="flex items-center gap-2">
+           <div class="w-4 h-4 rounded-full border border-gray-600" style="background: var(--recipe-dessert)">
+           </div>
+           <span class="text-gray-900 text-sm">
+            Dorato
+           </span>
+          </div>
+          <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 text-gray-800 border-gray-300 text-xs">
+           Prismatico Disponibile
+          </div>
+         </div>
+         <div class="mt-4 pt-4 border-t border-gray-200">
+          <a class="inline-flex items-center gap-2 px-4 py-2 btn-secondary-ghost rounded-lg transition-all duration-200 text-sm font-medium" href="#come-preparare-torta-salata">
+           <span>
+            📖
+           </span>
+           Visualizza Guida Dettagliata di Cottura
+           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path d="M13 7l5 5-5 5M6 12h12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+            </path>
+           </svg>
+          </a>
+         </div>
+        </div>
+
+        <!-- Hot Dog Recipe Card -->
+        <div class="bg-white rounded-lg p-6 shadow-lg border border-gray-200 hover:border-gray-400 transition-all duration-200">
+         <div class="flex items-center justify-between mb-4">
+          <h3 class="text-xl font-bold text-gray-800">
+           Hot Dog
+          </h3>
+          <div class="flex items-center gap-2 flex-wrap">
+           <div class="flex items-center gap-1 text-gray-800">
+            <svg class="lucide lucide-clock h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+             <circle cx="12" cy="12" r="10">
+             </circle>
+             <polyline points="12 6 12 12 16 14">
+             </polyline>
+            </svg>
+            <span class="text-sm">
+             6 min
+            </span>
+           </div>
+          </div>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-gray-800 font-semibold mb-2">
+           Ricetta GAG Normale:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Banana + 1x Pepe
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-rare font-semibold mb-2">
+           Ricetta GAG Leggendaria:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Banana + 1x Mais + 1x Pomodoro
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-epic font-semibold mb-2">
+           Ricetta GAG Mitica:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Banana + 1x Pepe + 1x Mela Zuccherata
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-rare font-semibold mb-2">
+           Ricetta GAG Divina:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Banana + 1x Pepe + 2x Fiore di Osso
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-epic font-semibold mb-2">
+           Ricetta GAG Prismatica:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Banana + 1x Pepe + 3x Fiore di Osso
+           </li>
+          </ul>
+         </div>
+         <div class="flex items-center gap-3 mb-4 flex-wrap">
+          <div class="flex items-center gap-2">
+           <div class="w-4 h-4 rounded-full border border-gray-600" style="background: var(--recipe-meat)">
+           </div>
+           <span class="text-gray-900 text-sm">
+            Marrone
+           </span>
+          </div>
+          <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 text-gray-800 border-gray-300 text-xs">
+           Prismatico Disponibile
+          </div>
+         </div>
+         <div class="mt-4 pt-4 border-t border-gray-200">
+          <a class="inline-flex items-center gap-2 px-4 py-2 btn-secondary-ghost rounded-lg transition-all duration-200 text-sm font-medium" href="#come-preparare-hot-dog">
+           <span>
+            📖
+           </span>
+           Visualizza Guida Dettagliata di Cottura
+           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path d="M13 7l5 5-5 5M6 12h12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+            </path>
+           </svg>
+          </a>
+         </div>
+        </div>
+
+        <!-- Donut Recipe Card -->
+        <div class="bg-white rounded-lg p-6 shadow-lg border border-gray-200 hover:border-gray-400 transition-all duration-200">
+         <div class="flex items-center justify-between mb-4">
+          <h3 class="text-xl font-bold text-gray-800">
+           Ciambella
+          </h3>
+          <div class="flex items-center gap-2 flex-wrap">
+           <div class="flex items-center gap-1 text-gray-800">
+            <svg class="lucide lucide-clock h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+             <circle cx="12" cy="12" r="10">
+             </circle>
+             <polyline points="12 6 12 12 16 14">
+             </polyline>
+            </svg>
+            <span class="text-sm">
+             6 min
+            </span>
+           </div>
+          </div>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-common font-semibold mb-2">
+           Ricetta GAG Non Comune:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            2x Mais + 1x Glassa di Zucchero
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-blue-400 font-semibold mb-2">
+           Ricetta GAG Rara:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Mais + 1x Cocco + 1x Glassa di Zucchero
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-rare font-semibold mb-2">
+           Ricetta GAG Leggendaria:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Mais + 1x Mela + 1x Glassa di Zucchero
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-epic font-semibold mb-2">
+           Ricetta GAG Mitica:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Mais + 1x Mela Zuccherata + 1x Glassa di Zucchero
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-rare font-semibold mb-2">
+           Ricetta GAG Divina:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Mais + 1x Fiore di Osso + 1x Glassa di Zucchero
+           </li>
+          </ul>
+         </div>
+         <div class="mb-4">
+          <h4 class="text-rarity-epic font-semibold mb-2">
+           Ricetta GAG Prismatica:
+          </h4>
+          <ul class="space-y-1">
+           <li class="text-gray-900 text-sm">
+            •
+            <!-- -->
+            1x Mais + 3x Fiore di Osso + 1x Glassa di Zucchero
+           </li>
+          </ul>
+         </div>
+         <div class="flex items-center gap-3 mb-4 flex-wrap">
+          <div class="flex items-center gap-2">
+           <div class="w-4 h-4 rounded-full border border-gray-600" style="background: var(--recipe-dessert)">
+           </div>
+           <span class="text-gray-900 text-sm">
+            Rosa
+           </span>
+          </div>
+          <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 text-gray-800 border-gray-300 text-xs">
+           Prismatico Disponibile
+          </div>
+         </div>
+         <div class="mt-4 pt-4 border-t border-gray-200">
+          <a class="inline-flex items-center gap-2 px-4 py-2 btn-secondary-ghost rounded-lg transition-all duration-200 text-sm font-medium" href="#come-preparare-ciambella">
+           <span>
+            📖
+           </span>
+           Visualizza Guida Dettagliata di Cottura
+           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path d="M13 7l5 5-5 5M6 12h12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+            </path>
+           </svg>
+          </a>
+         </div>
+        </div>
+       </div>
+      </section>
      </div>
     </div>
-        <div class="rounded-lg border text-card-foreground shadow-lg bg-white border-orange-200 hover:border-orange-400 transition-all duration-300" id="come-fare-torta">
+
+    <!-- Detailed Recipe Instructions Section -->
+    <section class="py-16 bg-gradient-to-br from-green-50 via-white to-green-50">
+     <div class="container mx-auto px-4">
+      <div class="text-center mb-12">
+       <div class="flex items-center justify-center gap-3 mb-4">
+        <svg class="lucide lucide-chef-hat h-8 w-8 text-orange-500" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+         <path d="M17 21a1 1 0 0 1-1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 1-1 1">
+         </path>
+         <path d="M6 17h12">
+         </path>
+        </svg>
+        <h2 class="text-4xl font-bold bg-gradient-to-r from-orange-400 to-yellow-400 bg-clip-text text-transparent">
+         Padroneggia Ogni Ricetta GAG - Guide Dettagliate alle Ricette GAG
+        </h2>
+       </div>
+       <p class="text-xl text-gray-800 max-w-3xl mx-auto">
+        Guide complete passo dopo passo per ogni piatto GAG. Ogni ricetta GAG include ingredienti esatti, tempi di cottura e consigli professionali!
+       </p>
+      </div>
+      <div class="space-y-8">
+        <!-- Burger Recipe Guide -->
+        <div class="rounded-lg border text-card-foreground shadow-lg bg-white border-orange-200 hover:border-orange-400 transition-all duration-300" id="come-preparare-burger">
          <div class="flex flex-col space-y-1.5 p-6 pb-4">
           <div class="flex items-center justify-between flex-wrap gap-4">
            <div class="tracking-tight text-2xl font-bold text-gray-900 flex items-center gap-3">
@@ -492,11 +1900,162 @@
              🍽️
             </span>
             <h3>
-             How to Make
+             Come Preparare
+             <!-- -->
+             Burger
+             <!-- -->
+             Ricetta GAG in Grow a Garden
+            </h3>
+           </div>
+           <div class="flex items-center gap-3">
+            <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 bg-red-500/20 text-red-400 border-red-500/30">
+             Difficile
+            </div>
+            <div class="rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 bg-blue-500/20 text-blue-400 border-blue-500/30 flex items-center gap-1">
+             <svg class="lucide lucide-clock h-3 w-3" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="12" cy="12" r="10">
+              </circle>
+              <polyline points="12 6 12 12 16 14">
+              </polyline>
+             </svg>
+             10 min
+            </div>
+           </div>
+          </div>
+          <div class="mt-4 p-4 bg-green-50 rounded-lg border border-green-200">
+           <h4 class="text-lg font-semibold text-orange-600 mb-2 flex items-center gap-2">
+            <svg class="lucide lucide-sparkles h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+             <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z">
+             </path>
+             <path d="M20 3v4">
+             </path>
+             <path d="M22 5h-4">
+             </path>
+             <path d="M4 17v2">
+             </path>
+             <path d="M5 18H3">
+             </path>
+            </svg>
+            Ingredienti Base Necessari
+           </h4>
+           <div class="flex flex-wrap gap-2">
+            <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+             1x Pepe
+            </div>
+            <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+             1x Mais
+            </div>
+            <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+             1x Pomodoro
+            </div>
+           </div>
+           <p class="text-sm text-gray-800 mt-2">
+            Rarità:
+            <!-- -->
+            Da Leggendaria a Prismatica
+           </p>
+          </div>
+         </div>
+         <div class="p-6 pt-0 space-y-6">
+          <div>
+           <h4 class="text-xl font-semibold text-gray-800 mb-4 flex items-center gap-2">
+            📋 Istruzioni Passo-Passo
+           </h4>
+           <ol class="space-y-3">
+            <li class="flex items-start gap-3 text-gray-800">
+             <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-gray-900 rounded-full flex items-center justify-center text-sm font-bold">
+              1
+             </span>
+             <span class="leading-relaxed">
+              Raccogli i raccolti necessari dal tuo giardino: pepe, mais e pomodoro
+             </span>
+            </li>
+            <li class="flex items-start gap-3 text-gray-800">
+             <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-gray-900 rounded-full flex items-center justify-center text-sm font-bold">
+              2
+             </span>
+             <span class="leading-relaxed">
+              Dirigiti all'area di cottura nella lobby
+             </span>
+            </li>
+            <li class="flex items-start gap-3 text-gray-800">
+             <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-gray-900 rounded-full flex items-center justify-center text-sm font-bold">
+              3
+             </span>
+             <span class="leading-relaxed">
+              Tieni premuto E mentre tieni ogni ingrediente per aggiungerlo alla pentola
+             </span>
+            </li>
+            <li class="flex items-start gap-3 text-gray-800">
+             <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-gray-900 rounded-full flex items-center justify-center text-sm font-bold">
+              4
+             </span>
+             <span class="leading-relaxed">
+              Clicca il pulsante verde CUOCI per iniziare il processo di cottura
+             </span>
+            </li>
+            <li class="flex items-start gap-3 text-gray-800">
+             <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-gray-900 rounded-full flex items-center justify-center text-sm font-bold">
+              5
+             </span>
+             <span class="leading-relaxed">
+              Aspetta che il timer di 10 minuti finisca completamente
+             </span>
+            </li>
+            <li class="flex items-start gap-3 text-gray-800">
+             <span class="flex-shrink-0 w-6 h-6 bg-orange-500 text-gray-900 rounded-full flex items-center justify-center text-sm font-bold">
+              6
+             </span>
+             <span class="leading-relaxed">
+              Premi E per raccogliere il tuo Burger finito dalla pentola
+             </span>
+            </li>
+           </ol>
+          </div>
+          <div class="bg-blue-50 border border-blue-200 rounded-lg p-4">
+           <h4 class="text-lg font-semibold text-blue-800 mb-2 flex items-center gap-2">
+            💡 Consigli Pro per il Burger GAG
+           </h4>
+           <ul class="space-y-2 text-sm text-blue-800">
+            <li class="flex items-start gap-2">
+             <span class="text-blue-600">•</span>
+             <span>Il Burger è una delle ricette più richieste - perfetto per vendere per coins!</span>
+            </li>
+            <li class="flex items-start gap-2">
+             <span class="text-blue-600">•</span>
+             <span>Le versioni Prismatiche danno le migliori ricompense nel gioco</span>
+            </li>
+            <li class="flex items-start gap-2">
+             <span class="text-blue-600">•</span>
+             <span>Mantieni gli ingredienti pronti - questo è un piatto popolare tra i giocatori</span>
+            </li>
+           </ul>
+          </div>
+          <div class="pt-4 border-t border-gray-200">
+           <p class="text-sm text-gray-900">
+            🔗 Link diretto a questa ricetta:
+            <!-- -->
+            <code class="text-rarity-rare">
+             #come-preparare-burger
+            </code>
+           </p>
+          </div>
+         </div>
+        </div>
+
+        <div class="rounded-lg border text-card-foreground shadow-lg bg-white border-orange-200 hover:border-orange-400 transition-all duration-300" id="come-preparare-torta">
+         <div class="flex flex-col space-y-1.5 p-6 pb-4">
+          <div class="flex items-center justify-between flex-wrap gap-4">
+           <div class="tracking-tight text-2xl font-bold text-gray-900 flex items-center gap-3">
+            <span class="text-3xl">
+             🍽️
+            </span>
+            <h3>
+             Come Preparare
              <!-- -->
              Torta
              <!-- -->
-             Risotta GAG in Grow a Garden
+             Ricetta GAG in Grow a Garden
             </h3>
            </div>
            <div class="flex items-center gap-3">
@@ -2850,32 +4409,32 @@
          </div>
          <div class="bg-white/50 border border-gray-200 rounded-lg p-4 text-center hover:bg-white/70 transition-all duration-200">
           <div class="text-2xl mb-2">🌶️</div>
-          <div class="text-sm text-gray-900 font-medium">Pimiento</div>
+          <div class="text-sm text-gray-900 font-medium">Pepe</div>
           <div class="text-xs text-gray-400">Comune</div>
          </div>
          <div class="bg-white/50 border border-gray-200 rounded-lg p-4 text-center hover:bg-white/70 transition-all duration-200">
           <div class="text-2xl mb-2">🎃</div>
-          <div class="text-sm text-gray-900 font-medium">Calabaza</div>
+          <div class="text-sm text-gray-900 font-medium">Zucca</div>
           <div class="text-xs text-gray-400">Comune</div>
          </div>
          <div class="bg-white/50 border border-gray-200 rounded-lg p-4 text-center hover:bg-white/70 transition-all duration-200">
           <div class="text-2xl mb-2">🍎</div>
-          <div class="text-sm text-gray-900 font-medium">Manzana</div>
+          <div class="text-sm text-gray-900 font-medium">Mela</div>
           <div class="text-xs text-gray-400">Comune</div>
          </div>
          <div class="bg-white/50 border border-gray-200 rounded-lg p-4 text-center hover:bg-white/70 transition-all duration-200">
           <div class="text-2xl mb-2">🍌</div>
-          <div class="text-sm text-gray-900 font-medium">Plátano</div>
+          <div class="text-sm text-gray-900 font-medium">Banana</div>
           <div class="text-xs text-gray-400">Comune</div>
          </div>
          <div class="bg-white/50 border border-gray-200 rounded-lg p-4 text-center hover:bg-white/70 transition-all duration-200">
           <div class="text-2xl mb-2">🍓</div>
-          <div class="text-sm text-gray-900 font-medium">Fresa</div>
+          <div class="text-sm text-gray-900 font-medium">Fragola</div>
           <div class="text-xs text-gray-400">Comune</div>
          </div>
          <div class="bg-white/50 border border-gray-200 rounded-lg p-4 text-center hover:bg-white/70 transition-all duration-200">
           <div class="text-2xl mb-2">🫐</div>
-          <div class="text-sm text-gray-900 font-medium">Arándano</div>
+          <div class="text-sm text-gray-900 font-medium">Mirtillo</div>
           <div class="text-xs text-gray-400">Comune</div>
          </div>
          <div class="bg-white/50 border border-gray-200 rounded-lg p-4 text-center hover:bg-white/70 transition-all duration-200">
@@ -4400,20 +5959,181 @@
         <div class="flex items-start gap-3">
          <span class="text-2xl">🎉</span>
          <div>
-          <h3 class="text-lg font-semibold text-rarity-common">Evento de Recetas GAG: ¡Semana de Recompensas Dobles!</h3>
-          <p class="text-gray-900 text-sm">¡Todas las recetas GAG dan recompensas 2x hasta el próximo viernes. ¡Hora de cocinar!</p>
+          <h3 class="text-lg font-semibold text-rarity-common">Evento Ricette GAG: Settimana di Ricompense Doppie!</h3>
+          <p class="text-gray-900 text-sm">Tutte le ricette GAG danno ricompense 2x fino al prossimo venerdì. È ora di cucinare!</p>
          </div>
         </div>
         <div class="flex items-start gap-3">
          <span class="text-2xl">🆕</span>
          <div>
-          <h3 class="text-lg font-semibold text-rarity-epic">Raroza de Receta GAG: ¡Nivel Cósmico Próximamente!</h3>
-          <p class="text-gray-900 text-sm">¡Prepárate para el desafío definitivo de recetas GAG con la nueva rareza Cósmica!</p>
+          <h3 class="text-lg font-semibold text-rarity-epic">Rarità Ricetta GAG: Livello Cosmico Prossimamente!</h3>
+          <p class="text-gray-900 text-sm">Preparati per la sfida definitiva delle ricette GAG con la nuova rarità Cosmica!</p>
          </div>
         </div>
        </div>
        <div class="text-center mt-3">
-        <p class="text-gray-900 text-sm">¡Regresa semanalmente para las últimas actualizaciones de recetas GAG y descubrimientos de la comunidad!</p>
+        <p class="text-gray-900 text-sm">Torna settimanalmente per gli ultimi aggiornamenti delle ricette GAG e le scoperte della comunità!</p>
+       </div>
+      </div>
+     </div>
+    </section>
+
+    <!-- Recipe Tier List Section -->
+    <section class="py-16 bg-gradient-to-br from-green-50 via-white to-green-50" id="recipe-tier-list">
+     <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-8 bg-gradient-to-r from-cyan-400 to-teal-500 bg-clip-text text-transparent">
+       Classifica Ricette
+      </h2>
+      <div class="space-y-6">
+       <div class="bg-gradient-to-r from-yellow-900/30 to-orange-900/30 rounded-lg p-6 border-2 border-yellow-500/50">
+        <h3 class="text-2xl font-bold text-rarity-rare mb-4">Livello S - Ricette Meta</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+         <div class="bg-white/80 rounded-lg p-4">
+          <h4 class="text-lg font-semibold text-gray-800 mb-2">🍕 Pizza</h4>
+          <p class="text-gray-900 text-sm">Miglior potenziale di profitto complessivo. La variante Prismatica dà ricompense enormi. Essenziale per i coltivatori seri.</p>
+         </div>
+        </div>
+       </div>
+       <div class="bg-gradient-to-r from-green-100 to-emerald-100 rounded-lg p-6 border-2 border-green-400">
+        <h3 class="text-2xl font-bold text-rarity-common mb-4">Livello A - Scelte Eccellenti</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+         <div class="bg-white/80 rounded-lg p-4">
+          <h4 class="text-lg font-semibold text-gray-800 mb-2">🍣 Sushi</h4>
+          <p class="text-gray-900 text-sm">Ricompense esclusive, richiede Bambù raro. La variante Divina può far cadere l'animale domestico Topo Mochi.</p>
+         </div>
+         <div class="bg-white/80 rounded-lg p-4">
+          <h4 class="text-lg font-semibold text-gray-800 mb-2">🥗 Insalata</h4>
+          <p class="text-gray-900 text-sm">Ricetta Prismatica più facile (4x Fiore di Osso + 1x Pomodoro). Ottima per principianti.</p>
+         </div>
+        </div>
+       </div>
+       <div class="bg-gradient-to-r from-blue-100 to-indigo-100 rounded-lg p-6 border-2 border-blue-400">
+        <h3 class="text-2xl font-bold text-blue-400 mb-4">Livello B - Opzioni Solide</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+         <div class="bg-white/80 rounded-lg p-4">
+          <h4 class="text-lg font-semibold text-gray-800 mb-2">🧇 Waffle</h4>
+          <p class="text-gray-900 text-sm">Buona sinergia con Mela Zuccherata, ricompense decenti.</p>
+         </div>
+         <div class="bg-white/80 rounded-lg p-4">
+          <h4 class="text-lg font-semibold text-gray-800 mb-2">🍔 Burger</h4>
+          <p class="text-gray-900 text-sm">Potenziale di livello Mitico, tempo di cottura 10 min.</p>
+         </div>
+         <div class="bg-white/80 rounded-lg p-4">
+          <h4 class="text-lg font-semibold text-gray-800 mb-2">🌭 Hot Dog</h4>
+          <p class="text-gray-900 text-sm">Ricette flessibili, difficoltà media.</p>
+         </div>
+        </div>
+       </div>
+       <div class="bg-gradient-to-r from-purple-900/30 to-pink-900/30 rounded-lg p-6 border-2 border-purple-500/50">
+        <h3 class="text-2xl font-bold text-rarity-epic mb-4">Livello C - Situazionali</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+         <div class="bg-white/80 rounded-lg p-4">
+          <h4 class="text-lg font-semibold text-gray-800 mb-2">🥪 Panino</h4>
+          <p class="text-gray-900 text-sm">Livello Divino disponibile, ricompense nella media.</p>
+         </div>
+         <div class="bg-white/80 rounded-lg p-4">
+          <h4 class="text-lg font-semibold text-gray-800 mb-2">🎂 Torta</h4>
+          <p class="text-gray-900 text-sm">Varianti multiple, tempo di cottura 8 min.</p>
+         </div>
+         <div class="bg-white/80 rounded-lg p-4">
+          <h4 class="text-lg font-semibold text-gray-800 mb-2">🍦 Gelato</h4>
+          <p class="text-gray-900 text-sm">Ricetta veloce 5 min, ricompense di base.</p>
+         </div>
+        </div>
+       </div>
+       <div class="bg-gradient-to-r from-gray-100 to-gray-50 rounded-lg p-6 border-2 border-gray-400">
+        <h3 class="text-2xl font-bold text-gray-400 mb-4">Livello D - Bassa Priorità</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+         <div class="bg-white/80 rounded-lg p-4">
+          <h4 class="text-lg font-semibold text-gray-800 mb-2">🍩 Ciambella</h4>
+          <p class="text-gray-900 text-sm">Tempo di cottura lungo 9 min, ricompense nella media.</p>
+         </div>
+         <div class="bg-white/80 rounded-lg p-4">
+          <h4 class="text-lg font-semibold text-gray-800 mb-2">🥧 Torta Salata</h4>
+          <p class="text-gray-900 text-sm">Opzioni di alto livello limitate.</p>
+         </div>
+         <div class="bg-white/80 rounded-lg p-4">
+          <h4 class="text-lg font-semibold text-gray-800 mb-2">🍲 Zuppa</h4>
+          <p class="text-gray-900 text-sm">Ricetta fallita di default, ricompense minime.</p>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-16 bg-gradient-to-br from-green-50 via-white to-green-50" id="faq">
+     <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-8 bg-gradient-to-r from-teal-400 to-cyan-500 bg-clip-text text-transparent">
+       Domande Frequenti
+      </h2>
+      <div class="max-w-3xl mx-auto space-y-4">
+       <div class="bg-white/70 rounded-lg overflow-hidden border border-gray-200">
+        <details class="group">
+         <summary class="p-4 cursor-pointer hover:bg-gray-50 font-semibold text-gray-900 flex items-center justify-between">
+          Cosa succede se la mia ricetta fallisce?
+          <span class="text-gray-400 group-open:rotate-180 transition-transform">▼</span>
+         </summary>
+         <div class="p-4 pt-0 text-gray-800">
+          Non preoccuparti! Qualsiasi combinazione non valida diventa automaticamente Zuppa. Ottieni comunque ricompense di base, quindi nessun ingrediente viene sprecato.
+         </div>
+        </details>
+       </div>
+       <div class="bg-white/70 rounded-lg overflow-hidden border border-gray-200">
+        <details class="group">
+         <summary class="p-4 cursor-pointer hover:bg-gray-50 font-semibold text-gray-900 flex items-center justify-between">
+          Come ottengo il Bambù per il Sushi?
+          <span class="text-gray-400 group-open:rotate-180 transition-transform">▼</span>
+         </summary>
+         <div class="p-4 pt-0 text-gray-800">
+          Il Bambù è un raccolto raro che deve essere coltivato nel tuo giardino. È esclusivo per le ricette di Sushi, rendendo questo piatto particolarmente prezioso.
+         </div>
+        </details>
+       </div>
+       <div class="bg-white/70 rounded-lg overflow-hidden border border-gray-200">
+        <details class="group">
+         <summary class="p-4 cursor-pointer hover:bg-gray-50 font-semibold text-gray-900 flex items-center justify-between">
+          Qual è la migliore ricetta per principianti?
+          <span class="text-gray-400 group-open:rotate-180 transition-transform">▼</span>
+         </summary>
+         <div class="p-4 pt-0 text-gray-800">
+          Inizia con l'Insalata (2x Pomodoro) - è la ricetta più veloce a 5 minuti e richiede solo ingredienti comuni. Perfetta per accumulare risorse!
+         </div>
+        </details>
+       </div>
+       <div class="bg-white/70 rounded-lg overflow-hidden border border-gray-200">
+        <details class="group">
+         <summary class="p-4 cursor-pointer hover:bg-gray-50 font-semibold text-gray-900 flex items-center justify-between">
+          Quanto spesso Chris P. cambia le sue voglie?
+          <span class="text-gray-400 group-open:rotate-180 transition-transform">▼</span>
+         </summary>
+         <div class="p-4 pt-0 text-gray-800">
+          Chris P. Bacon cambia il piatto desiderato ogni ora. Controlla la lavagna vicino a lui per vedere cosa vuole per ricompense bonus!
+         </div>
+        </details>
+       </div>
+       <div class="bg-white/70 rounded-lg overflow-hidden border border-gray-200">
+        <details class="group">
+         <summary class="p-4 cursor-pointer hover:bg-gray-50 font-semibold text-gray-900 flex items-center justify-between">
+          Posso cucinare più piatti contemporaneamente?
+          <span class="text-gray-400 group-open:rotate-180 transition-transform">▼</span>
+         </summary>
+         <div class="p-4 pt-0 text-gray-800">
+          No, puoi usare solo una pentola alla volta. Pianifica le tue sessioni di cottura durante le voglie di Chris P. per la massima efficienza!
+         </div>
+        </details>
+       </div>
+       <div class="bg-white/70 rounded-lg overflow-hidden border border-gray-200">
+        <details class="group">
+         <summary class="p-4 cursor-pointer hover:bg-gray-50 font-semibold text-gray-900 flex items-center justify-between">
+          Cosa sono le ricette Prismatiche?
+          <span class="text-gray-400 group-open:rotate-180 transition-transform">▼</span>
+         </summary>
+         <div class="p-4 pt-0 text-gray-800">
+          Le ricette Prismatiche sono del livello più alto, di solito richiedono 3-4 Fiori di Osso. Offrono ricompense esclusive come l'animale domestico Topo Mochi e i semi di Felce Taco.
+         </div>
+        </details>
        </div>
       </div>
      </div>
@@ -4435,13 +6155,13 @@
        </p>
        <ul class="space-y-4">
         <li>
-         <a class="group flex items-center text-gray-800 hover:text-cyan-400 transition-colors duration-200" href="/privacy-policy" rel="nofollow" title="Política de Privacidad">
+         <a class="group flex items-center text-gray-800 hover:text-cyan-400 transition-colors duration-200" href="/privacy-policy" rel="nofollow" title="Privacy Policy">
           <svg class="lucide lucide-chevron-right w-4 h-4 opacity-0 -ml-4 group-hover:opacity-100 group-hover:ml-0 transition-all duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
            <path d="m9 18 6-6-6-6">
            </path>
           </svg>
           <span class="group-hover:underline">
-           Política de Privacidad
+           Privacy Policy
           </span>
          </a>
         </li>
