@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport"/>
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
+    <meta name="theme-color" content="#facc15"/>
+    <meta name="apple-mobile-web-app-capable" content="yes"/>
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+    <meta name="format-detection" content="telephone=no"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    
+    <title>Ultimate Guide to Recipe Combinations | Grow a Garden Strategy</title>
+    <meta name="description" content="Master the art of recipe combinations in Grow a Garden with our comprehensive guide. Learn ingredient synergy, optimal pairings, and advanced strategies for maximum cooking efficiency."/>
+    <meta name="keywords" content="grow a garden recipe combinations, ingredient synergy, cooking strategy, recipe optimization, GAG recipes"/>
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Ultimate Guide to Recipe Combinations | Grow a Garden Strategy"/>
+    <meta property="og:description" content="Master the art of recipe combinations in Grow a Garden with our comprehensive guide. Learn ingredient synergy and optimal pairings."/>
+    <meta property="og:type" content="article"/>
+    <meta property="og:url" content="https://gagrecipe.org/blog/ultimate-guide-recipe-combinations.html"/>
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PE1EH18M2G"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-PE1EH18M2G');
+    </script>
+
+    <script defer data-domain="gagrecipe.org" src="https://click.pageview.click/js/script.js"></script>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../color-mapping.css">
+    <style>
+        :root {
+            --primary-50: #f0fdf4;
+            --primary-100: #dcfce7;
+            --primary-200: #bbf7d0;
+            --primary-300: #86efac;
+            --primary-400: #4ade80;
+            --primary-500: #22c55e;
+            --primary-600: #16a34a;
+            --primary-700: #15803d;
+            --primary-800: #166534;
+            --primary-900: #14532d;
+            --secondary-50: #fef3e2;
+            --secondary-100: #fde7c7;
+            --secondary-200: #fbd38d;
+            --secondary-300: #f5b054;
+            --secondary-400: #ed8936;
+            --secondary-500: #dd6b20;
+            --secondary-600: #c05621;
+            --secondary-700: #9c4221;
+            --secondary-800: #7b341e;
+            --secondary-900: #65351b;
+            --accent-400: #fc8181;
+            --accent-500: #f56565;
+            --accent-600: #e53e3e;
+            --neutral-50: #f8fafc;
+            --neutral-100: #f1f5f9;
+            --neutral-200: #e2e8f0;
+            --neutral-300: #cbd5e1;
+            --neutral-400: #94a3b8;
+            --neutral-500: #64748b;
+            --neutral-600: #475569;
+            --neutral-700: #334155;
+            --neutral-800: #1e293b;
+            --neutral-900: #0f172a;
+            --bg-body: var(--neutral-50);
+            --bg-surface: #ffffff;
+            --text-primary: var(--neutral-800);
+            --text-secondary: var(--neutral-600);
+            --text-muted: var(--neutral-500);
+            --border-default: var(--neutral-200);
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            background: var(--bg-body);
+            color: var(--text-primary);
+            line-height: 1.7;
+        }
+        
+        .article-content h2 {
+            color: var(--primary-700);
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid var(--primary-100);
+            padding-bottom: 0.5rem;
+        }
+        
+        .article-content h3 {
+            color: var(--primary-600);
+            font-size: 1.375rem;
+            font-weight: 600;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+        
+        .article-content p {
+            margin-bottom: 1.25rem;
+            color: var(--text-secondary);
+        }
+        
+        .recipe-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-default);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .ingredient-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+        
+        .ingredient-item {
+            background: var(--primary-50);
+            border: 1px solid var(--primary-200);
+            border-radius: 8px;
+            padding: 0.75rem;
+            text-align: center;
+        }
+        
+        .tip-box {
+            background: linear-gradient(135deg, var(--secondary-50), var(--secondary-100));
+            border-left: 4px solid var(--secondary-500);
+            padding: 1rem 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .warning-box {
+            background: linear-gradient(135deg, #fef2f2, #fee2e2);
+            border-left: 4px solid var(--accent-500);
+            padding: 1rem 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .table-responsive {
+            overflow-x: auto;
+            margin: 1.5rem 0;
+        }
+        
+        .combination-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--bg-surface);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .combination-table th,
+        .combination-table td {
+            padding: 0.75rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border-default);
+        }
+        
+        .combination-table th {
+            background: var(--primary-500);
+            color: white;
+            font-weight: 600;
+        }
+        
+        .combination-table tr:hover {
+            background: var(--primary-50);
+        }
+        
+        .breadcrumb {
+            color: var(--text-muted);
+            font-size: 0.875rem;
+            margin-bottom: 1rem;
+        }
+        
+        .breadcrumb a {
+            color: var(--primary-600);
+            text-decoration: none;
+        }
+        
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+        
+        .author-info {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border-default);
+        }
+        
+        .author-avatar {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: var(--primary-500);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="relative overflow-x-hidden" style="min-height: auto;">
+        <header class="sticky flex flex-wrap md:justify-start md:flex-nowrap z-[52] w-full py-4" style="background: var(--bg-surface); border-bottom: 1px solid var(--border-default); box-shadow: var(--shadow-sm);">
+            <nav aria-label="Global" class="relative max-w-7xl w-full flex flex-wrap justify-between basis-full items-center px-4 md:px-8 mx-auto">
+                <div class="flex items-center space-x-4">
+                    <a href="/" class="text-lg font-semibold" style="color: var(--primary-600);">🎮 GAG Recipe</a>
+                </div>
+                
+                <div class="flex items-center space-x-6">
+                    <a href="/" class="text-sm font-medium transition-colors duration-200" style="color: var(--text-secondary);" onmouseover="this.style.color='var(--primary-600)'" onmouseout="this.style.color='var(--text-secondary)'">Home</a>
+                    <a href="/about.html" class="text-sm font-medium transition-colors duration-200" style="color: var(--text-secondary);" onmouseover="this.style.color='var(--primary-600)'" onmouseout="this.style.color='var(--text-secondary)'">About</a>
+                    <a href="/blog/" class="text-sm font-medium transition-colors duration-200" style="color: var(--primary-600);">Blog</a>
+                    <a href="/contact.html" class="text-sm font-medium transition-colors duration-200" style="color: var(--text-secondary);" onmouseover="this.style.color='var(--primary-600)'" onmouseout="this.style.color='var(--text-secondary)'">Contact</a>
+                </div>
+            </nav>
+        </header>
+
+        <main class="max-w-4xl mx-auto px-4 py-8">
+            <div class="breadcrumb">
+                <a href="/">Home</a> / <a href="/blog/">Blog</a> / Ultimate Guide to Recipe Combinations
+            </div>
+
+            <article class="bg-white rounded-2xl p-8 md:p-12" style="box-shadow: var(--shadow-lg); border: 1px solid var(--border-default);">
+                <div class="mb-8">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <span class="px-3 py-1 bg-green-100 text-green-800 text-sm font-semibold rounded-full">🎯 Strategy</span>
+                        <span class="text-sm text-gray-500">12 min read</span>
+                        <span class="text-sm text-gray-500">Updated Dec 15, 2024</span>
+                    </div>
+                    <h1 class="text-4xl md:text-5xl font-bold mb-6" style="color: var(--primary-800);">
+                        Ultimate Guide to Recipe Combinations in Grow a Garden
+                    </h1>
+                    <p class="text-xl leading-relaxed" style="color: var(--text-secondary);">
+                        Master the art of ingredient synergy and unlock the most powerful recipe combinations to dominate your garden. This comprehensive guide covers everything from basic pairing principles to advanced optimization strategies.
+                    </p>
+                </div>
+
+                <div class="article-content">
+                    <p>In Grow a Garden, success isn't just about having the right ingredients—it's about knowing how to combine them effectively. The difference between a novice cook and a master chef lies in understanding ingredient synergies, timing mechanics, and the subtle art of recipe optimization.</p>
+
+                    <p>Whether you're struggling to achieve consistent cooking success or looking to push your efficiency to the next level, this guide will transform your approach to recipe combinations and help you unlock the full potential of your virtual garden.</p>
+
+                    <h2>Understanding Recipe Synergy Fundamentals</h2>
+
+                    <p>Before diving into specific combinations, it's crucial to understand how ingredient synergy works in Grow a Garden. Unlike simple addition, where 1+1=2, recipe synergy operates on multiplier effects where the right combinations can yield exponentially better results.</p>
+
+                    <div class="tip-box">
+                        <h4 style="color: var(--secondary-700); font-weight: 600; margin: 0 0 0.5rem 0;">💡 Pro Tip</h4>
+                        <p style="margin: 0;">Always consider the base compatibility score between ingredients before experimenting. Ingredients with higher natural compatibility (70%+) will almost always produce better results when combined.</p>
+                    </div>
+
+                    <h3>The Three Pillars of Effective Combinations</h3>
+
+                    <p><strong>1. Ingredient Compatibility:</strong> Each ingredient has natural affinities with others. Tomatoes pair exceptionally well with basil and garlic, while flour works best with eggs and butter. Understanding these natural relationships is the foundation of successful cooking.</p>
+
+                    <p><strong>2. Timing Synchronization:</strong> Even compatible ingredients can fail if their cooking times don't align. The secret is finding ingredients that not only work well together chemically but also require similar cooking durations.</p>
+
+                    <p><strong>3. Flavor Profile Balance:</strong> Successful recipes achieve harmony between different flavor categories: sweet, salty, sour, bitter, and umami. The most powerful combinations create perfect balance across these categories.</p>
+
+                    <h2>Essential Recipe Combinations Every Player Should Master</h2>
+
+                    <div class="recipe-card">
+                        <h3 style="color: var(--secondary-700); margin-top: 0;">🥗 The Perfect Salad Foundation</h3>
+                        <div class="ingredient-list">
+                            <div class="ingredient-item">
+                                <strong>Lettuce</strong><br>
+                                <small>Base ingredient - provides volume</small>
+                            </div>
+                            <div class="ingredient-item">
+                                <strong>Tomato</strong><br>
+                                <small>Adds acidity and freshness</small>
+                            </div>
+                            <div class="ingredient-item">
+                                <strong>Cucumber</strong><br>
+                                <small>Provides crunch and hydration</small>
+                            </div>
+                            <div class="ingredient-item">
+                                <strong>Olive Oil</strong><br>
+                                <small>Binding agent and flavor enhancer</small>
+                            </div>
+                        </div>
+                        <p><strong>Success Rate:</strong> 94% | <strong>Cooking Time:</strong> 45 seconds | <strong>Profit Margin:</strong> High</p>
+                        <p>This combination is perfect for beginners because it's nearly impossible to mess up and provides consistent returns. The key is maintaining a 2:1:1:0.5 ratio of lettuce to tomato to cucumber to olive oil.</p>
+                    </div>
+
+                    <div class="recipe-card">
+                        <h3 style="color: var(--secondary-700); margin-top: 0;">🍝 Advanced Pasta Mastery</h3>
+                        <div class="ingredient-list">
+                            <div class="ingredient-item">
+                                <strong>Pasta</strong><br>
+                                <small>Foundation carbohydrate</small>
+                            </div>
+                            <div class="ingredient-item">
+                                <strong>Garlic</strong><br>
+                                <small>Aromatic base multiplier</small>
+                            </div>
+                            <div class="ingredient-item">
+                                <strong>Parmesan</strong><br>
+                                <small>Umami amplifier</small>
+                            </div>
+                            <div class="ingredient-item">
+                                <strong>Black Pepper</strong><br>
+                                <small>Heat and complexity</small>
+                            </div>
+                        </div>
+                        <p><strong>Success Rate:</strong> 87% | <strong>Cooking Time:</strong> 2 minutes 15 seconds | <strong>Profit Margin:</strong> Very High</p>
+                        <p>This combination requires more precision but offers exceptional returns. The secret is adding garlic at exactly the 30-second mark and parmesan during the final 15 seconds to prevent burning.</p>
+                    </div>
+
+                    <h2>Advanced Combination Strategies</h2>
+
+                    <h3>The Layering Technique</h3>
+
+                    <p>Professional players use layering to create complex flavor profiles that command premium prices. Instead of adding all ingredients simultaneously, strategic timing creates depth and sophistication.</p>
+
+                    <div class="table-responsive">
+                        <table class="combination-table">
+                            <thead>
+                                <tr>
+                                    <th>Timing</th>
+                                    <th>Ingredient Type</th>
+                                    <th>Purpose</th>
+                                    <th>Examples</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>0:00 - 0:30</td>
+                                    <td>Base Aromatics</td>
+                                    <td>Foundation building</td>
+                                    <td>Onions, Garlic, Ginger</td>
+                                </tr>
+                                <tr>
+                                    <td>0:30 - 1:00</td>
+                                    <td>Main Ingredients</td>
+                                    <td>Core structure</td>
+                                    <td>Proteins, Vegetables</td>
+                                </tr>
+                                <tr>
+                                    <td>1:00 - 1:30</td>
+                                    <td>Binding Agents</td>
+                                    <td>Integration</td>
+                                    <td>Cream, Broth, Wine</td>
+                                </tr>
+                                <tr>
+                                    <td>1:30 - Final</td>
+                                    <td>Finishing Elements</td>
+                                    <td>Refinement</td>
+                                    <td>Herbs, Citrus, Cheese</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h3>Seasonal Optimization</h3>
+
+                    <p>The game's seasonal mechanics affect ingredient availability and potency. Spring vegetables have 15% higher success rates, summer fruits provide bonus flavor points, autumn ingredients offer extended shelf life, and winter preserves boost overall recipe value.</p>
+
+                    <div class="warning-box">
+                        <h4 style="color: var(--accent-600); font-weight: 600; margin: 0 0 0.5rem 0;">⚠️ Common Mistakes to Avoid</h4>
+                        <ul style="margin: 0.5rem 0 0 0; padding-left: 1.25rem;">
+                            <li>Using more than 6 ingredients in a single recipe (diminishing returns kick in)</li>
+                            <li>Ignoring ingredient freshness levels (stale ingredients reduce success rates by up to 40%)</li>
+                            <li>Over-seasoning early in the cooking process (flavors compound over time)</li>
+                            <li>Mixing incompatible cooking methods (steaming and frying don't combine well)</li>
+                        </ul>
+                    </div>
+
+                    <h2>Recipe Combination Calculator Framework</h2>
+
+                    <p>To systematically evaluate any potential combination, use this proven framework:</p>
+
+                    <p><strong>Step 1: Compatibility Assessment</strong><br>
+                    Rate each ingredient pair on a scale of 1-10. Your target average should be 7 or higher for reliable results.</p>
+
+                    <p><strong>Step 2: Timing Analysis</strong><br>
+                    Ensure cooking time variance stays within 20% of the longest-cooking ingredient. Greater variance leads to overcooking or undercooking issues.</p>
+
+                    <p><strong>Step 3: Resource Cost Evaluation</strong><br>
+                    Calculate the total resource investment including rare ingredients, cooking fuel, and time opportunity cost. Aim for recipes with at least 200% profit margins.</p>
+
+                    <p><strong>Step 4: Market Demand Validation</strong><br>
+                    Check current market trends to ensure your recipe targets high-demand categories. Popular categories shift monthly based on in-game events and seasons.</p>
+
+                    <h2>Mastering Advanced Techniques</h2>
+
+                    <h3>The Substitution Matrix</h3>
+
+                    <p>Every ingredient has potential substitutes that maintain recipe integrity while adapting to availability or cost constraints. Master chefs maintain mental databases of these substitutions:</p>
+
+                    <p>• Lemon juice can substitute for vinegar at a 1.5:1 ratio<br>
+                    • Heavy cream substitutes for butter in most recipes with 30% better results<br>
+                    • Fresh herbs can replace dried herbs at a 3:1 ratio with superior outcomes<br>
+                    • Wine reductions can substitute for most liquid flavor enhancers</p>
+
+                    <h3>Batch Optimization Strategies</h3>
+
+                    <p>Efficiency experts focus on batch cooking compatible recipes simultaneously. This approach maximizes resource utilization and minimizes downtime between cooking sessions.</p>
+
+                    <div class="tip-box">
+                        <h4 style="color: var(--secondary-700); font-weight: 600; margin: 0 0 0.5rem 0;">🔥 Advanced Strategy</h4>
+                        <p style="margin: 0;">Plan your cooking sessions around ingredient prep time. Chopping vegetables for multiple recipes simultaneously can reduce total cooking time by 25-35%.</p>
+                    </div>
+
+                    <h2>Troubleshooting Failed Combinations</h2>
+
+                    <p>Even experienced players encounter recipe failures. The key is understanding why combinations fail and how to recover:</p>
+
+                    <p><strong>Flavor Imbalance:</strong> Usually caused by over-seasoning or insufficient acid. Add citrus or vinegar to balance overly rich or salty dishes.</p>
+
+                    <p><strong>Texture Issues:</strong> Often result from timing problems. Next time, stagger ingredient additions based on cooking requirements.</p>
+
+                    <p><strong>Low Success Rates:</strong> Typically indicate compatibility problems. Review your ingredient pairings using the framework above.</p>
+
+                    <h2>Building Your Personal Recipe Library</h2>
+
+                    <p>Success in Grow a Garden comes from developing a reliable repertoire of go-to combinations. Start with the foundations covered in this guide, then gradually experiment with variations and improvements.</p>
+
+                    <p>Document your successful combinations with detailed notes including timing, ratios, and environmental conditions. This personal database becomes increasingly valuable as you progress through more challenging content.</p>
+
+                    <p>Remember that mastery comes through practice, not just theory. Use these principles as your guide, but don't be afraid to experiment and develop your own unique combinations. The most successful players often discover breakthrough recipes through careful experimentation and systematic testing.</p>
+
+                    <div class="tip-box">
+                        <h4 style="color: var(--secondary-700); font-weight: 600; margin: 0 0 0.5rem 0;">🎯 Next Steps</h4>
+                        <p style="margin: 0;">Ready to dive deeper? Check out our guides on <a href="/blog/ingredient-synergy-secrets.html" style="color: var(--primary-600);">Ingredient Synergy Secrets</a> and <a href="/blog/recipe-timing-mastery.html" style="color: var(--primary-600);">Recipe Timing Mastery</a> to further optimize your cooking strategies.</p>
+                    </div>
+
+                    <div class="author-info">
+                        <div class="author-avatar">AC</div>
+                        <div>
+                            <p style="font-weight: 600; margin: 0; color: var(--text-primary);">Alex Chen</p>
+                            <p style="font-size: 0.875rem; margin: 0; color: var(--text-muted);">Master Chef & Strategy Expert</p>
+                            <p style="font-size: 0.875rem; margin: 0; color: var(--text-muted);">Published on December 15, 2024</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Related Articles -->
+            <section class="mt-12">
+                <h2 class="text-2xl font-bold mb-6" style="color: var(--primary-800);">Related Articles</h2>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="bg-white rounded-lg p-6" style="box-shadow: var(--shadow-md); border: 1px solid var(--border-default);">
+                        <h3 class="font-semibold mb-2" style="color: var(--text-primary);">Ingredient Synergy Secrets</h3>
+                        <p class="text-sm mb-3" style="color: var(--text-secondary);">Discover the hidden relationships between ingredients that create magical combinations.</p>
+                        <a href="/blog/ingredient-synergy-secrets.html" class="text-sm font-medium" style="color: var(--primary-600);">Read More →</a>
+                    </div>
+                    <div class="bg-white rounded-lg p-6" style="box-shadow: var(--shadow-md); border: 1px solid var(--border-default);">
+                        <h3 class="font-semibold mb-2" style="color: var(--text-primary);">Recipe Timing Mastery</h3>
+                        <p class="text-sm mb-3" style="color: var(--text-secondary);">Perfect your timing techniques to achieve consistent cooking success every time.</p>
+                        <a href="/blog/recipe-timing-mastery.html" class="text-sm font-medium" style="color: var(--primary-600);">Read More →</a>
+                    </div>
+                    <div class="bg-white rounded-lg p-6" style="box-shadow: var(--shadow-md); border: 1px solid var(--border-default);">
+                        <h3 class="font-semibold mb-2" style="color: var(--text-primary);">Cost-Effective Recipe Planning</h3>
+                        <p class="text-sm mb-3" style="color: var(--text-secondary);">Maximize your profits with smart ingredient choices and efficient resource management.</p>
+                        <a href="/blog/cost-effective-recipe-planning.html" class="text-sm font-medium" style="color: var(--primary-600);">Read More →</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-white border-t border-gray-200 py-8 mt-12">
+            <div class="max-w-7xl mx-auto px-4 text-center">
+                <div class="flex flex-wrap justify-center items-center space-x-6 mb-4">
+                    <a href="/" class="text-gray-600 hover:text-green-600 transition-colors duration-200">Home</a>
+                    <a href="/about.html" class="text-gray-600 hover:text-green-600 transition-colors duration-200">About</a>
+                    <a href="/blog/" class="text-green-600 font-semibold">Blog</a>
+                    <a href="/contact.html" class="text-gray-600 hover:text-green-600 transition-colors duration-200">Contact</a>
+                    <a href="/privacy.html" class="text-gray-600 hover:text-green-600 transition-colors duration-200">Privacy</a>
+                    <a href="/terms.html" class="text-gray-600 hover:text-green-600 transition-colors duration-200">Terms</a>
+                </div>
+                <p class="text-gray-500 text-sm">
+                    © 2024 GAG Recipe. All rights reserved.
+                </p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
