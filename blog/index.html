@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
+  <meta name="theme-color" content="#facc15"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+  <meta name="format-detection" content="telephone=no"/>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+  
+  <title>Blog - GAG Recipe | Gaming Insights and Recipe Strategies</title>
+  <meta name="description" content="Discover the latest Grow a Garden strategies, recipe guides, and gaming insights on the GAG Recipe blog. Expert tips and community discussions."/>
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PE1EH18M2G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-PE1EH18M2G');
+  </script>
+
+  <script defer data-domain="gagrecipe.org" src="https://click.pageview.click/js/script.js"></script>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../color-mapping.css">
+  <style>
+    /* Professional Garden Theme Color System */
+    :root {
+      /* ===== 1. Primary Colors (Green - Garden Theme) ===== */
+      --primary-50: #f0fdf4;
+      --primary-100: #dcfce7;
+      --primary-200: #bbf7d0;
+      --primary-300: #86efac;
+      --primary-400: #4ade80;
+      --primary-500: #22c55e;
+      --primary-600: #16a34a;
+      --primary-700: #15803d;
+      --primary-800: #166534;
+      --primary-900: #14532d;
+
+      /* ===== 2. Secondary Colors (Earth Brown - Warmth) ===== */
+      --secondary-50: #fef3e2;
+      --secondary-100: #fde7c7;
+      --secondary-200: #fbd38d;
+      --secondary-300: #f5b054;
+      --secondary-400: #ed8936;
+      --secondary-500: #dd6b20;
+      --secondary-600: #c05621;
+      --secondary-700: #9c4221;
+      --secondary-800: #7b341e;
+      --secondary-900: #65351b;
+      
+      /* ===== 3. Accent Colors (Tomato Red - Appetite) ===== */
+      --accent-400: #fc8181;
+      --accent-500: #f56565;
+      --accent-600: #e53e3e;
+
+      /* ===== 4. Neutral Colors (Slate Gray - Professional) ===== */
+      --neutral-50: #f8fafc;
+      --neutral-100: #f1f5f9;
+      --neutral-200: #e2e8f0;
+      --neutral-300: #cbd5e1;
+      --neutral-400: #94a3b8;
+      --neutral-500: #64748b;
+      --neutral-600: #475569;
+      --neutral-700: #334155;
+      --neutral-800: #1e293b;
+      --neutral-900: #0f172a;
+
+      /* ===== 5. Semantic Colors ===== */
+      --success: #22c55e;
+      --warning: #f59e0b;
+      --error: #ef4444;
+      --info: #3b82f6;
+
+      /* ===== 6. Applied Colors ===== */
+      --bg-body: var(--neutral-50);
+      --bg-surface: #ffffff;
+      --bg-overlay: rgba(0, 0, 0, 0.5);
+      --text-primary: var(--neutral-800);
+      --text-secondary: var(--neutral-600);
+      --text-muted: var(--neutral-500);
+      --border-default: var(--neutral-200);
+      --border-hover: var(--neutral-300);
+      
+      /* ===== 7. Shadows ===== */
+      --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+      --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+      --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+      --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    }
+    
+    body { 
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      background: var(--bg-body);
+      color: var(--text-primary);
+      margin: 0;
+      padding: 0;
+    }
+
+    .blog-card {
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .blog-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-xl);
+    }
+
+    .category-badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 16px;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .category-strategy {
+      background: var(--primary-100);
+      color: var(--primary-800);
+    }
+
+    .category-recipe {
+      background: var(--secondary-100);
+      color: var(--secondary-800);
+    }
+
+    .category-guide {
+      background: var(--neutral-100);
+      color: var(--neutral-800);
+    }
+
+    .category-community {
+      background: rgba(252, 129, 129, 0.1);
+      color: var(--accent-600);
+    }
+  </style>
+ </head>
+
+ <body>
+  <script>
+   !function(){try{var d=document.documentElement,c=d.classList;c.remove('light','dark');var e=localStorage.getItem('theme');if('system'===e||(!e&&true)){var t='(prefers-color-scheme: dark)',m=window.matchMedia(t);if(m.media!==t||m.matches){d.style.colorScheme = 'dark';c.add('dark')}else{d.style.colorScheme = 'light';c.add('light')}}else if(e){c.add(e|| '')}if(e==='light'||e==='dark')d.style.colorScheme=e}catch(e){}}()
+  </script>
+  
+  <div class="relative overflow-x-hidden" style="min-height: auto;">
+   <header class="sticky flex flex-wrap md:justify-start md:flex-nowrap z-[52] w-full py-4" style="background: var(--bg-surface); border-bottom: 1px solid var(--border-default); box-shadow: var(--shadow-sm);">
+    <nav aria-label="Global" class="relative max-w-7xl w-full flex flex-wrap justify-between basis-full items-center px-4 md:px-8 mx-auto">
+     <div class="flex items-center space-x-4">
+      <a href="/" class="text-lg font-semibold" style="color: var(--primary-600);">🎮 GAG Recipe</a>
+     </div>
+     
+     <div class="flex items-center space-x-6">
+      <a href="/" class="text-sm font-medium transition-colors duration-200" style="color: var(--text-secondary);" onmouseover="this.style.color='var(--primary-600)'" onmouseout="this.style.color='var(--text-secondary)'">Home</a>
+      <a href="/about.html" class="text-sm font-medium transition-colors duration-200" style="color: var(--text-secondary);" onmouseover="this.style.color='var(--primary-600)'" onmouseout="this.style.color='var(--text-secondary)'">About</a>
+      <a href="/blog/" class="text-sm font-medium transition-colors duration-200" style="color: var(--primary-600);">Blog</a>
+      <a href="/contact.html" class="text-sm font-medium transition-colors duration-200" style="color: var(--text-secondary);" onmouseover="this.style.color='var(--primary-600)'" onmouseout="this.style.color='var(--text-secondary)'">Contact</a>
+     </div>
+    </nav>
+   </header>
+
+   <main class="max-w-6xl mx-auto px-4 py-8">
+    <!-- Hero Section -->
+    <section class="text-center py-16 mb-12" style="background: linear-gradient(135deg, var(--primary-50) 0%, var(--secondary-50) 100%); border-radius: 20px;">
+     <div class="max-w-4xl mx-auto px-6">
+      <h1 class="text-4xl md:text-6xl font-bold mb-6" style="color: var(--primary-800);">
+       GAG Recipe Blog
+      </h1>
+      <p class="text-xl md:text-2xl leading-relaxed mb-8" style="color: var(--primary-700);">
+       Master the art of Grow a Garden with expert strategies, detailed recipe guides, and community insights
+      </p>
+      <div class="flex flex-wrap justify-center gap-4">
+       <span class="category-badge category-strategy">🎯 Strategies</span>
+       <span class="category-badge category-recipe">🍳 Recipes</span>
+       <span class="category-badge category-guide">📚 Guides</span>
+       <span class="category-badge category-community">👥 Community</span>
+      </div>
+     </div>
+    </section>
+
+    <!-- Featured Post -->
+    <section class="mb-12">
+     <h2 class="text-3xl font-bold mb-8 text-center" style="color: var(--primary-800);">Featured Article</h2>
+     <div class="bg-white rounded-2xl overflow-hidden blog-card" style="box-shadow: var(--shadow-lg); border: 1px solid var(--border-default);">
+      <div class="md:flex">
+       <div class="md:w-1/2 p-8 md:p-12">
+        <div class="flex items-center space-x-3 mb-4">
+         <span class="category-badge category-strategy">🎯 Strategy</span>
+         <span class="text-sm" style="color: var(--text-muted);">5 min read</span>
+        </div>
+        <h3 class="text-2xl md:text-3xl font-bold mb-4" style="color: var(--primary-800);">
+         Advanced Recipe Optimization Techniques for Maximum Efficiency
+        </h3>
+        <p class="text-lg leading-relaxed mb-6" style="color: var(--text-secondary);">
+         Discover the most effective strategies for optimizing your Grow a Garden recipe combinations to achieve faster cooking times and higher success rates. Learn from advanced players' techniques and data-driven insights.
+        </p>
+        <div class="flex items-center justify-between">
+         <div class="flex items-center space-x-3">
+          <div class="w-8 h-8 rounded-full flex items-center justify-center text-sm" style="background: var(--primary-500); color: white;">
+           A
+          </div>
+          <div>
+           <p class="font-medium text-sm" style="color: var(--text-primary);">Alex Chen</p>
+           <p class="text-xs" style="color: var(--text-muted);">Dec 15, 2024</p>
+          </div>
+         </div>
+         <a href="#" class="inline-flex items-center space-x-2 text-sm font-medium transition-colors duration-200" style="color: var(--primary-600);" onmouseover="this.style.color='var(--primary-700)'" onmouseout="this.style.color='var(--primary-600)'">
+          <span>Read More</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+          </svg>
+         </a>
+        </div>
+       </div>
+       <div class="md:w-1/2" style="background: linear-gradient(135deg, var(--primary-100) 0%, var(--secondary-100) 100%);">
+        <div class="h-full flex items-center justify-center p-12">
+         <div class="text-center">
+          <div class="text-6xl mb-4">🌱</div>
+          <div class="text-4xl mb-2">⚡</div>
+          <div class="text-2xl">🏆</div>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+
+    <!-- Blog Categories Filter -->
+    <section class="mb-8">
+     <div class="flex flex-wrap justify-center gap-4">
+      <button class="category-filter-btn active" data-category="all" style="padding: 8px 20px; border-radius: 20px; border: 2px solid var(--primary-500); background: var(--primary-500); color: white; font-weight: 600;">
+       All Articles
+      </button>
+      <button class="category-filter-btn" data-category="strategy" style="padding: 8px 20px; border-radius: 20px; border: 2px solid var(--primary-500); background: transparent; color: var(--primary-600); font-weight: 600;">
+       🎯 Strategies
+      </button>
+      <button class="category-filter-btn" data-category="recipe" style="padding: 8px 20px; border-radius: 20px; border: 2px solid var(--secondary-500); background: transparent; color: var(--secondary-600); font-weight: 600;">
+       🍳 Recipes
+      </button>
+      <button class="category-filter-btn" data-category="guide" style="padding: 8px 20px; border-radius: 20px; border: 2px solid var(--neutral-500); background: transparent; color: var(--neutral-600); font-weight: 600;">
+       📚 Guides
+      </button>
+      <button class="category-filter-btn" data-category="community" style="padding: 8px 20px; border-radius: 20px; border: 2px solid var(--accent-500); background: transparent; color: var(--accent-600); font-weight: 600;">
+       👥 Community
+      </button>
+     </div>
+    </section>
+
+    <!-- Blog Grid -->
+    <section>
+     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Article 1 -->
+      <article class="bg-white rounded-xl overflow-hidden blog-card" style="box-shadow: var(--shadow-md); border: 1px solid var(--border-default);" data-category="recipe">
+       <div class="h-48 flex items-center justify-center text-4xl" style="background: linear-gradient(135deg, var(--secondary-100) 0%, var(--secondary-200) 100%);">
+        🥗🌿
+       </div>
+       <div class="p-6">
+        <div class="flex items-center space-x-3 mb-3">
+         <span class="category-badge category-recipe">🍳 Recipe</span>
+         <span class="text-sm" style="color: var(--text-muted);">7 min read</span>
+        </div>
+        <h3 class="text-xl font-bold mb-3" style="color: var(--text-primary);">
+         Perfect Salad Combinations: A Complete Guide
+        </h3>
+        <p class="text-sm leading-relaxed mb-4" style="color: var(--text-secondary);">
+         Master the art of creating perfect salad recipes with optimal ingredient combinations and timing strategies.
+        </p>
+        <div class="flex items-center justify-between">
+         <div class="flex items-center space-x-2">
+          <div class="w-6 h-6 rounded-full flex items-center justify-center text-xs" style="background: var(--secondary-500); color: white;">S</div>
+          <span class="text-xs" style="color: var(--text-muted);">Sarah M.</span>
+         </div>
+         <span class="text-xs" style="color: var(--text-muted);">Dec 12, 2024</span>
+        </div>
+       </div>
+      </article>
+
+      <!-- Article 2 -->
+      <article class="bg-white rounded-xl overflow-hidden blog-card" style="box-shadow: var(--shadow-md); border: 1px solid var(--border-default);" data-category="strategy">
+       <div class="h-48 flex items-center justify-center text-4xl" style="background: linear-gradient(135deg, var(--primary-100) 0%, var(--primary-200) 100%);">
+        ⚡🎯
+       </div>
+       <div class="p-6">
+        <div class="flex items-center space-x-3 mb-3">
+         <span class="category-badge category-strategy">🎯 Strategy</span>
+         <span class="text-sm" style="color: var(--text-muted);">4 min read</span>
+        </div>
+        <h3 class="text-xl font-bold mb-3" style="color: var(--text-primary);">
+         Speed Running Techniques for Beginners
+        </h3>
+        <p class="text-sm leading-relaxed mb-4" style="color: var(--text-secondary);">
+         Learn essential speed running strategies that can dramatically reduce your recipe completion times.
+        </p>
+        <div class="flex items-center justify-between">
+         <div class="flex items-center space-x-2">
+          <div class="w-6 h-6 rounded-full flex items-center justify-center text-xs" style="background: var(--primary-500); color: white;">M</div>
+          <span class="text-xs" style="color: var(--text-muted);">Marcus J.</span>
+         </div>
+         <span class="text-xs" style="color: var(--text-muted);">Dec 10, 2024</span>
+        </div>
+       </div>
+      </article>
+
+      <!-- Article 3 -->
+      <article class="bg-white rounded-xl overflow-hidden blog-card" style="box-shadow: var(--shadow-md); border: 1px solid var(--border-default);" data-category="guide">
+       <div class="h-48 flex items-center justify-center text-4xl" style="background: linear-gradient(135deg, var(--neutral-100) 0%, var(--neutral-200) 100%);">
+        📚💡
+       </div>
+       <div class="p-6">
+        <div class="flex items-center space-x-3 mb-3">
+         <span class="category-badge category-guide">📚 Guide</span>
+         <span class="text-sm" style="color: var(--text-muted);">12 min read</span>
+        </div>
+        <h3 class="text-xl font-bold mb-3" style="color: var(--text-primary);">
+         Understanding Recipe Mechanics: From Novice to Expert
+        </h3>
+        <p class="text-sm leading-relaxed mb-4" style="color: var(--text-secondary);">
+         Deep dive into the underlying mechanics that govern recipe success rates and optimization strategies.
+        </p>
+        <div class="flex items-center justify-between">
+         <div class="flex items-center space-x-2">
+          <div class="w-6 h-6 rounded-full flex items-center justify-center text-xs" style="background: var(--neutral-600); color: white;">E</div>
+          <span class="text-xs" style="color: var(--text-muted);">Emma W.</span>
+         </div>
+         <span class="text-xs" style="color: var(--text-muted);">Dec 8, 2024</span>
+        </div>
+       </div>
+      </article>
+
+      <!-- Article 4 -->
+      <article class="bg-white rounded-xl overflow-hidden blog-card" style="box-shadow: var(--shadow-md); border: 1px solid var(--border-default);" data-category="community">
+       <div class="h-48 flex items-center justify-center text-4xl" style="background: linear-gradient(135deg, rgba(252, 129, 129, 0.1) 0%, rgba(252, 129, 129, 0.2) 100%);">
+        👥🌟
+       </div>
+       <div class="p-6">
+        <div class="flex items-center space-x-3 mb-3">
+         <span class="category-badge category-community">👥 Community</span>
+         <span class="text-sm" style="color: var(--text-muted);">6 min read</span>
+        </div>
+        <h3 class="text-xl font-bold mb-3" style="color: var(--text-primary);">
+         Community Spotlight: Player Success Stories
+        </h3>
+        <p class="text-sm leading-relaxed mb-4" style="color: var(--text-secondary);">
+         Celebrating amazing achievements from our community members and the strategies that led to their success.
+        </p>
+        <div class="flex items-center justify-between">
+         <div class="flex items-center space-x-2">
+          <div class="w-6 h-6 rounded-full flex items-center justify-center text-xs" style="background: var(--accent-500); color: white;">A</div>
+          <span class="text-xs" style="color: var(--text-muted);">Alex C.</span>
+         </div>
+         <span class="text-xs" style="color: var(--text-muted);">Dec 5, 2024</span>
+        </div>
+       </div>
+      </article>
+
+      <!-- Article 5 -->
+      <article class="bg-white rounded-xl overflow-hidden blog-card" style="box-shadow: var(--shadow-md); border: 1px solid var(--border-default);" data-category="recipe">
+       <div class="h-48 flex items-center justify-center text-4xl" style="background: linear-gradient(135deg, var(--secondary-100) 0%, var(--secondary-200) 100%);">
+        🍰✨
+       </div>
+       <div class="p-6">
+        <div class="flex items-center space-x-3 mb-3">
+         <span class="category-badge category-recipe">🍳 Recipe</span>
+         <span class="text-sm" style="color: var(--text-muted);">8 min read</span>
+        </div>
+        <h3 class="text-xl font-bold mb-3" style="color: var(--text-primary);">
+         Dessert Mastery: Advanced Cake and Pie Techniques
+        </h3>
+        <p class="text-sm leading-relaxed mb-4" style="color: var(--text-secondary);">
+         Unlock the secrets to creating perfect desserts with professional tips and tested combinations.
+        </p>
+        <div class="flex items-center justify-between">
+         <div class="flex items-center space-x-2">
+          <div class="w-6 h-6 rounded-full flex items-center justify-center text-xs" style="background: var(--secondary-500); color: white;">S</div>
+          <span class="text-xs" style="color: var(--text-muted);">Sarah M.</span>
+         </div>
+         <span class="text-xs" style="color: var(--text-muted);">Dec 3, 2024</span>
+        </div>
+       </div>
+      </article>
+
+      <!-- Article 6 -->
+      <article class="bg-white rounded-xl overflow-hidden blog-card" style="box-shadow: var(--shadow-md); border: 1px solid var(--border-default);" data-category="strategy">
+       <div class="h-48 flex items-center justify-center text-4xl" style="background: linear-gradient(135deg, var(--primary-100) 0%, var(--primary-200) 100%);">
+        📊🔧
+       </div>
+       <div class="p-6">
+        <div class="flex items-center space-x-3 mb-3">
+         <span class="category-badge category-strategy">🎯 Strategy</span>
+         <span class="text-sm" style="color: var(--text-muted);">9 min read</span>
+        </div>
+        <h3 class="text-xl font-bold mb-3" style="color: var(--text-primary);">
+         Data-Driven Recipe Analysis and Optimization
+        </h3>
+        <p class="text-sm leading-relaxed mb-4" style="color: var(--text-secondary);">
+         Using statistical analysis and community data to identify the most effective recipe patterns and strategies.
+        </p>
+        <div class="flex items-center justify-between">
+         <div class="flex items-center space-x-2">
+          <div class="w-6 h-6 rounded-full flex items-center justify-center text-xs" style="background: var(--primary-500); color: white;">E</div>
+          <span class="text-xs" style="color: var(--text-muted);">Emma W.</span>
+         </div>
+         <span class="text-xs" style="color: var(--text-muted);">Dec 1, 2024</span>
+        </div>
+       </div>
+      </article>
+     </div>
+
+     <!-- Load More Button -->
+     <div class="text-center mt-12">
+      <button class="px-8 py-3 rounded-lg font-semibold transition-all duration-200" style="background: var(--primary-500); color: white; border: 2px solid var(--primary-500);" onmouseover="this.style.background='var(--primary-600)'; this.style.borderColor='var(--primary-600)'" onmouseout="this.style.background='var(--primary-500)'; this.style.borderColor='var(--primary-500)'">
+       Load More Articles
+      </button>
+     </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="mt-16">
+     <div class="bg-gradient-to-r from-green-500 to-emerald-600 rounded-2xl p-8 md:p-12 text-white text-center">
+      <h2 class="text-3xl font-bold mb-4">Stay Updated with GAG Recipe</h2>
+      <p class="text-lg mb-8 opacity-90">Get the latest recipe guides, strategies, and community highlights delivered to your inbox!</p>
+      <div class="max-w-md mx-auto flex space-x-4">
+       <input type="email" placeholder="Enter your email" class="flex-1 px-4 py-3 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-white">
+       <button class="px-6 py-3 bg-white text-green-600 font-semibold rounded-lg hover:bg-gray-100 transition-colors duration-200">
+        Subscribe
+       </button>
+      </div>
+      <p class="text-sm mt-4 opacity-75">No spam, unsubscribe anytime</p>
+     </div>
+    </section>
+   </main>
+
+   <!-- Footer -->
+   <footer class="bg-white border-t border-gray-200 py-8 mt-12">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+     <div class="flex flex-wrap justify-center items-center space-x-6 mb-4">
+      <a href="/" class="text-gray-600 hover:text-green-600 transition-colors duration-200">Home</a>
+      <a href="/about.html" class="text-gray-600 hover:text-green-600 transition-colors duration-200">About</a>
+      <a href="/blog/" class="text-green-600 font-semibold">Blog</a>
+      <a href="/contact.html" class="text-gray-600 hover:text-green-600 transition-colors duration-200">Contact</a>
+      <a href="/privacy.html" class="text-gray-600 hover:text-green-600 transition-colors duration-200">Privacy</a>
+      <a href="/terms.html" class="text-gray-600 hover:text-green-600 transition-colors duration-200">Terms</a>
+     </div>
+     <p class="text-gray-500 text-sm">
+      © 2024 GAG Recipe. All rights reserved.
+     </p>
+    </div>
+   </footer>
+  </div>
+
+  <script>
+   // Category Filter Functionality
+   document.addEventListener('DOMContentLoaded', function() {
+    const filterButtons = document.querySelectorAll('.category-filter-btn');
+    const articles = document.querySelectorAll('article[data-category]');
+
+    filterButtons.forEach(button => {
+     button.addEventListener('click', function() {
+      const category = this.dataset.category;
+      
+      // Update active button
+      filterButtons.forEach(btn => {
+       btn.classList.remove('active');
+       btn.style.background = 'transparent';
+       if (btn.dataset.category === 'strategy') {
+        btn.style.color = 'var(--primary-600)';
+       } else if (btn.dataset.category === 'recipe') {
+        btn.style.color = 'var(--secondary-600)';
+       } else if (btn.dataset.category === 'guide') {
+        btn.style.color = 'var(--neutral-600)';
+       } else if (btn.dataset.category === 'community') {
+        btn.style.color = 'var(--accent-600)';
+       } else {
+        btn.style.color = 'var(--primary-600)';
+       }
+      });
+      
+      this.classList.add('active');
+      if (category === 'strategy') {
+       this.style.background = 'var(--primary-500)';
+       this.style.color = 'white';
+      } else if (category === 'recipe') {
+       this.style.background = 'var(--secondary-500)';
+       this.style.color = 'white';
+      } else if (category === 'guide') {
+       this.style.background = 'var(--neutral-500)';
+       this.style.color = 'white';
+      } else if (category === 'community') {
+       this.style.background = 'var(--accent-500)';
+       this.style.color = 'white';
+      } else {
+       this.style.background = 'var(--primary-500)';
+       this.style.color = 'white';
+      }
+      
+      // Filter articles
+      articles.forEach(article => {
+       if (category === 'all' || article.dataset.category === category) {
+        article.style.display = 'block';
+       } else {
+        article.style.display = 'none';
+       }
+      });
+     });
+    });
+   });
+  </script>
+ </body>
+</html>
