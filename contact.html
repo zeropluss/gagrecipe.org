@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
+  <meta name="theme-color" content="#facc15"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+  <meta name="format-detection" content="telephone=no"/>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+  
+  <title>Contact Us - GAG Recipe | Get in Touch</title>
+  <meta name="description" content="Contact GAG Recipe for support, feedback, or collaboration opportunities. Connect with our team through our contact form or social media channels."/>
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PE1EH18M2G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-PE1EH18M2G');
+  </script>
+
+  <script defer data-domain="gagrecipe.org" src="https://click.pageview.click/js/script.js"></script>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="color-mapping.css">
+  <style>
+    /* Professional Garden Theme Color System */
+    :root {
+      /* ===== 1. Primary Colors (Green - Garden Theme) ===== */
+      --primary-50: #f0fdf4;
+      --primary-100: #dcfce7;
+      --primary-200: #bbf7d0;
+      --primary-300: #86efac;
+      --primary-400: #4ade80;
+      --primary-500: #22c55e;
+      --primary-600: #16a34a;
+      --primary-700: #15803d;
+      --primary-800: #166534;
+      --primary-900: #14532d;
+
+      /* ===== 2. Secondary Colors (Earth Brown - Warmth) ===== */
+      --secondary-50: #fef3e2;
+      --secondary-100: #fde7c7;
+      --secondary-200: #fbd38d;
+      --secondary-300: #f5b054;
+      --secondary-400: #ed8936;
+      --secondary-500: #dd6b20;
+      --secondary-600: #c05621;
+      --secondary-700: #9c4221;
+      --secondary-800: #7b341e;
+      --secondary-900: #65351b;
+      
+      /* ===== 3. Accent Colors (Tomato Red - Appetite) ===== */
+      --accent-400: #fc8181;
+      --accent-500: #f56565;
+      --accent-600: #e53e3e;
+
+      /* ===== 4. Neutral Colors (Slate Gray - Professional) ===== */
+      --neutral-50: #f8fafc;
+      --neutral-100: #f1f5f9;
+      --neutral-200: #e2e8f0;
+      --neutral-300: #cbd5e1;
+      --neutral-400: #94a3b8;
+      --neutral-500: #64748b;
+      --neutral-600: #475569;
+      --neutral-700: #334155;
+      --neutral-800: #1e293b;
+      --neutral-900: #0f172a;
+
+      /* ===== 5. Semantic Colors ===== */
+      --success: #22c55e;
+      --warning: #f59e0b;
+      --error: #ef4444;
+      --info: #3b82f6;
+
+      /* ===== 6. Applied Colors ===== */
+      --bg-body: var(--neutral-50);
+      --bg-surface: #ffffff;
+      --bg-overlay: rgba(0, 0, 0, 0.5);
+      --text-primary: var(--neutral-800);
+      --text-secondary: var(--neutral-600);
+      --text-muted: var(--neutral-500);
+      --border-default: var(--neutral-200);
+      --border-hover: var(--neutral-300);
+      
+      /* ===== 7. Shadows ===== */
+      --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+      --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+      --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+      --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    }
+    
+    body { 
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      background: var(--bg-body);
+      color: var(--text-primary);
+      margin: 0;
+      padding: 0;
+    }
+
+    .form-input {
+      width: 100%;
+      padding: 12px 16px;
+      border: 1px solid var(--border-default);
+      border-radius: 8px;
+      font-size: 16px;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      background: var(--bg-surface);
+      color: var(--text-primary);
+    }
+
+    .form-input:focus {
+      outline: none;
+      border-color: var(--primary-500);
+      box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.1);
+    }
+
+    .form-textarea {
+      width: 100%;
+      padding: 12px 16px;
+      border: 1px solid var(--border-default);
+      border-radius: 8px;
+      font-size: 16px;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    .form-textarea:focus {
+      outline: none;
+      border-color: var(--primary-500);
+      box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.1);
+    }
+
+    .btn-primary {
+      background: var(--primary-500);
+      color: white;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s, transform 0.2s;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-600);
+      transform: translateY(-1px);
+    }
+
+    .social-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      text-decoration: none;
+      font-size: 24px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .social-link:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-lg);
+    }
+  </style>
+ </head>
+
+ <body>
+  <script>
+   !function(){try{var d=document.documentElement,c=d.classList;c.remove('light','dark');var e=localStorage.getItem('theme');if('system'===e||(!e&&true)){var t='(prefers-color-scheme: dark)',m=window.matchMedia(t);if(m.media!==t||m.matches){d.style.colorScheme = 'dark';c.add('dark')}else{d.style.colorScheme = 'light';c.add('light')}}else if(e){c.add(e|| '')}if(e==='light'||e==='dark')d.style.colorScheme=e}catch(e){}}()
+  </script>
+  
+  <div class="relative overflow-x-hidden" style="min-height: auto;">
+   <header class="sticky flex flex-wrap md:justify-start md:flex-nowrap z-[52] w-full py-4" style="background: var(--bg-surface); border-bottom: 1px solid var(--border-default); box-shadow: var(--shadow-sm);">
+    <nav aria-label="Global" class="relative max-w-7xl w-full flex flex-wrap justify-between basis-full items-center px-4 md:px-8 mx-auto">
+     <div class="flex items-center space-x-4">
+      <a href="/" class="text-lg font-semibold" style="color: var(--primary-600);">🎮 GAG Recipe</a>
+     </div>
+     
+     <div class="flex items-center space-x-6">
+      <a href="/" class="text-sm font-medium transition-colors duration-200" style="color: var(--text-secondary);" onmouseover="this.style.color='var(--primary-600)'" onmouseout="this.style.color='var(--text-secondary)'">Home</a>
+      <a href="/about.html" class="text-sm font-medium transition-colors duration-200" style="color: var(--text-secondary);" onmouseover="this.style.color='var(--primary-600)'" onmouseout="this.style.color='var(--text-secondary)'">About</a>
+      <a href="/blog/" class="text-sm font-medium transition-colors duration-200" style="color: var(--text-secondary);" onmouseover="this.style.color='var(--primary-600)'" onmouseout="this.style.color='var(--text-secondary)'">Blog</a>
+      <a href="/contact.html" class="text-sm font-medium transition-colors duration-200" style="color: var(--primary-600);">Contact</a>
+     </div>
+    </nav>
+   </header>
+
+   <main class="max-w-4xl mx-auto px-4 py-8">
+    <!-- Hero Section -->
+    <section class="text-center py-12 mb-12" style="background: linear-gradient(135deg, var(--primary-50) 0%, var(--secondary-50) 100%); border-radius: 20px;">
+     <div class="max-w-3xl mx-auto px-6">
+      <h1 class="text-4xl md:text-5xl font-bold mb-6" style="color: var(--primary-800);">
+       Get in Touch
+      </h1>
+      <p class="text-xl md:text-2xl leading-relaxed" style="color: var(--primary-700);">
+       We'd love to hear from you! Share your feedback, ask questions, or collaborate with us.
+      </p>
+     </div>
+    </section>
+
+    <div class="grid lg:grid-cols-2 gap-12">
+     <!-- Contact Form -->
+     <section>
+      <div class="bg-white rounded-xl p-8" style="box-shadow: var(--shadow-lg); border: 1px solid var(--border-default);">
+       <h2 class="text-2xl font-bold mb-6 flex items-center" style="color: var(--primary-800);">
+        <span class="mr-3 text-3xl">📧</span>
+        Send us a Message
+       </h2>
+       
+       <form id="contactForm" class="space-y-6">
+        <div>
+         <label for="name" class="block text-sm font-medium mb-2" style="color: var(--text-primary);">Name *</label>
+         <input type="text" id="name" name="name" required class="form-input" placeholder="Your full name">
+        </div>
+        
+        <div>
+         <label for="email" class="block text-sm font-medium mb-2" style="color: var(--text-primary);">Email *</label>
+         <input type="email" id="email" name="email" required class="form-input" placeholder="your@email.com">
+        </div>
+        
+        <div>
+         <label for="subject" class="block text-sm font-medium mb-2" style="color: var(--text-primary);">Subject *</label>
+         <select id="subject" name="subject" required class="form-input">
+          <option value="">Select a topic...</option>
+          <option value="general">General Inquiry</option>
+          <option value="bug">Bug Report</option>
+          <option value="recipe">Recipe Suggestion</option>
+          <option value="collaboration">Collaboration</option>
+          <option value="feedback">Feedback</option>
+          <option value="other">Other</option>
+         </select>
+        </div>
+        
+        <div>
+         <label for="message" class="block text-sm font-medium mb-2" style="color: var(--text-primary);">Message *</label>
+         <textarea id="message" name="message" required class="form-textarea" placeholder="Tell us about your inquiry, feedback, or how we can help you..."></textarea>
+        </div>
+        
+        <button type="submit" class="btn-primary w-full">
+         Send Message
+        </button>
+       </form>
+       
+       <div id="formMessage" class="mt-4 p-4 rounded-lg hidden">
+        <!-- Success/error message will appear here -->
+       </div>
+      </div>
+     </section>
+
+     <!-- Contact Information -->
+     <section>
+      <div class="space-y-8">
+       <!-- Direct Contact -->
+       <div class="bg-white rounded-xl p-8" style="box-shadow: var(--shadow-lg); border: 1px solid var(--border-default);">
+        <h2 class="text-2xl font-bold mb-6 flex items-center" style="color: var(--primary-800);">
+         <span class="mr-3 text-3xl">📞</span>
+         Direct Contact
+        </h2>
+        
+        <div class="space-y-4">
+         <div class="flex items-center space-x-3">
+          <div class="w-10 h-10 rounded-full flex items-center justify-center" style="background: var(--primary-100); color: var(--primary-600);">
+           📧
+          </div>
+          <div>
+           <p class="font-medium" style="color: var(--text-primary);">Email</p>
+           <a href="mailto:hello@gagrecipe.org" class="text-sm" style="color: var(--primary-600);">hello@gagrecipe.org</a>
+          </div>
+         </div>
+         
+         <div class="flex items-center space-x-3">
+          <div class="w-10 h-10 rounded-full flex items-center justify-center" style="background: var(--secondary-100); color: var(--secondary-600);">
+           🕒
+          </div>
+          <div>
+           <p class="font-medium" style="color: var(--text-primary);">Response Time</p>
+           <p class="text-sm" style="color: var(--text-secondary);">Usually within 24 hours</p>
+          </div>
+         </div>
+        </div>
+       </div>
+
+       <!-- Social Media -->
+       <div class="bg-white rounded-xl p-8" style="box-shadow: var(--shadow-lg); border: 1px solid var(--border-default);">
+        <h2 class="text-2xl font-bold mb-6 flex items-center" style="color: var(--primary-800);">
+         <span class="mr-3 text-3xl">🌐</span>
+         Follow Us
+        </h2>
+        
+        <p class="text-sm mb-6" style="color: var(--text-secondary);">
+         Stay connected with us on social media for the latest updates, recipe releases, and community highlights.
+        </p>
+        
+        <div class="flex space-x-4">
+         <a href="https://twitter.com/gagrecipe" class="social-link" style="background: #1DA1F2; color: white;" title="Follow us on Twitter">
+          🐦
+         </a>
+         <a href="https://discord.gg/gagrecipe" class="social-link" style="background: #5865F2; color: white;" title="Join our Discord">
+          💬
+         </a>
+         <a href="https://github.com/gagrecipe" class="social-link" style="background: var(--neutral-800); color: white;" title="View our GitHub">
+          💻
+         </a>
+         <a href="https://youtube.com/@gagrecipe" class="social-link" style="background: #FF0000; color: white;" title="Watch our YouTube channel">
+          📺
+         </a>
+        </div>
+       </div>
+
+       <!-- Community -->
+       <div class="bg-white rounded-xl p-8" style="box-shadow: var(--shadow-lg); border: 1px solid var(--border-default);">
+        <h2 class="text-2xl font-bold mb-6 flex items-center" style="color: var(--primary-800);">
+         <span class="mr-3 text-3xl">👥</span>
+         Join Our Community
+        </h2>
+        
+        <p class="text-sm mb-4" style="color: var(--text-secondary);">
+         Connect with other Grow a Garden players, share your favorite recipes, and get help from experienced community members.
+        </p>
+        
+        <div class="space-y-3">
+         <a href="https://discord.gg/gagrecipe" class="block p-3 rounded-lg border transition-colors duration-200 hover:border-blue-300 hover:bg-blue-50">
+          <div class="flex items-center space-x-3">
+           <span class="text-xl">💬</span>
+           <div>
+            <p class="font-medium text-sm" style="color: var(--text-primary);">Discord Server</p>
+            <p class="text-xs" style="color: var(--text-secondary);">Real-time chat and community discussions</p>
+           </div>
+          </div>
+         </a>
+         
+         <a href="/blog/" class="block p-3 rounded-lg border transition-colors duration-200 hover:border-green-300 hover:bg-green-50">
+          <div class="flex items-center space-x-3">
+           <span class="text-xl">📚</span>
+           <div>
+            <p class="font-medium text-sm" style="color: var(--text-primary);">Blog & Guides</p>
+            <p class="text-xs" style="color: var(--text-secondary);">In-depth tutorials and strategy guides</p>
+           </div>
+          </div>
+         </a>
+        </div>
+       </div>
+      </div>
+     </section>
+    </div>
+
+    <!-- FAQ Section -->
+    <section class="mt-12">
+     <div class="bg-white rounded-xl p-8" style="box-shadow: var(--shadow-lg); border: 1px solid var(--border-default);">
+      <h2 class="text-2xl font-bold mb-8 flex items-center" style="color: var(--primary-800);">
+       <span class="mr-3 text-3xl">❓</span>
+       Frequently Asked Questions
+      </h2>
+      
+      <div class="space-y-6">
+       <div>
+        <h3 class="font-bold mb-2" style="color: var(--text-primary);">How quickly do you respond to messages?</h3>
+        <p class="text-sm" style="color: var(--text-secondary);">We typically respond to all inquiries within 24 hours during business days. For urgent matters, you can also reach us through Discord for faster assistance.</p>
+       </div>
+       
+       <div>
+        <h3 class="font-bold mb-2" style="color: var(--text-primary);">Can I suggest new recipes or features?</h3>
+        <p class="text-sm" style="color: var(--text-secondary);">Absolutely! We love hearing from our community. Use the contact form above with "Recipe Suggestion" as the subject, or join our Discord server to discuss ideas with other players.</p>
+       </div>
+       
+       <div>
+        <h3 class="font-bold mb-2" style="color: var(--text-primary);">Do you offer collaboration opportunities?</h3>
+        <p class="text-sm" style="color: var(--text-secondary);">Yes! We're always interested in collaborating with content creators, game developers, and community leaders. Select "Collaboration" in the contact form to discuss opportunities.</p>
+       </div>
+       
+       <div>
+        <h3 class="font-bold mb-2" style="color: var(--text-primary);">How can I report a bug or incorrect recipe information?</h3>
+        <p class="text-sm" style="color: var(--text-secondary);">Please use the "Bug Report" option in the contact form and provide as much detail as possible. Include screenshots if applicable, and we'll investigate immediately.</p>
+       </div>
+      </div>
+     </div>
+    </section>
+   </main>
+
+   <!-- Footer -->
+   <footer class="bg-white border-t border-gray-200 py-8 mt-12">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+     <div class="flex flex-wrap justify-center items-center space-x-6 mb-4">
+      <a href="/" class="text-gray-600 hover:text-green-600 transition-colors duration-200">Home</a>
+      <a href="/about.html" class="text-gray-600 hover:text-green-600 transition-colors duration-200">About</a>
+      <a href="/blog/" class="text-gray-600 hover:text-green-600 transition-colors duration-200">Blog</a>
+      <a href="/contact.html" class="text-green-600 font-semibold">Contact</a>
+      <a href="/privacy.html" class="text-gray-600 hover:text-green-600 transition-colors duration-200">Privacy</a>
+      <a href="/terms.html" class="text-gray-600 hover:text-green-600 transition-colors duration-200">Terms</a>
+     </div>
+     <p class="text-gray-500 text-sm">
+      © 2024 GAG Recipe. All rights reserved.
+     </p>
+    </div>
+   </footer>
+  </div>
+
+  <script>
+   document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const messageDiv = document.getElementById('formMessage');
+    messageDiv.style.background = 'var(--success)';
+    messageDiv.style.color = 'white';
+    messageDiv.innerHTML = '<p><strong>Message sent successfully!</strong> We\'ll get back to you within 24 hours.</p>';
+    messageDiv.classList.remove('hidden');
+    
+    // Reset form
+    this.reset();
+    
+    // Hide message after 5 seconds
+    setTimeout(() => {
+     messageDiv.classList.add('hidden');
+    }, 5000);
+   });
+  </script>
+ </body>
+</html>
