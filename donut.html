@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
+  <meta name="theme-color" content="#facc15"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+  <meta name="format-detection" content="telephone=no"/>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PE1EH18M2G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-PE1EH18M2G');
+  </script>
+
+  <script defer data-domain="gagrecipe.org" src="https://click.pageview.click/js/script.js"></script>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="color-mapping.css">
+  <style>
+    /* Professional Garden Theme Color System */
+    :root {
+      /* ===== 1. Primary Colors (Green - Garden Theme) ===== */
+      --primary-50: #f0fdf4;
+      --primary-100: #dcfce7;
+      --primary-200: #bbf7d0;
+      --primary-300: #86efac;
+      --primary-400: #4ade80;
+      --primary-500: #22c55e;
+      --primary-600: #16a34a;
+      --primary-700: #15803d;
+      --primary-800: #166534;
+      --primary-900: #14532d;
+
+      /* ===== 2. Secondary Colors (Earth Brown - Warmth) ===== */
+      --secondary-50: #fef3e2;
+      --secondary-100: #fde7c7;
+      --secondary-200: #fbd38d;
+      --secondary-300: #f5b054;
+      --secondary-400: #ed8936;
+      --secondary-500: #dd6b20;
+      --secondary-600: #c05621;
+      --secondary-700: #9c4221;
+      --secondary-800: #7b341e;
+      --secondary-900: #65351b;
+      
+      /* ===== 3. Accent Colors (Tomato Red - Appetite) ===== */
+      --accent-400: #fc8181;
+      --accent-500: #f56565;
+      --accent-600: #e53e3e;
+
+      /* ===== 4. Neutral Colors (Slate Gray - Professional) ===== */
+      --neutral-50: #f8fafc;
+      --neutral-100: #f1f5f9;
+      --neutral-200: #e2e8f0;
+      --neutral-300: #cbd5e1;
+      --neutral-400: #94a3b8;
+      --neutral-500: #64748b;
+      --neutral-600: #475569;
+      --neutral-700: #334155;
+      --neutral-800: #1e293b;
+      --neutral-900: #0f172a;
+
+      /* ===== 5. Semantic Colors ===== */
+      --success: #22c55e;
+      --warning: #f59e0b;
+      --error: #ef4444;
+      --info: #3b82f6;
+
+      /* ===== 6. Applied Colors ===== */
+      --bg-body: var(--neutral-50);
+      --bg-surface: #ffffff;
+      --bg-overlay: rgba(0, 0, 0, 0.5);
+      --text-primary: var(--neutral-800);
+      --text-secondary: var(--neutral-600);
+      --text-muted: var(--neutral-500);
+      --border-default: var(--neutral-200);
+      --border-hover: var(--neutral-300);
+      
+      /* ===== 7. Shadows ===== */
+      --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+      --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+      --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+      --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+
+      /* ===== 8. Recipe Category Colors ===== */
+      /* Vegetarian/Salads - Use primary green */
+      --recipe-veg: var(--primary-500);
+      --recipe-veg-light: var(--primary-100);
+      --recipe-veg-dark: var(--primary-700);
+      
+      /* Meat dishes - Use warm brown */
+      --recipe-meat: var(--secondary-500);
+      --recipe-meat-light: var(--secondary-100);
+      --recipe-meat-dark: var(--secondary-700);
+      
+      /* Desserts - Soft pink */
+      --recipe-dessert: #ec4899;
+      --recipe-dessert-light: #fce7f3;
+      --recipe-dessert-dark: #be185d;
+      
+      /* Drinks/Seafood - Refreshing blue */
+      --recipe-drink: #3b82f6;
+      --recipe-drink-light: #dbeafe;
+      --recipe-drink-dark: #1e40af;
+    }
+    
+    /* Custom styles */
+    html, body { 
+      height: auto !important;
+      min-height: 0 !important;
+    }
+    
+    body { 
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      background: var(--bg-body);
+      color: var(--text-primary);
+      margin: 0;
+      padding: 0;
+    }
+  </style>
+  
+  <title>Donut Recipes - GAG Recipe Complete Guide 2025</title>
+  <meta content="Master every donut recipe in Grow a Garden! Complete donut recipe guide with pro tips, ingredients, and cooking strategies for all GAG donut combinations." name="description"/>
+  <link href="https://gagrecipe.org/donut.html" rel="canonical"/>
+  <meta content="GAG Donut Recipes 2025 - Complete Guide" property="og:title"/>
+  <meta content="Master every donut recipe in Grow a Garden! Complete donut recipe guide with pro tips and secret strategies." property="og:description"/>
+  <meta content="https://gagrecipe.org/donut.html" property="og:url"/>
+  <meta content="website" property="og:type"/>
+  <meta content="summary" name="twitter:card"/>
+  <meta content="GAG Donut Recipes 2025 - Complete Guide" name="twitter:title"/>
+  <meta content="Master every donut recipe in Grow a Garden! Complete donut recipe guide with pro tips and secret strategies." name="twitter:description"/>
+  <meta property="og:image" content="https://gagrecipe.org/logo/og-image.png"/>
+  <meta name="author" content="GAG Recipe Team"/>
+  <meta name="keywords" content="GAG donut recipe, Grow a Garden donut, GAG cooking guide, donut combinations, Garden cooking game"/>
+  <meta property="og:site_name" content="GAG Recipe - Complete Guide"/>
+  <meta property="og:locale" content="en_US"/>
+  
+  <!-- Favicon and App Icons -->
+  <link href="/logo/favicon.ico" rel="icon" sizes="any" type="image/x-icon"/>
+  <link href="/logo/favicon.svg" rel="icon" type="image/svg+xml"/>
+  <link href="/logo/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+  <link href="/logo/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+  <link href="/logo/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+  
+  <!-- Structured Data for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "GAG Donut Recipe Collection",
+    "description": "Complete collection of all Grow a Garden donut recipes",
+    "itemListElement": [
+      {
+        "@type": "Recipe",
+        "position": 1,
+        "name": "Classic Glazed Donut",
+        "description": "GAG Classic Glazed Donut recipe - Flour + Sugar + Oil + Glaze",
+        "recipeIngredient": ["Flour", "Sugar", "Oil", "Glaze"],
+        "recipeCategory": "Donut",
+        "url": "https://gagrecipe.org/donut.html#classic-glazed-donut"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <script>
+   !function(){try{var d=document.documentElement,c=d.classList;c.remove('light','dark');var e=localStorage.getItem('theme');if('system'===e||(!e&&true)){var t='(prefers-color-scheme: dark)',m=window.matchMedia(t);if(m.media!==t||m.matches){d.style.colorScheme = 'dark';c.add('dark')}else{d.style.colorScheme = 'light';c.add('light')}}else if(e){c.add(e|| '')}if(e==='light'||e==='dark')d.style.colorScheme=e}catch(e){}}()
+  </script>
+  
+  <div class="relative overflow-x-hidden" style="min-height: auto;">
+    <header class="sticky flex flex-wrap md:justify-start md:flex-nowrap z-[52] w-full py-4" style="background: var(--bg-surface); border-bottom: 1px solid var(--border-default); box-shadow: var(--shadow-sm);">
+      <nav aria-label="Global" class="relative max-w-7xl w-full flex flex-wrap justify-between basis-full items-center px-4 md:px-8 mx-auto">
+        <div class="flex items-center space-x-4">
+          <a href="index.html" class="text-lg font-semibold" style="color: var(--primary-600);">🎮 GAG Recipe</a>
+        </div>
+        
+        <!-- Navigation Menu -->
+        <div class="flex items-center space-x-6">
+          <a href="index.html" class="text-sm font-medium transition-colors duration-200 hover:text-green-600" style="color: var(--text-secondary);">Home</a>
+          <a href="#donut-recipes" class="text-sm font-medium transition-colors duration-200" style="color: var(--primary-600);">Donut Recipes</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 md:px-8 py-8">
+      <!-- Hero Section -->
+      <div class="text-center mb-12">
+        <div class="inline-flex items-center px-4 py-2 rounded-full text-sm font-medium mb-4" style="background: var(--recipe-dessert-light); color: var(--recipe-dessert-dark); border: 1px solid #f9a8d4;">
+          <span class="mr-2">🍩</span>
+          Donut Recipes Collection
+        </div>
+        <h1 class="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-pink-500 to-yellow-500 bg-clip-text text-transparent">
+          Master GAG Donut Recipes
+        </h1>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+          Complete step-by-step GAG donut recipe guides for every type. Each donut recipe includes exact ingredients, cooking times, and pro GAG recipe tips!
+        </p>
+      </div>
+
+      <!-- Recipe Cards Section -->
+      <section id="donut-recipes" class="space-y-8">
+        <!-- Classic Glazed Donut -->
+        <div class="rounded-lg border text-card-foreground shadow-lg bg-white border-pink-200 hover:border-pink-400 transition-all duration-300" id="classic-glazed-donut">
+          <div class="flex flex-col space-y-1.5 p-6 pb-4">
+            <div class="flex items-center justify-between flex-wrap gap-4">
+              <div class="tracking-tight text-2xl font-bold text-gray-900 flex items-center gap-3">
+                <span class="text-3xl">🍩</span>
+                <h3>How to Make Classic Glazed Donut GAG Recipe in Grow a Garden</h3>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 bg-green-500/20 text-green-600 border-green-500/30">
+                  Easy
+                </div>
+                <div class="rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 bg-blue-500/20 text-blue-400 border-blue-500/30 flex items-center gap-1">
+                  <svg class="lucide lucide-clock h-3 w-3" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                  6 min
+                </div>
+              </div>
+            </div>
+            <div class="mt-4 p-4 bg-pink-50 rounded-lg border border-pink-200">
+              <h4 class="text-lg font-semibold text-orange-600 mb-2 flex items-center gap-2">
+                <svg class="lucide lucide-sparkles h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24">
+                  <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                </svg>
+                Basic Ingredients Needed
+              </h4>
+              <div class="flex flex-wrap gap-2">
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  2x Flour
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  1x Sugar
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  1x Oil
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  1x Glaze
+                </div>
+              </div>
+              <p class="text-sm text-gray-800 mt-2">
+                Rarity: Common to Uncommon
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chocolate Donut -->
+        <div class="rounded-lg border text-card-foreground shadow-lg bg-white border-brown-200 hover:border-brown-400 transition-all duration-300" id="chocolate-donut">
+          <div class="flex flex-col space-y-1.5 p-6 pb-4">
+            <div class="flex items-center justify-between flex-wrap gap-4">
+              <div class="tracking-tight text-2xl font-bold text-gray-900 flex items-center gap-3">
+                <span class="text-3xl">🍫</span>
+                <h3>How to Make Chocolate Donut GAG Recipe in Grow a Garden</h3>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 bg-yellow-500/20 text-yellow-600 border-yellow-500/30">
+                  Medium
+                </div>
+                <div class="rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 bg-blue-500/20 text-blue-400 border-blue-500/30 flex items-center gap-1">
+                  <svg class="lucide lucide-clock h-3 w-3" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                  8 min
+                </div>
+              </div>
+            </div>
+            <div class="mt-4 p-4 bg-amber-50 rounded-lg border border-amber-200">
+              <h4 class="text-lg font-semibold text-orange-600 mb-2 flex items-center gap-2">
+                <svg class="lucide lucide-sparkles h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24">
+                  <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                </svg>
+                Basic Ingredients Needed
+              </h4>
+              <div class="flex flex-wrap gap-2">
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  2x Flour
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  1x Sugar
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  1x Cocoa Powder
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  1x Oil
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  1x Chocolate Frosting
+                </div>
+              </div>
+              <p class="text-sm text-gray-800 mt-2">
+                Rarity: Uncommon to Rare
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Strawberry Frosted Donut -->
+        <div class="rounded-lg border text-card-foreground shadow-lg bg-white border-pink-200 hover:border-pink-400 transition-all duration-300" id="strawberry-donut">
+          <div class="flex flex-col space-y-1.5 p-6 pb-4">
+            <div class="flex items-center justify-between flex-wrap gap-4">
+              <div class="tracking-tight text-2xl font-bold text-gray-900 flex items-center gap-3">
+                <span class="text-3xl">🍓</span>
+                <h3>How to Make Strawberry Frosted Donut GAG Recipe in Grow a Garden</h3>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 bg-green-500/20 text-green-600 border-green-500/30">
+                  Easy
+                </div>
+                <div class="rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 bg-blue-500/20 text-blue-400 border-blue-500/30 flex items-center gap-1">
+                  <svg class="lucide lucide-clock h-3 w-3" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                  7 min
+                </div>
+              </div>
+            </div>
+            <div class="mt-4 p-4 bg-pink-50 rounded-lg border border-pink-200">
+              <h4 class="text-lg font-semibold text-orange-600 mb-2 flex items-center gap-2">
+                <svg class="lucide lucide-sparkles h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24">
+                  <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                </svg>
+                Basic Ingredients Needed
+              </h4>
+              <div class="flex flex-wrap gap-2">
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  2x Flour
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  1x Sugar
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  1x Oil
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  2x Strawberries
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  1x Pink Frosting
+                </div>
+              </div>
+              <p class="text-sm text-gray-800 mt-2">
+                Rarity: Common to Uncommon
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Jelly Filled Donut -->
+        <div class="rounded-lg border text-card-foreground shadow-lg bg-white border-purple-200 hover:border-purple-400 transition-all duration-300" id="jelly-donut">
+          <div class="flex flex-col space-y-1.5 p-6 pb-4">
+            <div class="flex items-center justify-between flex-wrap gap-4">
+              <div class="tracking-tight text-2xl font-bold text-gray-900 flex items-center gap-3">
+                <span class="text-3xl">🫐</span>
+                <h3>How to Make Jelly Filled Donut GAG Recipe in Grow a Garden</h3>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 bg-red-500/20 text-red-400 border-red-500/30">
+                  Hard
+                </div>
+                <div class="rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 bg-blue-500/20 text-blue-400 border-blue-500/30 flex items-center gap-1">
+                  <svg class="lucide lucide-clock h-3 w-3" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                  12 min
+                </div>
+              </div>
+            </div>
+            <div class="mt-4 p-4 bg-purple-50 rounded-lg border border-purple-200">
+              <h4 class="text-lg font-semibold text-orange-600 mb-2 flex items-center gap-2">
+                <svg class="lucide lucide-sparkles h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24">
+                  <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                </svg>
+                Basic Ingredients Needed
+              </h4>
+              <div class="flex flex-wrap gap-2">
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  2x Flour
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  1x Sugar
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  1x Oil
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  2x Grape Jelly
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  1x Powdered Sugar
+                </div>
+              </div>
+              <p class="text-sm text-gray-800 mt-2">
+                Rarity: Rare to Epic
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Boston Cream Donut -->
+        <div class="rounded-lg border text-card-foreground shadow-lg bg-white border-yellow-200 hover:border-yellow-400 transition-all duration-300" id="boston-cream-donut">
+          <div class="flex flex-col space-y-1.5 p-6 pb-4">
+            <div class="flex items-center justify-between flex-wrap gap-4">
+              <div class="tracking-tight text-2xl font-bold text-gray-900 flex items-center gap-3">
+                <span class="text-3xl">🍰</span>
+                <h3>How to Make Boston Cream Donut GAG Recipe in Grow a Garden</h3>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 bg-red-500/20 text-red-400 border-red-500/30">
+                  Hard
+                </div>
+                <div class="rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 bg-blue-500/20 text-blue-400 border-blue-500/30 flex items-center gap-1">
+                  <svg class="lucide lucide-clock h-3 w-3" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                  15 min
+                </div>
+              </div>
+            </div>
+            <div class="mt-4 p-4 bg-yellow-50 rounded-lg border border-yellow-200">
+              <h4 class="text-lg font-semibold text-orange-600 mb-2 flex items-center gap-2">
+                <svg class="lucide lucide-sparkles h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24">
+                  <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                </svg>
+                Basic Ingredients Needed
+              </h4>
+              <div class="flex flex-wrap gap-2">
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  2x Flour
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  1x Sugar
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  1x Oil
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  2x Custard Cream
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  1x Chocolate Glaze
+                </div>
+              </div>
+              <p class="text-sm text-gray-800 mt-2">
+                Rarity: Rare to Epic
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Apple Cider Donut -->
+        <div class="rounded-lg border text-card-foreground shadow-lg bg-white border-orange-200 hover:border-orange-400 transition-all duration-300" id="apple-cider-donut">
+          <div class="flex flex-col space-y-1.5 p-6 pb-4">
+            <div class="flex items-center justify-between flex-wrap gap-4">
+              <div class="tracking-tight text-2xl font-bold text-gray-900 flex items-center gap-3">
+                <span class="text-3xl">🍎</span>
+                <h3>How to Make Apple Cider Donut GAG Recipe in Grow a Garden</h3>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 bg-yellow-500/20 text-yellow-600 border-yellow-500/30">
+                  Medium
+                </div>
+                <div class="rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 bg-blue-500/20 text-blue-400 border-blue-500/30 flex items-center gap-1">
+                  <svg class="lucide lucide-clock h-3 w-3" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                  10 min
+                </div>
+              </div>
+            </div>
+            <div class="mt-4 p-4 bg-orange-50 rounded-lg border border-orange-200">
+              <h4 class="text-lg font-semibold text-orange-600 mb-2 flex items-center gap-2">
+                <svg class="lucide lucide-sparkles h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24">
+                  <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                </svg>
+                Basic Ingredients Needed
+              </h4>
+              <div class="flex flex-wrap gap-2">
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  2x Flour
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  1x Sugar
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  2x Apple
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  1x Cinnamon
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  1x Oil
+                </div>
+              </div>
+              <p class="text-sm text-gray-800 mt-2">
+                Rarity: Uncommon to Rare
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Maple Bacon Donut -->
+        <div class="rounded-lg border text-card-foreground shadow-lg bg-white border-red-200 hover:border-red-400 transition-all duration-300" id="maple-bacon-donut">
+          <div class="flex flex-col space-y-1.5 p-6 pb-4">
+            <div class="flex items-center justify-between flex-wrap gap-4">
+              <div class="tracking-tight text-2xl font-bold text-gray-900 flex items-center gap-3">
+                <span class="text-3xl">🥓</span>
+                <h3>How to Make Maple Bacon Donut GAG Recipe in Grow a Garden</h3>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 bg-red-500/20 text-red-400 border-red-500/30">
+                  Hard
+                </div>
+                <div class="rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 bg-blue-500/20 text-blue-400 border-blue-500/30 flex items-center gap-1">
+                  <svg class="lucide lucide-clock h-3 w-3" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                  14 min
+                </div>
+              </div>
+            </div>
+            <div class="mt-4 p-4 bg-red-50 rounded-lg border border-red-200">
+              <h4 class="text-lg font-semibold text-orange-600 mb-2 flex items-center gap-2">
+                <svg class="lucide lucide-sparkles h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24">
+                  <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                </svg>
+                Basic Ingredients Needed
+              </h4>
+              <div class="flex flex-wrap gap-2">
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  2x Flour
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  1x Sugar
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  1x Oil
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  3x Bacon
+                </div>
+                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover:bg-secondary/80 bg-secondary-light text-secondary-600 border-secondary-border">
+                  2x Maple Syrup
+                </div>
+              </div>
+              <p class="text-sm text-gray-800 mt-2">
+                Rarity: Rare to Epic
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- Back to Home -->
+      <div class="mt-16 text-center">
+        <a href="index.html" class="inline-flex items-center px-6 py-3 rounded-lg text-white font-medium transition-colors duration-200" style="background: var(--primary-600); hover:background: var(--primary-700);">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
+          </svg>
+          Back to All Recipes
+        </a>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-16 py-8" style="background: var(--neutral-100); border-top: 1px solid var(--border-default);">
+      <div class="max-w-7xl mx-auto px-4 md:px-8 text-center">
+        <p class="text-sm" style="color: var(--text-secondary);">
+          © 2025 GAG Recipe Guide. Master every donut recipe in Grow a Garden!
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Add smooth scrolling for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
