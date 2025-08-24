@@ -197,10 +197,272 @@
         <priority>0.9</priority>
     </url>
     
+    <!-- Individual Recipe Pages -->
+    <url>
+        <loc>https://gagrecipe.org/burger.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/sandwich.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/waffle.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/donut.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/icecream.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/salad.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/soup.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/pie.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <!-- Functional Pages -->
+    <url>
+        <loc>https://gagrecipe.org/about.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/contact.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/privacy.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.3</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/terms.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.3</priority>
+    </url>
+
+    <!-- Blog System -->
+    <url>
+        <loc>https://gagrecipe.org/blog/</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/advanced-cooking-techniques.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/building-your-first-garden.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/community-challenges-guide.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/competitive-play-guide.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/complete-beginners-guide-grow-a-garden.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/cooking-basics-for-new-players.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/cost-effective-recipe-planning.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/equipment-and-tool-optimization.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/event-strategies-and-optimization.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/future-planning-and-long-term-strategy.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/game-updates-and-new-features.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/ingredient-synergy-secrets.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/market-analysis-and-trends.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/mastering-complex-recipes.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/player-success-stories.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/recipe-profitability-analysis.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/recipe-timing-mastery.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/resource-management-mastery.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/seasonal-recipes-and-strategies.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/social-features-and-networking.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/speed-running-strategies.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/troubleshooting-common-problems.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/ultimate-guide-recipe-combinations.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/understanding-recipe-mechanics.html</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+
     <!-- Additional Resources -->
     <url>
         <loc>https://gagrecipe.org/robots.txt</loc>
-        <lastmod>2025-08-05</lastmod>
+        <lastmod>2025-08-24</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.1</priority>
     </url>
