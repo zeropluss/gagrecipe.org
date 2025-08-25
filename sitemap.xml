@@ -459,6 +459,49 @@
         <priority>0.6</priority>
     </url>
 
+    <!-- New Articles - December 2024 -->
+    <url>
+        <loc>https://gagrecipe.org/blog/recipe-storage-and-organization.html</loc>
+        <lastmod>2025-08-25</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/multiplayer-cooking-strategies.html</loc>
+        <lastmod>2025-08-25</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/recipe-experimentation-and-discovery.html</loc>
+        <lastmod>2025-08-25</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/sustainable-ingredient-sourcing.html</loc>
+        <lastmod>2025-08-25</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/recipe-scaling-and-batch-cooking.html</loc>
+        <lastmod>2025-08-25</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <url>
+        <loc>https://gagrecipe.org/blog/advanced-preservation-techniques.html</loc>
+        <lastmod>2025-08-25</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+
     <!-- Additional Resources -->
     <url>
         <loc>https://gagrecipe.org/robots.txt</loc>
